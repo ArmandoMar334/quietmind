@@ -1,0 +1,69 @@
+=== CAP 0: INTRO ===
+[calm] Hay noches en las que sales, levantas la vista… y te sientes diminuto.
+[softly] Un cielo enorme. Millones de luces. Y tú, abajo, con tus problemas que parecen no tener fin.
+[thoughtful] Tal vez llevas tiempo sintiendo que nada de lo que haces se nota. Que vas tarde. Que algo en ti se apagó.
+[pause] Pero el cielo nocturno lleva miles de años enseñando lo mismo a quien se detiene a mirarlo.
+[softly] No te está haciendo sentir pequeño.
+[confident] Te está enseñando. Y tiene cinco lecciones para ti.
+
+=== CAP 1: LA LUZ QUE VIAJA ===
+[calm] La primera lección: la luz que viaja.
+[thoughtful] Cuando miras una estrella, no la ves como es hoy.
+[softly] Esa luz salió de ella hace cientos de años. Y lleva todo ese tiempo viajando en silencio, en la oscuridad, para llegar a tus ojos esta noche.
+[serious] Durante todo ese viaje, nadie la veía. Pero ya estaba en camino.
+[pause] Así pasa con lo que haces.
+[calm] Cada hora de esfuerzo, cada decisión difícil, cada día que no te rendiste… ya salió.
+[thoughtful] Que nadie lo vea todavía no significa que no esté viajando.
+[confident] Tu luz ya va en camino. Solo no ha llegado.
+
+=== CAP 2: LA OSCURIDAD ===
+[calm] La segunda lección: la oscuridad.
+[thoughtful] Las estrellas no aparecen en la noche. Siempre estuvieron ahí.
+[softly] De día, la luz del sol las tapa. En la ciudad, las luces de las calles no te dejan verlas.
+[serious] Tienes que alejarte, apagar todo y esperar en la oscuridad… para que aparezcan.
+[pause] Contigo pasa lo mismo.
+[calm] Cuando todo va bien, nunca descubres de qué estás hecho.
+[thoughtful] Es en tus noches más oscuras cuando aparece la fuerza que no sabías que tenías.
+[softly] No le tengas tanto miedo a la oscuridad.
+[confident] Hay cosas en ti que solo se ven de noche.
+
+=== CAP 3: LAS CONSTELACIONES ===
+[calm] La tercera lección: las constelaciones.
+[thoughtful] Si miras el cielo de cerca, solo ves puntos sueltos. Desordenados. Sin sentido.
+[softly] Pero cuando das un paso atrás… aparecen las figuras. Un cazador. Una cruz. Un camino.
+[serious] Los puntos siempre estuvieron en su lugar. Lo que faltaba era distancia.
+[pause] Tu vida es igual.
+[calm] Ese trabajo que perdiste. Esa persona que se fue. Ese plan que no salió.
+[thoughtful] Hoy parecen puntos sin conexión. Pero un día vas a mirar hacia atrás y vas a ver la figura completa.
+[confident] Los puntos se conectan cuando miras hacia atrás. Confía en el dibujo.
+
+=== CAP 4: LA LUNA ===
+[calm] La cuarta lección: la luna.
+[thoughtful] Hay noches en las que la luna está llena, redonda, brillante.
+[softly] Y otras en las que apenas ves una línea delgada. O nada.
+[serious] Pero la luna nunca se rompe. Nunca pierde un pedazo. Siempre está completa.
+[pause] Lo único que cambia es cuánto de ella le da la luz.
+[calm] Tú también tienes fases. Semanas en las que brillas, y semanas en las que casi desapareces.
+[thoughtful] No significa que te estés acabando. Significa que estás en otra parte del ciclo.
+[softly] Ten paciencia contigo.
+[confident] No estás incompleto. Estás en otra fase.
+
+=== CAP 5: LA ESTRELLA QUE SE DERRUMBA ===
+[calm] La quinta lección: la estrella que se derrumba.
+[thoughtful] Cuando una estrella gigante se queda sin fuerzas, colapsa. Se derrumba sobre sí misma… y explota.
+[softly] Parece el final. Pero esa explosión esparce por el universo todo lo que la estrella llevaba dentro.
+[serious] El hierro de tu sangre. El calcio de tus huesos. Vienen de estrellas que se derrumbaron hace miles de millones de años.
+[pause] Estás hecho de lo que quedó después de una caída.
+[calm] Así que si hoy sientes que todo se te viene abajo… recuerda de dónde vienes.
+[confident] Lo que se derrumba también siembra. Y de eso nace algo nuevo.
+
+=== CAP 6: CIERRE ===
+[calm] Y un día, después de una noche muy larga, el cielo empieza a aclarar.
+[softly] Las estrellas se despiden una por una. Y el horizonte se pinta de oro.
+[thoughtful] Y te das cuenta de que la noche nunca fue tu enemiga.
+[calm] Te estaba enseñando. Que tu luz ya va en camino. Que en la oscuridad aparece lo que eres. Que los puntos se conectan. Que no estás incompleto. Y que de cada derrumbe nace algo nuevo.
+[pause] Ya no eres el mismo que levantó la vista.
+[serious] Ahora sabes de qué estás hecho.
+[long pause] Así que si hoy todo se ve oscuro… no apartes la mirada.
+[softly] No te estás apagando.
+[confident] Estás hecho de estrellas.
