@@ -1,0 +1,67 @@
+=== CAP 0: INTRO ===
+[calm] Hay días en los que te sientes atrapado. En el mismo lugar, haciendo lo mismo, viendo cómo los demás avanzan.
+[softly] Y entonces, sin pensarlo, levantas la vista… y ves pasar una bandada.
+[thoughtful] Cientos de aves cruzando el cielo. Sin ruido, sin prisa, sabiendo exactamente a dónde van.
+[pause] Esas aves nunca leyeron un libro. Pero saben cosas que a ti se te olvidaron.
+[softly] Cosas sobre caer, sobre cansarse, sobre volver a empezar.
+[confident] Y tienen cinco lecciones para ti.
+
+=== CAP 1: EL NIDO ===
+[calm] La primera lección: el nido.
+[thoughtful] El nido es cálido. Es seguro. Ahí llega la comida, ahí no sopla el viento.
+[softly] Pero llega un día en que el pájaro tiene que pararse en la orilla… y saltar.
+[serious] Nadie le enseña a volar antes. Aprende a volar mientras cae.
+[pause] Tú también tienes un nido.
+[calm] Ese trabajo que ya no te llena. Esa ciudad que te queda chica. Esa versión de ti que ya no te cabe.
+[thoughtful] Quedarte ahí se siente seguro. Pero las alas no se hicieron para el nido.
+[confident] No vas a aprender a volar en la orilla. Vas a aprender en el salto.
+
+=== CAP 2: LA BANDADA ===
+[calm] La segunda lección: la bandada.
+[thoughtful] Mira a los gansos cuando migran: vuelan en forma de V.
+[softly] No es adorno. Cada ave, al aletear, levanta el aire para la que viene detrás. Juntas llegan mucho más lejos que solas.
+[serious] Y cuando la que va al frente se cansa, se hace hacia atrás… y otra toma su lugar.
+[pause] Nadie va al frente todo el tiempo.
+[calm] No tienes que cargar con todo tú solo. Está bien descansar detrás de alguien un rato.
+[thoughtful] Y cuando te toque ir adelante, recuerda que tu esfuerzo también levanta a otros.
+[confident] Nadie llega lejos volando solo.
+
+=== CAP 3: EL AIRE QUE SUBE ===
+[calm] La tercera lección: el aire que sube.
+[thoughtful] Las águilas casi no aletean. Pueden pasar horas en el cielo sin gastar fuerzas.
+[softly] Su secreto es buscar el aire caliente que sube desde la tierra. Abren las alas… y dejan que el aire las eleve.
+[serious] Un águila que aletea sin parar se agota. La que sabe esperar la corriente llega a lo más alto.
+[pause] No todo se logra a la fuerza.
+[calm] A veces lo más inteligente es dejar de forcejear, abrir las alas y esperar tu momento.
+[confident] No siempre tienes que aletear más fuerte. A veces solo tienes que aprender a planear.
+
+=== CAP 4: LA MUDA ===
+[calm] La cuarta lección: la muda.
+[thoughtful] Una vez al año, muchas aves pierden sus plumas. Las viejas, las gastadas, las rotas por el viento.
+[softly] Durante semanas se ven raras. Vuelan peor. Se esconden. Parece que algo anda mal.
+[serious] Pero no se están quebrando. Se están renovando. Sin soltar esas plumas, nunca crecerían las nuevas.
+[pause] Hay temporadas en las que tú también te sientes así.
+[calm] Sin brillo, más lento, como si estuvieras perdiendo partes de ti.
+[thoughtful] Tal vez no estás perdiendo nada. Tal vez estás soltando lo que ya no te sirve para volar.
+[confident] Lo que se cae hoy le hace espacio a lo que mañana te va a levantar.
+
+=== CAP 5: LA MIGRACIÓN ===
+[calm] La quinta lección: la migración.
+[thoughtful] Hay aves que cruzan océanos enteros. Miles de kilómetros, días sin tocar tierra, tormentas en el camino.
+[softly] No ven el lugar al que van. No hay letreros en el cielo. Solo saben que tienen que ir.
+[serious] Y aun cansadas, aun con el viento en contra, siguen aleteando. Porque detenerse a mitad del mar no es opción.
+[pause] Hay caminos así en la vida.
+[calm] Largos, solitarios, sin la meta a la vista.
+[thoughtful] Cuando estés en medio de uno, recuerda a esas aves que no vieron la orilla hasta que llegaron.
+[confident] Que no veas la tierra todavía no significa que no exista.
+
+=== CAP 6: CIERRE ===
+[calm] Y un día, después de un viaje muy largo, la bandada ve aparecer la costa.
+[softly] El sol sale sobre el agua. Y las aves bajan, cansadas, pero completas.
+[thoughtful] Y entiendes que nunca fueron más fuertes que tú. Solo recordaron lo que eran.
+[calm] Que las alas se aprenden en el salto. Que nadie llega lejos volando solo. Que a veces hay que planear. Que soltar plumas es renovarse. Y que la tierra existe aunque no la veas.
+[pause] Tú también tienes alas.
+[serious] Tal vez solo se te olvidó.
+[long pause] Así que si hoy te sientes atrapado… levanta la vista.
+[softly] No naciste para quedarte en el nido.
+[confident] Naciste para volar.

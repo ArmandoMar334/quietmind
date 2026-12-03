@@ -572,3 +572,98 @@
     ctx.restore(); };
   window.EST = E;
 })();
+
+/* Bird helpers (L05 "Lo que las aves te enseñan"), horizontal 1920x1080 */
+(function () {
+  const C = window.CINE, W = C.W, H = C.H, A = {};
+  const rimFill = (ctx, rim, rimA, fill, path, blur = 14) => {
+    if (rim && rimA > 0.01) { ctx.save(); ctx.shadowColor = C.rgba(rim, rimA); ctx.shadowBlur = blur; ctx.fillStyle = C.rgba(rim, rimA); path(); ctx.fill(); ctx.restore(); }
+    ctx.fillStyle = fill; path(); ctx.fill(); };
+  // flying bird, side view, facing right (o.flip faces left). ph = flap phase; o.glide (0..1) holds the wings spread; o.fill/rim/rimA; o.neck (goose)
+  A.bird = (ctx, x, y, s, ph, o = {}) => { const g = o.glide ?? 0, f = C.lerp(Math.sin(ph), o.hold ?? 0.18, g), neck = o.neck || 0;
+    ctx.save(); ctx.translate(x, y); if (o.rot) ctx.rotate(o.rot); if (o.flip) ctx.scale(-1, 1); ctx.scale(s, s);
+    const span = o.span || 1;
+    const wing = (k, dy) => { const ty = -54 * f * span * k + dy, tx = -20 - 10 * Math.abs(f), mid = ty * 0.55;
+      ctx.moveTo(10, -3); ctx.quadraticCurveTo(4, mid - 6, tx, ty); ctx.lineTo(tx - 6, ty + 5 * Math.sign(-f || 1)); ctx.quadraticCurveTo(-8, mid * 0.6 + 2, -12, 1); ctx.closePath(); };
+    const body = () => { ctx.beginPath(); ctx.ellipse(0, 0, 25, 7.5, 0, 0, 6.283);
+      ctx.moveTo(22 + neck, -3); ctx.lineTo(18, 3); ctx.lineTo(22 + neck * 1.2, -1); ctx.closePath();
+      ctx.moveTo(30 + neck, -3); ctx.arc(26 + neck, -3, 6, 0, 6.283); ctx.moveTo(30 + neck, -5); ctx.lineTo(41 + neck, -2); ctx.lineTo(30 + neck, 0); ctx.closePath();
+      ctx.moveTo(-20, -3); ctx.lineTo(-42, -9); ctx.lineTo(-38, 0); ctx.lineTo(-42, 8); ctx.lineTo(-20, 3); ctx.closePath();
+      if (neck) { ctx.moveTo(14, -6); ctx.lineTo(24 + neck, -7); ctx.lineTo(24 + neck, 1); ctx.lineTo(14, 5); ctx.closePath(); }
+      wing(1, 0); };
+    const far = () => { ctx.beginPath(); wing(0.8, -2); };
+    ctx.save(); ctx.globalAlpha = 0.85; rimFill(ctx, o.rim, (o.rimA ?? 0) * 0.6, o.far || o.fill || "#0b0a0d", far, 10); ctx.restore();
+    rimFill(ctx, o.rim, o.rimA ?? 0, o.fill || "#0b0a0d", body, 12);
+    ctx.restore(); };
+  // glowing bird made of light (lesson birds)
+  A.lightBird = (ctx, x, y, s, ph, col, a, o = {}) => { if (a <= 0.01) return; C.glow(ctx, x, y, 90 * s, col, 0.45 * a);
+    ctx.save(); ctx.globalAlpha = a; A.bird(ctx, x, y, s, ph, Object.assign({ fill: C.rgba(C.mixc(col, [255, 255, 255], 0.6), 1), far: C.rgba(col, 1), rim: col, rimA: 0.9 }, o)); ctx.restore(); };
+  // perched bird facing right; feet at (x,y). o.spread 0..1 (wings up), o.ragged 0..1 (missing feathers), o.hunch 0..1, o.fill/rim/rimA, o.newA (golden new feathers)
+  A.perched = (ctx, x, y, s, o = {}) => { const sp = o.spread || 0, rg = o.ragged || 0, hu = o.hunch || 0, r = C.rng(o.seed || 7);
+    ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1); ctx.scale(s, s);
+    const notch = []; for (let i = 0; i < 9; i++) notch.push(r() < rg ? 0.35 + r() * 0.3 : 1);
+    const wingPts = (side) => { const pts = [], n = 9, ang0 = C.lerp(2.6, -1.25 + side * 0.25, sp), ang1 = C.lerp(3.05, -0.35 + side * 0.15, sp);
+      for (let i = 0; i < n; i++) { const q = i / (n - 1), an = C.lerp(ang0, ang1, q), L = C.lerp(150, 95, q) * (sp > 0.2 ? 1.25 : 1) * notch[i]; pts.push([Math.cos(an) * L, Math.sin(an) * L]); } return pts; };
+    const sh = [-6, -92 + hu * 14];
+    const path = () => { ctx.beginPath();
+      ctx.ellipse(-6, -70 + hu * 10, 52, 30, -0.45 + hu * 0.2, 0, 6.283);
+      const hx = 34 - hu * 8, hy = -128 + hu * 38; ctx.moveTo(10, -88 + hu * 10); ctx.quadraticCurveTo(30, -110 + hu * 26, hx - 4, hy + 10); ctx.lineTo(hx + 8, hy + 8); ctx.quadraticCurveTo(34, -96 + hu * 20, 30, -72 + hu * 10); ctx.closePath();
+      ctx.moveTo(hx + 14, hy); ctx.arc(hx, hy, 14, 0, 6.283); ctx.moveTo(hx + 10, hy - 4); ctx.lineTo(hx + 44, hy + 2); ctx.lineTo(hx + 10, hy + 5); ctx.closePath();
+      ctx.moveTo(-40, -58 + hu * 8); ctx.lineTo(-104, -6); ctx.lineTo(-92, 2); ctx.lineTo(-30, -44 + hu * 8); ctx.closePath();
+      ctx.moveTo(-4, -44); ctx.lineTo(-8, 0); ctx.lineTo(-4, 0); ctx.lineTo(2, -44); ctx.closePath(); ctx.moveTo(12, -44); ctx.lineTo(10, 0); ctx.lineTo(14, 0); ctx.lineTo(18, -44); ctx.closePath();
+      for (const side of [1, -1]) { if (side < 0 && sp < 0.15) continue; const pts = wingPts(side); ctx.moveTo(sh[0], sh[1]); for (const [px, py] of pts) { ctx.lineTo(sh[0] + px * (side < 0 ? -0.7 : 1), sh[1] + py); ctx.lineTo(sh[0] + px * (side < 0 ? -0.7 : 1) * 0.86, sh[1] + py * 0.86 + 6); } ctx.closePath(); } };
+    rimFill(ctx, o.rim, o.rimA ?? 0, o.fill || "#0b0a0d", path, 18);
+    if ((o.newA || 0) > 0.01) { ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.strokeStyle = C.rgba([255, 214, 150], o.newA); ctx.lineWidth = 3; ctx.shadowColor = C.rgba([255, 200, 120], o.newA); ctx.shadowBlur = 16;
+      for (const side of [1, -1]) { if (side < 0 && sp < 0.15) continue; const pts = wingPts(side); ctx.beginPath(); for (const [px, py] of pts) { ctx.moveTo(sh[0] + px * 0.4 * (side < 0 ? -0.7 : 1), sh[1] + py * 0.4); ctx.lineTo(sh[0] + px * (side < 0 ? -0.7 : 1), sh[1] + py); } ctx.stroke(); } ctx.restore(); }
+    ctx.restore(); };
+  // single feather: (x,y) center, length L, angle, colour, alpha
+  A.feather = (ctx, x, y, L, ang, col, a, glow = 0) => { if (a <= 0.01) return; ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.globalAlpha = a;
+    if (glow) { ctx.shadowColor = C.rgba(col, glow); ctx.shadowBlur = 14; }
+    ctx.fillStyle = C.rgba(col, 1); ctx.beginPath(); ctx.moveTo(-L / 2, 0); ctx.quadraticCurveTo(-L * 0.1, -L * 0.2, L / 2, -1); ctx.quadraticCurveTo(-L * 0.1, L * 0.16, -L / 2, 0); ctx.fill();
+    ctx.strokeStyle = C.rgba(col, 1); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(-L * 0.62, 1); ctx.lineTo(L / 2, -1); ctx.stroke(); ctx.restore(); };
+  // feather falling: path from (x0,y0), q = 0..1 progress, returns [x,y,ang]
+  A.fall = (x0, y0, q, dist, seed) => { const r = C.rng(seed), w = 30 + r() * 50, fr = 2 + r() * 2, ph = r() * 6.28;
+    return [x0 + Math.sin(q * fr * 6.283 + ph) * w + q * (r() - 0.3) * 120, y0 + q * dist, Math.sin(q * fr * 6.283 + ph + 1.2) * 0.9]; };
+  // nest: bowl of twigs, centre top at (x,y), width w
+  A.nest = (ctx, x, y, w, fill, rim, rimA, seed = 5) => { const r = C.rng(seed), h = w * 0.32;
+    const path = () => { ctx.beginPath(); ctx.moveTo(x - w / 2, y); ctx.quadraticCurveTo(x - w * 0.45, y + h, x, y + h); ctx.quadraticCurveTo(x + w * 0.45, y + h, x + w / 2, y); ctx.quadraticCurveTo(x, y + h * 0.25, x - w / 2, y); ctx.closePath(); };
+    rimFill(ctx, rim, rimA, fill, path, 16);
+    ctx.save(); ctx.strokeStyle = fill; ctx.lineCap = "round";
+    for (let i = 0; i < 46; i++) { const q = r(), px = x + (q - 0.5) * w * 1.05, py = y + r() * h * 0.85, L = 20 + r() * w * 0.25, an = (r() - 0.5) * 0.9; ctx.lineWidth = 1.5 + r() * 3;
+      ctx.beginPath(); ctx.moveTo(px - Math.cos(an) * L / 2, py - Math.sin(an) * L / 2); ctx.lineTo(px + Math.cos(an) * L / 2, py + Math.sin(an) * L / 2); ctx.stroke(); }
+    ctx.restore(); };
+  // rising warm air: wavy translucent wisps from (x, y0) up to y1
+  A.thermal = (ctx, t, x, y0, y1, w, a, col = [255, 210, 150], seed = 3) => { if (a <= 0.01) return; const r = C.rng(seed); ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.lineCap = "round";
+    for (let i = 0; i < 16; i++) { const ox = (r() - 0.5) * w, sp = 0.12 + r() * 0.12, off = r(), len = 0.18 + r() * 0.2, amp = 10 + r() * 22, fr = 0.01 + r() * 0.01;
+      const head = (t * sp + off) % 1; ctx.lineWidth = 2 + r() * 3; ctx.beginPath();
+      for (let k = 0; k <= 24; k++) { const q = head - len + len * k / 24; if (q < 0) continue; const yy = C.lerp(y0, y1, q), xx = x + ox * (1 + q * 0.6) + Math.sin(yy * fr + t * 1.2 + i) * amp; if (k === 0 || q - len / 24 < 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy); }
+      ctx.strokeStyle = C.rgba(col, a * 0.22 * Math.sin(Math.PI * head)); ctx.stroke(); }
+    ctx.restore(); };
+  // person whose arms can open (0 = down, 1 = wide). feet at (x,y), height h. o.fill/rim/rimA/walk/lean/flip/hunch
+  A.person = (ctx, x, y, h, o = {}) => { const s = h / 180, op = o.open || 0, walk = o.walk ?? null, hu = o.hunch || 0;
+    ctx.save(); ctx.translate(x, y); if (o.lean) ctx.rotate(o.lean); if (o.flip) ctx.scale(-1, 1); ctx.scale(s, s);
+    const path = () => { ctx.beginPath(); ctx.moveTo(hu * 10 + 15, -158 + hu * 14); ctx.arc(hu * 10, -158 + hu * 14, 15, 0, 6.283);
+      ctx.moveTo(-6, -144); ctx.lineTo(6, -144); ctx.lineTo(6, -138); ctx.lineTo(-6, -138); ctx.closePath();
+      ctx.roundRect(-22, -138 + hu * 6, 44, 66 - hu * 6, [14, 14, 6, 6]);
+      const sw = walk == null ? 0 : Math.sin(walk) * 9; ctx.roundRect(-19 + sw * 0.5, -76, 17, 76, 6); ctx.roundRect(2 - sw * 0.5, -76, 17, 76, 6);
+      // arms as separate subpaths with transforms baked by hand
+      for (const side of [-1, 1]) { const ang = side * C.lerp(0.06, 1.75, op) + (walk == null ? 0 : Math.sin(walk) * 0.25 * side * (1 - op)), ca = Math.cos(-ang), sa = Math.sin(-ang), ox = side * 23, oy = -130 + hu * 8;
+        const P = (px, py) => [ox + px * ca - py * sa, oy + px * sa + py * ca]; const pts = [P(-5, -2), P(5, -2), P(5, 58), P(-5, 58)];
+        ctx.moveTo(pts[0][0], pts[0][1]); for (const p of pts.slice(1)) ctx.lineTo(p[0], p[1]); ctx.closePath(); const e = P(0, 58); ctx.moveTo(e[0] + 5.5, e[1]); ctx.arc(e[0], e[1], 5.5, 0, 6.283); } };
+    if (o.rim) { ctx.save(); ctx.shadowColor = C.rgba(o.rim, o.rimA ?? 0.9); ctx.shadowBlur = 22 * s; ctx.fillStyle = C.rgba(o.rim, o.rimA ?? 0.9); path(); ctx.fill(); ctx.restore(); }
+    ctx.save(); ctx.fillStyle = o.fill || "#050506"; if (o.rim) ctx.scale(0.965, 0.985); path(); ctx.fill(); ctx.restore();
+    ctx.restore(); };
+  // wings of light behind a shoulder point (x,y): span px, a alpha, open 0..1
+  A.lightWings = (ctx, t, x, y, span, a, open = 1, col = [255, 214, 150]) => { if (a <= 0.01) return; ctx.save(); ctx.globalCompositeOperation = "lighter";
+    for (const side of [-1, 1]) for (let i = 0; i < 11; i++) { const q = i / 10, an = -Math.PI / 2 + side * C.lerp(0.25, 1.0 + q * 1.1, open) + Math.sin(t * 1.3) * 0.03 * side, L = span * (0.55 + 0.45 * Math.sin(Math.PI * (0.15 + q * 0.75))) * (0.35 + 0.65 * open);
+      const ex = x + Math.cos(an) * L, ey = y + Math.sin(an) * L * 0.9; const g = ctx.createLinearGradient(x, y, ex, ey); g.addColorStop(0, C.rgba(col, 0.0)); g.addColorStop(0.35, C.rgba(col, 0.22 * a)); g.addColorStop(1, C.rgba(col, 0.04 * a));
+      ctx.strokeStyle = g; ctx.lineWidth = 16 - q * 6; ctx.lineCap = "round"; ctx.beginPath(); ctx.moveTo(x + side * 10, y); ctx.quadraticCurveTo(x + Math.cos(an - side * 0.3) * L * 0.55, y + Math.sin(an - side * 0.3) * L * 0.5, ex, ey); ctx.stroke(); }
+    C.glow(ctx, x, y, span * 0.8, col, 0.18 * a); ctx.restore(); };
+  // flat-topped cliff: polygon from points [[x,y]...] closed to bottom
+  A.land = (ctx, pts, fill, rim, rimA) => { const path = () => { ctx.beginPath(); ctx.moveTo(pts[0][0], H + 20); for (const [px, py] of pts) ctx.lineTo(px, py); ctx.lineTo(pts[pts.length - 1][0], H + 20); ctx.closePath(); };
+    if (rim && rimA > 0.01) { ctx.save(); ctx.strokeStyle = C.rgba(rim, rimA); ctx.lineWidth = 2.4; ctx.shadowColor = C.rgba(rim, rimA); ctx.shadowBlur = 12; path(); ctx.stroke(); ctx.restore(); }
+    ctx.fillStyle = fill; path(); ctx.fill(); };
+  // utility: y on a polyline at x
+  A.yOn = (pts, x) => { for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) { const k = (x - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0] || 1); return C.lerp(pts[i - 1][1], pts[i][1], C.clamp(k)); } return pts[pts.length - 1][1]; };
+  window.AVE = A;
+})();
