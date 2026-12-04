@@ -25,3 +25,7 @@ DESPUÉS ≈ 1.9× el render (≈1.25× por los cuadros extra de 30 fps, ≈1.5�
 
 ## Pendiente (bloqueado)
 - **Sin acceso al repo en esta tarea programada:** `git push` y la API de GitHub (releases) dieron 403 ("ArmandoMar334/quietmind is not in this session's authorized repository set"). No se pudo crear el release `prueba-estetica-v2` ni probar subidas >100 MB. Los videos se mandaron por la sesión. El commit quedó solo local.
+
+## Seguimiento: reducir tiempos de render
+- Nuevo render sin capturas: `kit/largos/gen_flat.py` + `kit/largos/render_flat.cjs` (+ fuentes en kit/assets/fonts). Detalle en pruebas/estetica_v2/RENDER_RAPIDO.md.
+- Prueba v2 24 s: 462 s → 74 s. L05 completo (estética actual, 24 fps): ~38 min → 8.7 min, 7551 cuadros, revisado en 4 cuadros.
