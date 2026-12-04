@@ -23,8 +23,10 @@ DESPUÉS ≈ 1.9× el render (≈1.25× por los cuadros extra de 30 fps, ≈1.5�
 - ANTES 24 s: 7.2 MB · DESPUÉS 24 s: 36.3 MB (12 Mbps) · comparación 49 s: 76.2 MB.
 - A 12 Mbps un largo de 5:15 pesaría ~480 MB → no cabe en el repo (100 MB por archivo); habría que usar releases.
 
-## Pendiente (bloqueado)
-- **Sin acceso al repo en esta tarea programada:** `git push` y la API de GitHub (releases) dieron 403 ("ArmandoMar334/quietmind is not in this session's authorized repository set"). No se pudo crear el release `prueba-estetica-v2` ni probar subidas >100 MB. Los videos se mandaron por la sesión. El commit quedó solo local.
+## Acceso al repo
+- En la tarea programada original, `git push` y la API de GitHub (releases) dieron 403 ("ArmandoMar334/quietmind is not in this session's authorized repository set"); los videos se mandaron por la sesión y los commits quedaron solo locales.
+- **Resuelto el mismo día:** los dos commits (estética v2 y render rápido) se subieron a `main` desde otra sesión con permiso de push, aplicados como parche.
+- **Sigue pendiente:** crear el release `prueba-estetica-v2` y probar subidas >100 MB por releases.
 
 ## Seguimiento: reducir tiempos de render
 - Nuevo render sin capturas: `kit/largos/gen_flat.py` + `kit/largos/render_flat.cjs` (+ fuentes en kit/assets/fonts). Detalle en pruebas/estetica_v2/RENDER_RAPIDO.md.
