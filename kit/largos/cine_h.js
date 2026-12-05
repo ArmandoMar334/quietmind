@@ -667,3 +667,161 @@
   A.yOn = (pts, x) => { for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]) { const k = (x - pts[i - 1][0]) / (pts[i][0] - pts[i - 1][0] || 1); return C.lerp(pts[i - 1][1], pts[i][1], C.clamp(k)); } return pts[pts.length - 1][1]; };
   window.AVE = A;
 })();
+/* Clockmaker helpers (L06 "El relojero que siempre llegaba tarde"), horizontal 1920x1080 */
+(function () {
+  const C = window.CINE, W = C.W, H = C.H, R = {};
+  const rimFill = (ctx, rim, rimA, fill, path, blur = 14) => {
+    if (rim && rimA > 0.01) { ctx.save(); ctx.shadowColor = C.rgba(rim, rimA); ctx.shadowBlur = blur; ctx.fillStyle = C.rgba(rim, rimA); path(); ctx.fill(); ctx.restore(); }
+    ctx.fillStyle = fill; path(); ctx.fill(); };
+  R.rimFill = rimFill;
+  // clock face. o.h hours (float), o.m minutes, o.s seconds (null = none), o.face rgb, o.faceA, o.case, o.rim/rimA, o.ink, o.glow (alpha)/glowCol, o.a
+  R.clock = (ctx, x, y, r, o = {}) => { const a = o.a ?? 1; if (a <= 0.01) return;
+    ctx.save(); ctx.globalAlpha *= a;
+    if (o.glow) C.glow(ctx, x, y, r * 2.4, o.glowCol || [255, 200, 130], o.glow);
+    ctx.fillStyle = o.case || "#0b0908"; ctx.beginPath(); ctx.arc(x, y, r * 1.13, 0, 6.283); ctx.fill();
+    if (o.rim && (o.rimA ?? 0.6) > 0.01) { ctx.save(); ctx.strokeStyle = C.rgba(o.rim, o.rimA ?? 0.6); ctx.lineWidth = Math.max(1.5, r * 0.045); ctx.shadowColor = C.rgba(o.rim, o.rimA ?? 0.6); ctx.shadowBlur = r * 0.3; ctx.beginPath(); ctx.arc(x, y, r * 1.13, 0, 6.283); ctx.stroke(); ctx.restore(); }
+    const fc = o.face || [220, 200, 170], fa = o.faceA ?? 0.92;
+    const g = ctx.createRadialGradient(x - r * 0.3, y - r * 0.35, r * 0.05, x, y, r);
+    g.addColorStop(0, C.rgba(C.mixc(fc, [255, 255, 255], 0.22), fa)); g.addColorStop(1, C.rgba(C.mixc(fc, [0, 0, 0], 0.4), fa));
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
+    const ink = o.ink || "#1a120c"; ctx.strokeStyle = ink; ctx.lineCap = "round";
+    if (r > 12) for (let i = 0; i < (r > 40 ? 60 : 12); i++) { const n = r > 40 ? 60 : 12, an = i / n * 6.283, big = r > 40 ? i % 5 === 0 : true, q = r > 40 ? i % 15 === 0 : i % 3 === 0;
+      const r0 = r * (q ? 0.72 : big ? 0.8 : 0.88); ctx.lineWidth = Math.max(1, r * (q ? 0.055 : big ? 0.03 : 0.012));
+      ctx.beginPath(); ctx.moveTo(x + Math.sin(an) * r0, y - Math.cos(an) * r0); ctx.lineTo(x + Math.sin(an) * r * 0.93, y - Math.cos(an) * r * 0.93); ctx.stroke(); }
+    const m = o.m ?? 0, h = (o.h ?? 0);
+    const hand = (an, L, w) => { ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(x - Math.sin(an) * L * 0.16, y + Math.cos(an) * L * 0.16); ctx.lineTo(x + Math.sin(an) * L, y - Math.cos(an) * L); ctx.stroke(); };
+    hand(h / 12 * 6.283, r * 0.5, Math.max(1.6, r * 0.075)); hand(m / 60 * 6.283, r * 0.76, Math.max(1.2, r * 0.048));
+    if (o.s != null) { ctx.strokeStyle = o.sec || "#9a3020"; hand(o.s / 60 * 6.283, r * 0.84, Math.max(1, r * 0.018)); }
+    ctx.fillStyle = ink; ctx.beginPath(); ctx.arc(x, y, Math.max(1.5, r * 0.055), 0, 6.283); ctx.fill();
+    ctx.restore(); };
+  // hours/minutes/seconds from a clock time in seconds; tick = discrete seconds
+  R.hms = (tt, tick = true) => { const s = tick ? Math.floor(tt) : tt; return { h: (s / 3600) % 12, m: (s / 60) % 60, s: s % 60 }; };
+  // gear: o.fill/rim/rimA, or o.line (stroke colour) with o.lineA, o.lw, o.glowB
+  R.gear = (ctx, x, y, r, n, ang, o = {}) => { const a = o.a ?? 1; if (a <= 0.01) return; ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.rotate(ang);
+    const path = () => { ctx.beginPath(); const rt = r, rb = r * 0.84, d = 6.283 / n;
+      for (let i = 0; i < n; i++) { const a0 = i * d; const pts = [[a0, rb], [a0 + d * 0.18, rt], [a0 + d * 0.48, rt], [a0 + d * 0.66, rb]];
+        pts.forEach(([an, rr], k) => { if (i === 0 && k === 0) ctx.moveTo(Math.cos(an) * rr, Math.sin(an) * rr); else ctx.lineTo(Math.cos(an) * rr, Math.sin(an) * rr); }); }
+      ctx.closePath(); ctx.moveTo(r * 0.6, 0); ctx.arc(0, 0, r * 0.6, 0, 6.283, true);
+      for (let k = 0; k < 4; k++) { const an = k * 1.5708; ctx.moveTo(Math.cos(an - 0.12) * r * 0.16, Math.sin(an - 0.12) * r * 0.16); ctx.lineTo(Math.cos(an - 0.08) * r * 0.62, Math.sin(an - 0.08) * r * 0.62); ctx.lineTo(Math.cos(an + 0.08) * r * 0.62, Math.sin(an + 0.08) * r * 0.62); ctx.lineTo(Math.cos(an + 0.12) * r * 0.16, Math.sin(an + 0.12) * r * 0.16); ctx.closePath(); }
+      ctx.moveTo(r * 0.2, 0); ctx.arc(0, 0, r * 0.2, 0, 6.283); };
+    if (o.line) { ctx.strokeStyle = C.rgba(o.line, o.lineA ?? 0.8); ctx.lineWidth = o.lw || 2; if (o.glowB) { ctx.shadowColor = C.rgba(o.line, 0.9); ctx.shadowBlur = o.glowB; } path(); ctx.stroke(); }
+    else rimFill(ctx, o.rim, o.rimA ?? 0, o.fill || "#0c0a08", path, 12);
+    ctx.restore(); };
+  // wall full of clocks. o.box [x0,y0,x1,y1], o.n, o.seed, o.rmin/rmax, o.speed (clock-time speed), o.sync 0..1 (all show o.common), o.common (seconds),
+  // o.light 0..1, o.lx/ly/lr lamp position, o.lit rgb, o.swing (pendulums), o.a, o.base (face base colour)
+  R.wall = (ctx, t, o = {}) => { const a = o.a ?? 1; if (a <= 0.01) return; const r = C.rng(o.seed || 11), n = o.n || 30, box = o.box || [0, 140, W, 700], lit = o.lit || [255, 190, 120];
+    ctx.save(); ctx.globalAlpha *= a;
+    const placed = [];
+    for (let i = 0; i < n; i++) { let x, y, rad, k = 0;
+      do { x = box[0] + r() * (box[2] - box[0]); y = box[1] + r() * (box[3] - box[1]); rad = (o.rmin || 20) + r() * ((o.rmax || 50) - (o.rmin || 20)); k++; }
+      while (k < 12 && placed.some(([px, py, pr]) => Math.hypot(px - x, py - y) < (pr + rad) * 1.25));
+      placed.push([x, y, rad]);
+      const kind = r(), off = r() * 43200, sp = o.speed ?? 1;
+      const own = t * sp + off, tt = C.lerp(own, o.common ?? own, o.sync ?? 0);
+      const d = Math.hypot(x - (o.lx ?? 960), y - (o.ly ?? 700)), li = C.clamp(1 - d / (o.lr ?? 900)) * (o.light ?? 1);
+      const face = C.mixc(o.base || [34, 30, 28], [236, 210, 168], 0.12 + 0.88 * li);
+      if (kind < 0.28) { ctx.fillStyle = "#090706"; ctx.beginPath(); ctx.roundRect(x - rad * 0.95, y - rad * 1.25, rad * 1.9, rad * 3.6, rad * 0.25); ctx.fill();
+        if (li > 0.05) { ctx.strokeStyle = C.rgba(lit, 0.18 * li); ctx.lineWidth = 2; ctx.stroke(); }
+        const sw = Math.sin(t * 3.14 + off) * 0.32 * (o.swing ?? 1); ctx.save(); ctx.translate(x, y + rad * 0.95); ctx.rotate(sw);
+        ctx.strokeStyle = C.rgba(face, 0.85); ctx.lineWidth = Math.max(1.5, rad * 0.05); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, rad * 1.45); ctx.stroke();
+        ctx.fillStyle = C.rgba(face, 0.95); ctx.beginPath(); ctx.arc(0, rad * 1.55, rad * 0.26, 0, 6.283); ctx.fill(); ctx.restore(); }
+      else if (kind < 0.45) { ctx.fillStyle = "#090706"; ctx.beginPath(); ctx.moveTo(x - rad * 1.2, y + rad * 1.2); ctx.lineTo(x - rad * 1.2, y - rad * 0.4); ctx.lineTo(x, y - rad * 1.7); ctx.lineTo(x + rad * 1.2, y - rad * 0.4); ctx.lineTo(x + rad * 1.2, y + rad * 1.2); ctx.closePath(); ctx.fill(); }
+      const hm = R.hms(tt, o.tick ?? true);
+      R.clock(ctx, x, y, rad * 0.82, { h: hm.h, m: hm.m, s: rad > 26 ? hm.s : null, face, faceA: 0.95, rim: lit, rimA: 0.35 * li, case: kind < 0.45 ? "#120e0b" : "#0b0908" });
+    }
+    ctx.restore(); return placed; };
+  // seated worker in profile facing right, feet/floor at (x,y), height h. o.hunch 0..1, o.work (hand phase), o.fill/rim/rimA, o.loupe (glint alpha), o.flip
+  R.worker = (ctx, x, y, h, o = {}) => { const s = h / 180, hu = o.hunch ?? 1, hand = Math.sin(o.work || 0) * 3, look = o.look || 0;
+    ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1); ctx.scale(s, s);
+    const hx = 14 + 16 * hu - 6 * look, hy = -152 + 14 * hu - 8 * look, sx = 4 + 12 * hu, sy = -130 + 8 * hu;
+    const path = () => { ctx.beginPath();
+      ctx.moveTo(hx + 15, hy); ctx.arc(hx, hy, 15, 0, 6.283);
+      ctx.moveTo(-22, -74); ctx.lineTo(sx - 20, sy - 2); ctx.quadraticCurveTo(sx, sy - 16, sx + 18, sy + 2); ctx.lineTo(20, -74); ctx.closePath();
+      ctx.moveTo(sx - 4, sy); ctx.lineTo(hx - 8, hy + 6); ctx.lineTo(hx + 4, hy + 14); ctx.lineTo(sx + 12, sy + 6); ctx.closePath();
+      ctx.moveTo(sx + 4, sy); ctx.lineTo(sx + 30, sy + 42); ctx.lineTo(sx + 64, sy + 36 + hand); ctx.lineTo(sx + 66, sy + 46 + hand); ctx.lineTo(sx + 24, sy + 56); ctx.lineTo(sx - 8, sy + 12); ctx.closePath();
+      ctx.roundRect(-24, -88, 70, 20, 8); ctx.roundRect(30, -82, 16, 82, 6);
+      ctx.rect(-30, -70, 48, 8); ctx.rect(-26, -64, 6, 64); ctx.rect(10, -64, 6, 64); };
+    rimFill(ctx, o.rim, o.rimA ?? 0, o.fill || "#060505", path, 22 * s > 30 ? 30 / s : 22);
+    if ((o.loupe || 0) > 0.01) { ctx.save(); ctx.globalCompositeOperation = "lighter"; const g = ctx.createRadialGradient(hx + 13, hy - 1, 0, hx + 13, hy - 1, 7); g.addColorStop(0, C.rgba([255, 230, 190], 0.9 * o.loupe)); g.addColorStop(1, "rgba(255,200,140,0)"); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(hx + 13, hy - 1, 7, 0, 6.283); ctx.fill(); ctx.restore(); }
+    ctx.restore(); };
+  // woman silhouette (Lucía): feet at (x,y), height h. o.fill/rim/rimA/walk/flip/arm (0..1 raise one arm, waving)
+  R.woman = (ctx, x, y, h, o = {}) => { const s = h / 180, walk = o.walk ?? null, sw = walk == null ? 0 : Math.sin(walk) * 8, arm = o.arm || 0;
+    ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1); ctx.scale(s, s);
+    const path = () => { ctx.beginPath();
+      ctx.moveTo(14, -160); ctx.arc(0, -160, 14, 0, 6.283);
+      ctx.moveTo(-14, -166); ctx.quadraticCurveTo(-20, -140, -16, -122); ctx.lineTo(-4, -126); ctx.lineTo(-6, -150); ctx.closePath();
+      ctx.moveTo(-5, -146); ctx.lineTo(5, -146); ctx.lineTo(5, -138); ctx.lineTo(-5, -138); ctx.closePath();
+      ctx.moveTo(-17, -138); ctx.quadraticCurveTo(0, -144, 17, -138); ctx.lineTo(15, -96); ctx.lineTo(30, -46); ctx.lineTo(-30, -46); ctx.lineTo(-15, -96); ctx.closePath();
+      ctx.roundRect(-13 + sw * 0.5, -50, 11, 50, 5); ctx.roundRect(2 - sw * 0.5, -50, 11, 50, 5);
+      ctx.roundRect(-25 - sw * 0.3, -134, 9, 54, 4);
+      if (arm > 0.01) { const an = -C.lerp(0.1, 2.6, arm) + Math.sin((o.t || 0) * 6) * 0.25 * arm, ca = Math.cos(an), sa = Math.sin(an); const P = (px, py) => [16 + px * ca - py * sa, -132 + px * sa + py * ca];
+        const pts = [P(-4.5, 0), P(4.5, 0), P(4.5, 54), P(-4.5, 54)]; ctx.moveTo(pts[0][0], pts[0][1]); pts.slice(1).forEach(p => ctx.lineTo(p[0], p[1])); ctx.closePath(); }
+      else ctx.roundRect(16 + sw * 0.3, -134, 9, 54, 4); };
+    if (o.rim) { ctx.save(); ctx.shadowColor = C.rgba(o.rim, o.rimA ?? 0.9); ctx.shadowBlur = 22; ctx.fillStyle = C.rgba(o.rim, o.rimA ?? 0.9); path(); ctx.fill(); ctx.restore(); }
+    ctx.save(); ctx.fillStyle = o.fill || "#050506"; if (o.rim) ctx.scale(0.965, 0.985); path(); ctx.fill(); ctx.restore();
+    ctx.restore(); };
+  // workbench: top surface at y (top edge), from x0 to x1, floor at fy. o.fill, o.rim (top edge light), o.rimA
+  R.bench = (ctx, x0, x1, y, fy, o = {}) => { ctx.save(); ctx.fillStyle = o.fill || "#0a0807";
+    ctx.fillRect(x0, y, x1 - x0, 24); ctx.fillRect(x0 + 20, y + 24, 22, fy - y - 24); ctx.fillRect(x1 - 42, y + 24, 22, fy - y - 24);
+    ctx.fillRect(x0 + 60, y + 24, (x1 - x0) * 0.35, 70);
+    if (o.rim) { ctx.strokeStyle = C.rgba(o.rim, o.rimA ?? 0.5); ctx.lineWidth = 2.5; ctx.shadowColor = C.rgba(o.rim, o.rimA ?? 0.5); ctx.shadowBlur = 10; ctx.beginPath(); ctx.moveTo(x0, y + 1); ctx.lineTo(x1, y + 1); ctx.stroke(); }
+    ctx.restore(); };
+  // desk lamp standing on (x,y) leaning left; returns head [hx,hy]. on 0..1 draws the light cone down to y
+  R.lamp = (ctx, x, y, on, o = {}) => { const hx = x - (o.reach || 120), hy = y - (o.tall || 190); ctx.save(); ctx.strokeStyle = o.fill || "#0b0908"; ctx.fillStyle = o.fill || "#0b0908"; ctx.lineWidth = 7; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.ellipse(x, y - 4, 34, 8, 0, 0, 6.283); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(x, y - 6); ctx.lineTo(x + 18, y - (o.tall || 190) * 0.62); ctx.lineTo(hx + 22, hy - 4); ctx.stroke();
+    ctx.save(); ctx.translate(hx, hy); ctx.rotate(0.35); ctx.beginPath(); ctx.moveTo(-34, 22); ctx.lineTo(-18, -16); ctx.lineTo(18, -16); ctx.lineTo(34, 22); ctx.closePath(); ctx.fill(); ctx.restore();
+    ctx.restore();
+    if (on > 0.01) { C.cone(ctx, hx - 8, hy + 18, y + 6, 40, o.spread || 360, 0.32 * on, 1); C.glow(ctx, hx - 8, hy + 22, 70, [255, 220, 170], 0.7 * on); C.glow(ctx, hx - 20, y, o.pool || 380, [255, 180, 100], 0.32 * on); }
+    return [hx, hy]; };
+  // small town skyline. o.base (ground y), o.seed, o.fill, o.lit (0..1 windows lit), o.litCol, o.tower (x of church tower), o.towerH, o.time (seconds on tower clock),
+  // o.snow (0..1 snow on roofs), o.x0/x1, o.scale, o.face (clock face rgb), o.glow (tower clock glow)
+  R.town = (ctx, t, o = {}) => { const r = C.rng(o.seed || 21), base = o.base ?? 760, sc = o.scale || 1, fill = o.fill || "#0a0909", x0 = o.x0 ?? -40, x1 = o.x1 ?? W + 40;
+    const lit = o.lit ?? 0.5, lc = o.litCol || [255, 196, 120], tw = o.tower ?? null, wins = [];
+    ctx.save(); ctx.fillStyle = fill;
+    let x = x0; while (x < x1) { const w = (70 + r() * 110) * sc, hh = (90 + r() * 150) * sc, roof = r(); const yT = base - hh;
+      if (tw != null && x < tw + 90 * sc && x + w > tw - 90 * sc) { x += w * 0.6; continue; }
+      ctx.fillStyle = fill; ctx.fillRect(x, yT, w + 1, hh + 2);
+      ctx.beginPath(); if (roof < 0.6) { ctx.moveTo(x - 6 * sc, yT); ctx.lineTo(x + w / 2, yT - (30 + r() * 40) * sc); ctx.lineTo(x + w + 6 * sc, yT); } else { ctx.moveTo(x - 4 * sc, yT); ctx.lineTo(x + w + 4 * sc, yT); ctx.lineTo(x + w + 4 * sc, yT - 10 * sc); ctx.lineTo(x - 4 * sc, yT - 10 * sc); } ctx.closePath(); ctx.fill();
+      if (roof < 0.6 && (o.snow || 0) > 0.01) { ctx.save(); ctx.strokeStyle = C.rgba([225, 232, 245], 0.7 * o.snow); ctx.lineWidth = 5 * sc; ctx.beginPath(); ctx.moveTo(x - 6 * sc, yT); ctx.lineTo(x + w / 2, yT - (30 + 0) * sc); ctx.stroke(); ctx.restore(); }
+      if (r() < 0.5) { ctx.fillRect(x + w * 0.7, yT - 50 * sc, 14 * sc, 40 * sc); }
+      const cols = Math.max(1, Math.floor(w / (34 * sc))), rows = Math.max(1, Math.floor(hh / (52 * sc)));
+      for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) { const q = r(); if (q < 0.55) wins.push([x + (i + 0.5) * w / cols - 7 * sc, yT + 22 * sc + j * 52 * sc, 14 * sc, 20 * sc, r(), r()]); }
+      x += w + (r() < 0.3 ? 10 * sc : 0); }
+    ctx.globalCompositeOperation = "lighter";
+    for (const [wx, wy, ww, wh, q, ph] of wins) { if (q > lit) continue; const fl = 0.85 + 0.15 * Math.sin(t * 0.7 + ph * 9); ctx.fillStyle = C.rgba(lc, 0.75 * fl); ctx.fillRect(wx, wy, ww, wh); }
+    ctx.globalCompositeOperation = "source-over";
+    if (tw != null) { const th = (o.towerH || 380) * sc, tWd = 110 * sc; ctx.fillStyle = fill;
+      ctx.fillRect(tw - tWd / 2, base - th, tWd, th + 2); ctx.beginPath(); ctx.moveTo(tw - tWd / 2 - 10 * sc, base - th); ctx.lineTo(tw, base - th - 150 * sc); ctx.lineTo(tw + tWd / 2 + 10 * sc, base - th); ctx.closePath(); ctx.fill();
+      ctx.fillRect(tw - 3 * sc, base - th - 200 * sc, 6 * sc, 60 * sc); ctx.fillRect(tw - 18 * sc, base - th - 186 * sc, 36 * sc, 6 * sc);
+      if ((o.snow || 0) > 0.01) { ctx.save(); ctx.strokeStyle = C.rgba([225, 232, 245], 0.7 * o.snow); ctx.lineWidth = 5 * sc; ctx.beginPath(); ctx.moveTo(tw - tWd / 2 - 10 * sc, base - th); ctx.lineTo(tw, base - th - 150 * sc); ctx.lineTo(tw + tWd / 2 + 10 * sc, base - th); ctx.stroke(); ctx.restore(); }
+      const hm = R.hms(o.time ?? t, true);
+      R.clock(ctx, tw, base - th + 62 * sc, 40 * sc, { h: hm.h, m: hm.m, s: null, face: o.face || [240, 214, 160], glow: o.glow ?? 0.35, case: fill }); }
+    ctx.restore(); return wins; };
+  // window frame (x,y top-left, w,h). inner(ctx) draws the outside, clipped. o.fill frame colour, o.bars
+  R.win = (ctx, x, y, w, h, inner, o = {}) => { ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip(); inner(ctx); ctx.restore();
+    ctx.save(); ctx.fillStyle = o.fill || "#080606"; const b = o.bar || 12; ctx.fillRect(x - b, y - b, w + 2 * b, b); ctx.fillRect(x - b, y + h, w + 2 * b, b * 1.6); ctx.fillRect(x - b, y, b, h); ctx.fillRect(x + w, y, b, h);
+    ctx.fillRect(x + w / 2 - b / 3, y, b * 0.66, h); ctx.fillRect(x, y + h * 0.45 - b / 3, w, b * 0.66); ctx.restore(); };
+  // steam train facing right, front at (x, y = rail level). s scale, o.cars, o.lit, o.fill, o.rim, o.rimA, o.t (wheels/smoke), o.smoke
+  R.train = (ctx, x, y, s, o = {}) => { const fill = o.fill || "#080708", cars = o.cars ?? 3, tt = o.t || 0; ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    const path = () => { ctx.beginPath(); ctx.roundRect(-150, -120, 110, 90, 6); ctx.roundRect(-150, -138, 120, 20, 4); ctx.roundRect(-40, -92, 150, 62, [30, 30, 4, 4]); ctx.rect(70, -142, 26, 54); ctx.rect(62, -150, 42, 12); ctx.moveTo(110, -30); ctx.lineTo(140, -4); ctx.lineTo(110, -4); ctx.closePath(); ctx.rect(-150, -34, 260, 18);
+      for (let c = 0; c < cars; c++) { const cx = -170 - (c + 1) * 250; ctx.roundRect(cx, -126, 236, 100, 10); ctx.rect(cx + 236, -50, 20, 8); } };
+    rimFill(ctx, o.rim, o.rimA ?? 0, fill, path, 14);
+    ctx.fillStyle = fill; const wh = (cx, r) => { ctx.beginPath(); ctx.arc(cx, -14, r, 0, 6.283); ctx.fill(); };
+    [-120, -60, 20, 80].forEach(cx => wh(cx, cx < 0 ? 24 : 18)); for (let c = 0; c < cars; c++) { const cx = -170 - (c + 1) * 250; wh(cx + 40, 16); wh(cx + 196, 16); }
+    if ((o.lit || 0) > 0.01) { ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.fillStyle = C.rgba([255, 205, 140], 0.7 * o.lit);
+      ctx.fillRect(-136, -108, 36, 36); for (let c = 0; c < cars; c++) { const cx = -170 - (c + 1) * 250; for (let k = 0; k < 5; k++) ctx.fillRect(cx + 14 + k * 44, -108, 32, 34); } ctx.restore(); }
+    if ((o.smoke ?? 1) > 0.01) { const r = C.rng(5); for (let i = 0; i < 9; i++) { const ph = (tt * 0.5 + i / 9) % 1, sx = 83 - ph * 380 * (o.speed ?? 1) + Math.sin(i) * 10, sy = -160 - ph * 160; ctx.fillStyle = C.rgba(o.smokeCol || [120, 120, 130], 0.28 * (1 - ph) * (o.smoke ?? 1)); ctx.beginPath(); ctx.arc(sx, sy, 18 + ph * 60 + r() * 10, 0, 6.283); ctx.fill(); } }
+    ctx.restore(); };
+  // snow flakes over the whole frame
+  R.snow = (ctx, t, a, o = {}) => { if (a <= 0.01) return; const r = C.rng(o.seed || 31), n = o.n || 140, box = o.box || [0, 0, W, H]; ctx.save(); ctx.fillStyle = C.rgba(o.col || [230, 236, 248], 1);
+    for (let i = 0; i < n; i++) { const z = 0.4 + r() * 0.9, sp = (30 + r() * 50) * z, x0 = r() * (box[2] - box[0]), y0 = r() * (box[3] - box[1]); const y = box[1] + (y0 + t * sp) % (box[3] - box[1]), x = box[0] + ((x0 + Math.sin(t * 0.6 + i) * 20 * z + t * 12) % (box[2] - box[0]) + (box[2] - box[0])) % (box[2] - box[0]);
+      ctx.globalAlpha = a * (0.35 + 0.5 * z); ctx.beginPath(); ctx.arc(x, y, 1.4 + 2.2 * z, 0, 6.283); ctx.fill(); }
+    ctx.restore(); };
+  // a golden thread of light from (x0,y0) to (x1,y1), drawn up to q (0..1), with a wavy path
+  R.thread = (ctx, t, x0, y0, x1, y1, q, a, col = [255, 210, 140]) => { if (a <= 0.01 || q <= 0.001) return; ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.lineCap = "round";
+    const pt = (k) => [C.lerp(x0, x1, k) + Math.sin(k * 9 + t * 1.5) * 18 * Math.sin(Math.PI * k), C.lerp(y0, y1, k) - Math.sin(Math.PI * k) * 60];
+    for (const [lw, al] of [[10, 0.12], [3, 0.7]]) { ctx.strokeStyle = C.rgba(col, al * a); ctx.lineWidth = lw; ctx.beginPath(); for (let i = 0; i <= 60; i++) { const k = q * i / 60, [x, y] = pt(k); if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); } ctx.stroke(); }
+    const [hx, hy] = pt(q); C.glow(ctx, hx, hy, 40, col, 0.8 * a); ctx.restore(); };
+  window.REL = R;
+})();
