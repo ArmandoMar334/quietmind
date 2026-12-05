@@ -4,6 +4,7 @@
 Uso:
   python3 make_shorts.py PROYECTO VIDEO_LARGO.mp4 SALIDA_DIR CAPS [--label "Texto"]
   --offset N: segundos del largo donde empieza VIDEO (si es un trozo); por defecto 0
+  --fps N: cuadros por segundo de salida (24 en L01–L06; 30 desde la estética v2)
   CAPS: capítulos a cortar, ej. "1,2,3,4,5,6"
 
 Requiere en PROYECTO: timing.json (chapters con start/dur) y assets/c{i}.mp3 (voz de cada capítulo),
@@ -16,6 +17,7 @@ import json, os, subprocess, sys
 
 proj, src, out, caps = sys.argv[1], sys.argv[2], sys.argv[3], [int(x) for x in sys.argv[4].split(',')]
 off = float(sys.argv[sys.argv.index('--offset') + 1]) if '--offset' in sys.argv else 0.0
+fps = sys.argv[sys.argv.index('--fps') + 1] if '--fps' in sys.argv else '24'
 label = sys.argv[sys.argv.index('--label') + 1] if '--label' in sys.argv else 'Video completo en el canal'
 T = json.load(open(os.path.join(proj, 'timing.json')))
 CH, TOTAL = T['chapters'], T['total']
@@ -53,7 +55,7 @@ for i in caps:
         f"[vo][mu]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[au]"
     )
     run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-i', voice, '-i', music, '-filter_complex', vf,
-         '-map', '[v]', '-map', '[au]', '-r', '24', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
+         '-map', '[v]', '-map', '[au]', '-r', fps, '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
          '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', str(d), tmp])
     os.replace(tmp, dst)
     print(dst, d)
