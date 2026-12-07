@@ -55,10 +55,11 @@ cd $P && node /home/claude/quietmind/kit/largos/render_flat.cjs $P A B renders/p
 ```bash
 cd $P/renders && ls parts/p*.mp4 | sort | sed "s/.*/file '&'/" > list.txt
 ffmpeg -y -v error -f concat -safe 0 -i list.txt -map 0:v -c copy full_5m.mp4
-ffmpeg -y -v error -i $P/assets/voz.mp3 -i $P/assets/musica_larga.mp3 -filter_complex "[1]atrim=0:TOTAL,volume=0.2,afade=t=in:d=1.5,afade=t=out:st=TOTAL-4:d=4[m];[0][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[o]" -map "[o]" -c:a aac -b:a 160k audio.m4a
+ffmpeg -y -v error -i $P/assets/voz.mp3 -i $P/assets/musica_larga.mp3 -filter_complex "[1]atrim=0:TOTAL,volume=0.2,afade=t=in:d=1.5,afade=t=out:st=TOTAL-4:d=4[m];[0][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo[o]" -map "[o]" -c:a aac -b:a 160k audio.m4a
+ffmpeg -v error -i audio.m4a -f null -   # no debe imprimir errores
 # 2 pasadas, para la mejor calidad dentro de 95 MB. BR = int(730000 / TOTAL) - 170 (en k; 317 s → 2130k)
-ffmpeg -y -v error -i full_5m.mp4 -c:v libx264 -preset medium -b:v ${BR}k -maxrate 3000k -bufsize 6000k -pass 1 -passlogfile /tmp/lg -an -f null /dev/null
-nohup ffmpeg -y -v error -i full_5m.mp4 -i audio.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -b:v ${BR}k -maxrate 3000k -bufsize 6000k -pass 2 -passlogfile /tmp/lg -c:a copy -shortest -movflags +faststart quietmind_LNN_slug.mp4 > pass2.log 2>&1 &
+ffmpeg -y -v error -i full_5m.mp4 -c:v libx264 -preset medium -b:v ${BR}k -maxrate 3000k -bufsize 6000k -pass 1 -passlogfile $P/renders/lg -an -f null /dev/null
+nohup ffmpeg -y -v error -i full_5m.mp4 -i audio.m4a -map 0:v -map 1:a -fps_mode passthrough -c:v libx264 -preset medium -b:v ${BR}k -maxrate 3000k -bufsize 6000k -pass 2 -passlogfile $P/renders/lg -c:a copy -shortest -movflags +faststart quietmind_LNN_slug.mp4 > pass2.log 2>&1 &
 ```
    (`full_5m.mp4` es el nombre histórico: ahora es el máster de los trozos a 12 Mbps.) La pasada 1 tarda ~3 min; la 2 tarda ~7–9 min, por eso va en segundo plano: mientras corre, haz los Shorts (punto 3) y luego espera con `while pgrep -f "pass 2" >/dev/null; do sleep 30; done` (en llamadas de ≤9 min). Debe pesar < 95 MB (si no, repite con BR más bajo). Revisa duración, número de cuadros (TOTAL×30) y 5 cuadros.
 3. Shorts (del máster a 12 Mbps, calidad completa, 30 fps):
