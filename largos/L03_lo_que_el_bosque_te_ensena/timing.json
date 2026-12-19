@@ -1,0 +1,652 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 36.362449
+},
+{
+"i": 1,
+"start": 38.962,
+"dur": 43.31102
+},
+{
+"i": 2,
+"start": 84.273,
+"dur": 51.879184
+},
+{
+"i": 3,
+"start": 138.153,
+"dur": 47.882449
+},
+{
+"i": 4,
+"start": 188.035,
+"dur": 42.109388
+},
+{
+"i": 5,
+"start": 232.144,
+"dur": 46.28898
+},
+{
+"i": 6,
+"start": 280.433,
+"dur": 47.960816
+}
+],
+"cues": [
+[
+0.6,
+4.19,
+"Hay temporadas en las que tu vida se siente como un bosque de noche."
+],
+[
+5.31,
+6.21,
+"Todo oscuro."
+],
+[
+7.15,
+8.42,
+"Ramas que no te dejan ver."
+],
+[
+9.03,
+10.16,
+"Ningún camino claro."
+],
+[
+11.38,
+12.63,
+"Y tú, en medio,"
+],
+[
+13.01,
+14.54,
+"sin saber hacia dónde ir."
+],
+[
+15.87,
+17.08,
+"Tal vez llevas tiempo así."
+],
+[
+17.75,
+21.32,
+"Caminando entre sombras, preguntándote si algún día vas a salir."
+],
+[
+22.28,
+24.28,
+"Y empiezas a creer que estás perdido."
+],
+[
+25.4,
+29.21,
+"Pero los que conocen el bosque saben algo que en la ciudad nadie te cuenta."
+],
+[
+30.14,
+31.92,
+"El bosque no te está escondiendo nada."
+],
+[
+32.72,
+33.94,
+"El bosque enseña."
+],
+[
+34.51,
+36.34,
+"Y tiene cinco lecciones para ti."
+],
+[
+38.96,
+40.11,
+"La primera lección:"
+],
+[
+40.68,
+41.48,
+"el incendio."
+],
+[
+42.65,
+44.74,
+"Hay veranos en los que el fuego lo arrasa todo."
+],
+[
+45.42,
+48.75,
+"Donde había árboles, solo quedan troncos negros y ceniza."
+],
+[
+49.8,
+51.19,
+"Si llegas en ese momento,"
+],
+[
+51.67,
+53.89,
+"pensarías que ese bosque murió para siempre."
+],
+[
+54.81,
+58.13,
+"Pero hay pinos cuyas semillas están encerradas, selladas,"
+],
+[
+58.8,
+60.73,
+"y solo se abren con el calor del fuego."
+],
+[
+61.98,
+64.8,
+"El incendio que parecía el final es lo que las libera."
+],
+[
+65.7,
+68.0,
+"Y unas semanas después, entre la ceniza,"
+],
+[
+68.52,
+69.99,
+"aparece lo primero verde."
+],
+[
+71.13,
+72.62,
+"Tú también has tenido incendios."
+],
+[
+73.26,
+75.13,
+"Cosas que se quemaron y no volvieron."
+],
+[
+76.15,
+78.18,
+"Pero algo en ti solo podía despertar así."
+],
+[
+79.1,
+80.25,
+"Lo que el fuego te quitó,"
+],
+[
+80.95,
+82.27,
+"también lo hizo brotar."
+],
+[
+84.27,
+85.9,
+"La segunda lección:"
+],
+[
+86.52,
+87.66,
+"las raíces."
+],
+[
+88.73,
+91.34,
+"Desde arriba, cada árbol parece estar solo."
+],
+[
+92.34,
+96.06,
+"Cada uno con su tronco, aguantando su propia tormenta."
+],
+[
+97.29,
+98.74,
+"Pero debajo de la tierra…"
+],
+[
+99.44,
+100.97,
+"sus raíces se tocan."
+],
+[
+101.39,
+102.21,
+"Se enredan."
+],
+[
+102.67,
+104.48,
+"Se pasan agua y alimento."
+],
+[
+105.63,
+110.51,
+"Cuando un árbol se enferma, los otros le mandan lo que necesita para seguir de pie."
+],
+[
+111.71,
+114.83,
+"Ningún árbol fuerte es fuerte solo."
+],
+[
+116.03,
+118.48,
+"Tú no estás hecho para cargar todo sin ayuda."
+],
+[
+119.16,
+120.12,
+"Nadie lo está."
+],
+[
+121.31,
+122.56,
+"Busca a los tuyos."
+],
+[
+123.25,
+125.47,
+"Deja que te sostengan cuando no puedas."
+],
+[
+126.3,
+128.5,
+"Y sostén tú cuando te toque."
+],
+[
+129.86,
+131.58,
+"Lo que se ve es el tronco."
+],
+[
+132.35,
+134.68,
+"Lo que te mantiene vivo está debajo,"
+],
+[
+135.35,
+136.15,
+"conectado."
+],
+[
+138.15,
+139.61,
+"La tercera lección:"
+],
+[
+140.32,
+141.08,
+"el viento."
+],
+[
+142.31,
+146.02,
+"Cuando llega una tormenta fuerte, el bosque entero se sacude."
+],
+[
+146.81,
+148.8,
+"Y hay árboles que se quedan rígidos."
+],
+[
+149.5,
+150.05,
+"Duros."
+],
+[
+150.81,
+152.68,
+"Sin moverse ni un centímetro."
+],
+[
+153.79,
+155.33,
+"Esos son los que se quiebran."
+],
+[
+156.47,
+158.56,
+"Los que sobreviven son los que se doblan."
+],
+[
+159.35,
+160.8,
+"Se inclinan con el viento,"
+],
+[
+161.15,
+162.18,
+"casi hasta el suelo…"
+],
+[
+162.91,
+163.78,
+"y cuando pasa,"
+],
+[
+164.37,
+165.55,
+"vuelven a levantarse."
+],
+[
+166.64,
+169.05,
+"Ser fuerte no es no moverte nunca."
+],
+[
+170.12,
+172.1,
+"Hay días en los que vas a tener que ceder,"
+],
+[
+172.66,
+173.63,
+"cambiar de plan,"
+],
+[
+174.15,
+174.76,
+"aflojar."
+],
+[
+175.86,
+177.13,
+"Eso no es debilidad."
+],
+[
+177.99,
+180.1,
+"Es lo que te permite seguir aquí mañana."
+],
+[
+181.05,
+182.85,
+"El que no se dobla, se rompe."
+],
+[
+183.71,
+184.54,
+"El que se dobla,"
+],
+[
+185.01,
+186.04,
+"vuelve a levantarse."
+],
+[
+188.04,
+189.34,
+"La cuarta lección:"
+],
+[
+189.8,
+190.76,
+"los anillos."
+],
+[
+191.61,
+194.09,
+"Si cortas un tronco, vas a ver círculos."
+],
+[
+194.64,
+196.36,
+"Uno por cada año de su vida."
+],
+[
+197.29,
+198.71,
+"Algunos anillos son anchos:"
+],
+[
+199.19,
+200.11,
+"años de lluvia,"
+],
+[
+200.41,
+201.08,
+"de sol,"
+],
+[
+201.52,
+202.78,
+"de crecer sin esfuerzo."
+],
+[
+203.48,
+205.42,
+"Y otros son delgadísimos."
+],
+[
+205.96,
+207.0,
+"Años de sequía,"
+],
+[
+207.34,
+208.06,
+"de frío,"
+],
+[
+208.6,
+210.8,
+"en los que el árbol apenas sobrevivió."
+],
+[
+211.64,
+215.21,
+"Pero esos anillos delgados son la madera más dura del tronco."
+],
+[
+215.93,
+217.95,
+"Tus años difíciles no se borran."
+],
+[
+218.35,
+219.69,
+"Se quedan dentro de ti."
+],
+[
+220.44,
+222.36,
+"Y aunque nadie los vea desde afuera,"
+],
+[
+222.86,
+225.28,
+"son los que te sostienen cuando el viento sopla."
+],
+[
+226.19,
+230.14,
+"Los años que casi te rompen son los que hoy te hacen firme."
+],
+[
+232.14,
+233.43,
+"La quinta lección:"
+],
+[
+234.0,
+235.18,
+"el árbol caído."
+],
+[
+236.53,
+238.81,
+"Un día, un árbol enorme se cae."
+],
+[
+239.55,
+241.42,
+"Después de cien años de pie,"
+],
+[
+241.98,
+243.83,
+"queda tirado en el suelo del bosque."
+],
+[
+244.85,
+247.49,
+"Y cualquiera pensaría que ahí terminó su historia."
+],
+[
+248.62,
+252.03,
+"Pero sobre ese tronco caído empiezan a crecer musgo,"
+],
+[
+252.38,
+252.93,
+"hongos,"
+],
+[
+253.27,
+253.98,
+"helechos…"
+],
+[
+254.65,
+255.81,
+"y árboles nuevos."
+],
+[
+256.88,
+259.75,
+"Su caída se convierte en el suelo de lo que viene."
+],
+[
+260.81,
+262.15,
+"Tú también te has caído."
+],
+[
+262.86,
+265.22,
+"Y tal vez sentiste que ahí se acababa todo."
+],
+[
+266.29,
+271.43,
+"Pero lo que aprendiste en el suelo es exactamente de lo que va a crecer tu siguiente etapa."
+],
+[
+272.41,
+274.18,
+"No te avergüences de tus caídas."
+],
+[
+274.91,
+278.43,
+"Ninguna caída es el final si algo nuevo crece de ella."
+],
+[
+280.43,
+281.26,
+"Y un día,"
+],
+[
+281.78,
+283.92,
+"después de tanto caminar entre sombras,"
+],
+[
+284.55,
+286.75,
+"la luz empieza a entrar entre las ramas."
+],
+[
+288.03,
+289.32,
+"La neblina se levanta."
+],
+[
+290.52,
+291.23,
+"Y el bosque,"
+],
+[
+291.55,
+292.8,
+"que parecía tan oscuro,"
+],
+[
+293.13,
+294.07,
+"se llena de oro."
+],
+[
+295.11,
+297.36,
+"Y te das cuenta de que nunca estuviste perdido."
+],
+[
+298.35,
+299.9,
+"El bosque te estaba enseñando."
+],
+[
+300.89,
+302.36,
+"Que del fuego brota vida."
+],
+[
+303.42,
+304.75,
+"Que nadie es fuerte solo."
+],
+[
+305.83,
+307.52,
+"Que doblarte no es romperte."
+],
+[
+308.68,
+310.37,
+"Que tus años duros te hacen firme."
+],
+[
+311.55,
+313.69,
+"Y que de cada caída crece algo nuevo."
+],
+[
+314.84,
+316.62,
+"Ya no eres el mismo que entró al bosque."
+],
+[
+317.75,
+319.49,
+"Ahora sabes cómo crece un árbol."
+],
+[
+320.81,
+322.62,
+"Así que si hoy todo se ve oscuro…"
+],
+[
+323.31,
+324.17,
+"no tengas miedo."
+],
+[
+325.3,
+326.35,
+"No te estás perdiendo."
+],
+[
+327.44,
+328.39,
+"Estás creciendo."
+]
+],
+"total": 333.4166666666667
+}

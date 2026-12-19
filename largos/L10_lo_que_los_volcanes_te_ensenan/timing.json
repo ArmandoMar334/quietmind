@@ -1,0 +1,702 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 37.799184
+},
+{
+"i": 1,
+"start": 40.399,
+"dur": 54.282449
+},
+{
+"i": 2,
+"start": 96.682,
+"dur": 56.52898
+},
+{
+"i": 3,
+"start": 155.211,
+"dur": 47.725714
+},
+{
+"i": 4,
+"start": 204.936,
+"dur": 54.047347
+},
+{
+"i": 5,
+"start": 260.984,
+"dur": 43.72898
+},
+{
+"i": 6,
+"start": 306.713,
+"dur": 47.647347
+}
+],
+"cues": [
+[
+0.6,
+2.36,
+"Hay montañas que duermen."
+],
+[
+3.49,
+5.35,
+"Durante siglos parecen tranquilas:"
+],
+[
+6.14,
+7.38,
+"árboles en las laderas,"
+],
+[
+7.94,
+8.8,
+"pueblos al pie,"
+],
+[
+9.47,
+10.54,
+"nubes en la cima."
+],
+[
+11.71,
+12.58,
+"Pero por dentro,"
+],
+[
+12.99,
+13.86,
+"muy abajo,"
+],
+[
+14.62,
+16.24,
+"algo se sigue moviendo."
+],
+[
+17.24,
+20.81,
+"Un volcán es la tierra recordándonos que nada está terminado."
+],
+[
+21.63,
+23.84,
+"Que lo que parece quieto, sigue vivo."
+],
+[
+24.94,
+26.84,
+"Y que hasta el fuego, con el tiempo,"
+],
+[
+27.2,
+29.13,
+"se convierte en suelo para crecer."
+],
+[
+30.23,
+32.98,
+"Si alguna vez sentiste que algo ardía dentro de ti…"
+],
+[
+33.58,
+34.74,
+"esto es para ti."
+],
+[
+35.52,
+38.4,
+"Estas son cinco lecciones que te enseñan los volcanes."
+],
+[
+40.4,
+41.91,
+"La primera lección:"
+],
+[
+42.49,
+43.47,
+"la presión."
+],
+[
+44.71,
+47.22,
+"En Filipinas hay un volcán llamado Pinatubo."
+],
+[
+47.93,
+50.53,
+"Durante unos quinientos años estuvo en silencio."
+],
+[
+51.51,
+54.72,
+"Mucha gente que vivía cerca ni siquiera sabía que era un volcán."
+],
+[
+55.68,
+56.28,
+"Pero abajo,"
+],
+[
+56.72,
+59.05,
+"el magma y los gases se seguían juntando."
+],
+[
+59.94,
+60.64,
+"Sin ruido."
+],
+[
+61.54,
+62.77,
+"Sin que nadie lo viera."
+],
+[
+63.84,
+65.87,
+"Y en 1991,"
+],
+[
+66.27,
+67.55,
+"la montaña despertó."
+],
+[
+68.9,
+70.55,
+"Tú también guardas cosas así."
+],
+[
+71.51,
+72.5,
+"Lo que no dices."
+],
+[
+73.25,
+75.02,
+"Lo que te tragas para no molestar."
+],
+[
+75.98,
+77.64,
+"Lo que te repites que no es nada."
+],
+[
+78.79,
+80.37,
+"No desaparece por callarlo."
+],
+[
+81.37,
+82.06,
+"Se acumula."
+],
+[
+83.28,
+84.6,
+"Así que suéltalo de a poco:"
+],
+[
+85.38,
+85.84,
+"háblalo,"
+],
+[
+86.55,
+87.17,
+"escríbelo,"
+],
+[
+88.04,
+89.86,
+"compártelo con alguien de confianza."
+],
+[
+90.97,
+92.87,
+"Lo que no dejas salir poco a poco,"
+],
+[
+93.29,
+94.68,
+"un día sale de golpe."
+],
+[
+96.68,
+98.11,
+"La segunda lección:"
+],
+[
+98.98,
+99.87,
+"la grieta."
+],
+[
+101.22,
+105.26,
+"El 20 de febrero de 1943, en Michoacán,"
+],
+[
+105.7,
+111.05,
+"un campesino llamado Dionisio Pulido estaba con su esposa quemando ramas en su milpa."
+],
+[
+112.2,
+112.89,
+"De pronto,"
+],
+[
+113.39,
+115.24,
+"la tierra frente a ellos se abrió."
+],
+[
+115.92,
+117.56,
+"Una grieta que echaba humo."
+],
+[
+118.64,
+121.99,
+"En un día ya había un cerro de cincuenta metros."
+],
+[
+122.77,
+123.66,
+"En una semana,"
+],
+[
+124.14,
+124.79,
+"de cien."
+],
+[
+125.84,
+127.54,
+"Así nació el Paricutín:"
+],
+[
+128.13,
+131.12,
+"un volcán nuevo, en medio de un campo de maíz."
+],
+[
+132.35,
+134.04,
+"Todo lo grande empieza así."
+],
+[
+134.81,
+137.37,
+"Con una grieta que casi nadie toma en serio."
+],
+[
+138.12,
+138.8,
+"Una idea,"
+],
+[
+139.41,
+140.48,
+"un primer intento,"
+],
+[
+141.17,
+142.56,
+"una decisión chiquita."
+],
+[
+143.66,
+145.57,
+"Nadie ve el volcán el primer día."
+],
+[
+146.24,
+147.12,
+"Solo ven humo."
+],
+[
+148.26,
+150.6,
+"No desprecies tus comienzos pequeños."
+],
+[
+151.3,
+153.21,
+"Así empiezan las montañas."
+],
+[
+155.21,
+156.74,
+"La tercera lección:"
+],
+[
+157.58,
+158.46,
+"la ceniza."
+],
+[
+159.86,
+161.4,
+"Cuando un volcán hace erupción,"
+],
+[
+161.88,
+163.33,
+"cubre todo de ceniza."
+],
+[
+163.95,
+165.5,
+"Campos, caminos,"
+],
+[
+165.95,
+166.52,
+"techos."
+],
+[
+167.28,
+169.14,
+"Parece que ya nada va a crecer ahí."
+],
+[
+170.17,
+171.11,
+"Pero con el tiempo,"
+],
+[
+171.48,
+174.04,
+"esa ceniza se deshace y se vuelve tierra."
+],
+[
+174.87,
+176.05,
+"Y no cualquier tierra:"
+],
+[
+176.7,
+178.86,
+"algunas de las más fértiles del planeta."
+],
+[
+179.95,
+182.32,
+"Por eso hay tantos cultivos al pie de los volcanes."
+],
+[
+183.17,
+184.63,
+"Lo que un día lo quemó todo,"
+],
+[
+185.04,
+186.38,
+"después lo alimenta todo."
+],
+[
+187.76,
+189.16,
+"Hay cosas que te quemaron."
+],
+[
+189.99,
+190.72,
+"Un fracaso,"
+],
+[
+191.17,
+191.79,
+"un adiós,"
+],
+[
+192.38,
+194.22,
+"una etapa que te dejó en cenizas."
+],
+[
+195.18,
+196.41,
+"Hoy solo ves lo gris."
+],
+[
+197.24,
+199.13,
+"Pero el tiempo está trabajando debajo."
+],
+[
+200.15,
+202.94,
+"Tus cenizas también pueden volverse tierra fértil."
+],
+[
+204.94,
+206.38,
+"La cuarta lección:"
+],
+[
+206.84,
+208.0,
+"la primera flor."
+],
+[
+209.25,
+214.32,
+"En 1980 hizo erupción el monte Santa Helena, en Estados Unidos."
+],
+[
+215.15,
+219.48,
+"A su alrededor quedó una llanura de piedra pómez, gris y estéril."
+],
+[
+220.2,
+222.81,
+"Sin nada que pudiera alimentar a una planta."
+],
+[
+223.97,
+228.61,
+"Apenas un año después, los científicos encontraron ahí un lupino solitario."
+],
+[
+229.72,
+230.85,
+"Una flor pequeña."
+],
+[
+231.92,
+236.51,
+"Ese lupino tomaba nitrógeno del aire con ayuda de las bacterias de sus raíces."
+],
+[
+237.13,
+238.22,
+"Y al crecer y morir,"
+],
+[
+238.54,
+241.84,
+"fue dejando el primer suelo para las plantas que llegaron después."
+],
+[
+243.19,
+244.65,
+"Alguien tiene que ser el primero."
+],
+[
+245.77,
+246.54,
+"En tu familia,"
+],
+[
+246.93,
+247.72,
+"en tu trabajo,"
+],
+[
+248.14,
+248.86,
+"en tu barrio."
+],
+[
+249.93,
+253.24,
+"El primero en intentarlo donde parecía que nada podía crecer."
+],
+[
+254.44,
+256.4,
+"No necesitas un jardín para florecer."
+],
+[
+256.91,
+258.98,
+"A veces tú eres el que empieza el jardín."
+],
+[
+260.98,
+262.4,
+"La quinta lección:"
+],
+[
+263.02,
+264.24,
+"lo que no se ve."
+],
+[
+265.36,
+267.4,
+"En Hawái hay un volcán dormido,"
+],
+[
+267.7,
+268.67,
+"el Mauna Kea."
+],
+[
+269.2,
+271.98,
+"Sobre el mar mide poco más de cuatro mil metros."
+],
+[
+272.56,
+275.52,
+"Pero si lo mides desde su base, en el fondo del océano,"
+],
+[
+275.96,
+277.13,
+"pasa de los diez mil."
+],
+[
+277.93,
+279.4,
+"Más alto que el Everest."
+],
+[
+280.28,
+282.79,
+"Más de la mitad de esa montaña está bajo el agua."
+],
+[
+283.44,
+287.11,
+"Se fue construyendo capa por capa de lava, en la oscuridad,"
+],
+[
+287.46,
+288.78,
+"donde nadie la veía."
+],
+[
+289.88,
+291.56,
+"La gente solo ve tu cima."
+],
+[
+292.12,
+293.15,
+"Ve lo que lograste."
+],
+[
+293.78,
+297.79,
+"No las noches, los intentos, los años que nadie aplaudió."
+],
+[
+298.61,
+300.37,
+"Pero tú sabes cuánto hay debajo."
+],
+[
+301.26,
+304.71,
+"Lo más alto de ti se construyó donde nadie estaba mirando."
+],
+[
+306.71,
+308.61,
+"Al final, el volcán se calma."
+],
+[
+309.42,
+311.43,
+"La lava se enfría y se vuelve roca."
+],
+[
+312.37,
+313.71,
+"La roca se vuelve tierra."
+],
+[
+314.73,
+315.54,
+"Y en la tierra,"
+],
+[
+316.0,
+317.33,
+"algo empieza a crecer."
+],
+[
+318.64,
+319.91,
+"El fuego no fue el final."
+],
+[
+320.4,
+322.45,
+"Fue el comienzo de un paisaje nuevo."
+],
+[
+323.59,
+324.96,
+"Que lo que callas se acumula."
+],
+[
+325.57,
+327.75,
+"Que las montañas empiezan con una grieta."
+],
+[
+328.56,
+330.87,
+"Que las cenizas se vuelven tierra fértil."
+],
+[
+331.89,
+333.92,
+"Que alguien tiene que ser la primera flor."
+],
+[
+334.82,
+337.78,
+"Y que lo más alto de ti se construyó donde nadie miraba."
+],
+[
+339.03,
+340.84,
+"Tal vez hoy estás en plena erupción."
+],
+[
+341.68,
+343.34,
+"O tal vez estás en las cenizas."
+],
+[
+344.3,
+345.56,
+"Las dos cosas pasan."
+],
+[
+346.8,
+347.89,
+"Y después de las dos,"
+],
+[
+348.27,
+349.8,
+"la tierra vuelve a florecer."
+],
+[
+350.98,
+352.17,
+"No eres lo que se quemó."
+],
+[
+352.72,
+354.36,
+"Eres lo que vuelve a crecer."
+]
+],
+"total": 359.375
+}

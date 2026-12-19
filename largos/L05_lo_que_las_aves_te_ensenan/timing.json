@@ -1,0 +1,627 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 35.474286
+},
+{
+"i": 1,
+"start": 38.074,
+"dur": 42.527347
+},
+{
+"i": 2,
+"start": 82.602,
+"dur": 40.359184
+},
+{
+"i": 3,
+"start": 124.961,
+"dur": 40.045714
+},
+{
+"i": 4,
+"start": 167.007,
+"dur": 44.355918
+},
+{
+"i": 5,
+"start": 213.362,
+"dur": 45.792653
+},
+{
+"i": 6,
+"start": 261.155,
+"dur": 48.43102
+}
+],
+"cues": [
+[
+0.6,
+2.84,
+"Hay días en los que te sientes atrapado."
+],
+[
+3.69,
+4.64,
+"En el mismo lugar,"
+],
+[
+5.02,
+5.97,
+"haciendo lo mismo,"
+],
+[
+6.43,
+8.36,
+"viendo cómo los demás avanzan."
+],
+[
+9.42,
+10.86,
+"Y entonces, sin pensarlo,"
+],
+[
+11.26,
+12.33,
+"levantas la vista…"
+],
+[
+13.16,
+14.64,
+"y ves pasar una bandada."
+],
+[
+15.66,
+17.66,
+"Cientos de aves cruzando el cielo."
+],
+[
+18.38,
+20.02,
+"Sin ruido, sin prisa,"
+],
+[
+20.53,
+22.47,
+"sabiendo exactamente a dónde van."
+],
+[
+23.62,
+25.36,
+"Esas aves nunca leyeron un libro."
+],
+[
+26.04,
+28.15,
+"Pero saben cosas que a ti se te olvidaron."
+],
+[
+28.97,
+29.93,
+"Cosas sobre caer,"
+],
+[
+30.28,
+31.17,
+"sobre cansarse,"
+],
+[
+31.74,
+33.0,
+"sobre volver a empezar."
+],
+[
+34.02,
+36.07,
+"Y tienen cinco lecciones para ti."
+],
+[
+38.07,
+39.47,
+"La primera lección:"
+],
+[
+40.28,
+40.95,
+"el nido."
+],
+[
+42.05,
+43.33,
+"El nido es cálido."
+],
+[
+43.9,
+44.55,
+"Es seguro."
+],
+[
+45.32,
+46.5,
+"Ahí llega la comida,"
+],
+[
+47.13,
+48.57,
+"ahí no sopla el viento."
+],
+[
+49.74,
+52.81,
+"Pero llega un día en que el pájaro tiene que pararse en la orilla…"
+],
+[
+53.72,
+54.4,
+"y saltar."
+],
+[
+55.43,
+57.12,
+"Nadie le enseña a volar antes."
+],
+[
+57.88,
+59.43,
+"Aprende a volar mientras cae."
+],
+[
+60.72,
+62.03,
+"Tú también tienes un nido."
+],
+[
+63.02,
+64.63,
+"Ese trabajo que ya no te llena."
+],
+[
+65.47,
+66.96,
+"Esa ciudad que te queda chica."
+],
+[
+67.87,
+70.08,
+"Esa versión de ti que ya no te cabe."
+],
+[
+71.3,
+72.88,
+"Quedarte ahí se siente seguro."
+],
+[
+73.67,
+75.61,
+"Pero las alas no se hicieron para el nido."
+],
+[
+76.67,
+78.5,
+"No vas a aprender a volar en la orilla."
+],
+[
+79.06,
+80.6,
+"Vas a aprender en el salto."
+],
+[
+82.6,
+83.95,
+"La segunda lección:"
+],
+[
+84.54,
+85.36,
+"la bandada."
+],
+[
+86.5,
+88.13,
+"Mira a los gansos cuando migran:"
+],
+[
+88.65,
+89.91,
+"vuelan en forma de V."
+],
+[
+90.65,
+91.64,
+"No es adorno."
+],
+[
+92.22,
+96.16,
+"Cada ave, al aletear, levanta el aire para la que viene detrás."
+],
+[
+96.79,
+99.67,
+"Juntas llegan mucho más lejos que solas."
+],
+[
+100.58,
+102.45,
+"Y cuando la que va al frente se cansa,"
+],
+[
+102.88,
+103.93,
+"se hace hacia atrás…"
+],
+[
+104.63,
+105.92,
+"y otra toma su lugar."
+],
+[
+107.02,
+108.82,
+"Nadie va al frente todo el tiempo."
+],
+[
+109.54,
+111.55,
+"No tienes que cargar con todo tú solo."
+],
+[
+112.33,
+114.79,
+"Está bien descansar detrás de alguien un rato."
+],
+[
+115.53,
+117.2,
+"Y cuando te toque ir adelante,"
+],
+[
+117.53,
+120.25,
+"recuerda que tu esfuerzo también levanta a otros."
+],
+[
+121.12,
+122.96,
+"Nadie llega lejos volando solo."
+],
+[
+124.96,
+126.33,
+"La tercera lección:"
+],
+[
+126.94,
+128.11,
+"el aire que sube."
+],
+[
+129.35,
+134.49,
+"Las águilas casi no aletean. Pueden pasar horas en el cielo sin gastar fuerzas."
+],
+[
+135.0,
+138.89,
+"Su secreto es buscar el aire caliente que sube desde la tierra."
+],
+[
+139.59,
+140.55,
+"Abren las alas…"
+],
+[
+141.14,
+142.63,
+"y dejan que el aire las eleve."
+],
+[
+143.59,
+145.95,
+"Un águila que aletea sin parar se agota."
+],
+[
+146.65,
+149.7,
+"La que sabe esperar la corriente llega a lo más alto."
+],
+[
+150.71,
+152.4,
+"No todo se logra a la fuerza."
+],
+[
+153.18,
+156.27,
+"A veces lo más inteligente es dejar de forcejear,"
+],
+[
+156.69,
+159.18,
+"abrir las alas y esperar tu momento."
+],
+[
+160.25,
+162.2,
+"No siempre tienes que aletear más fuerte."
+],
+[
+162.7,
+165.01,
+"A veces solo tienes que aprender a planear."
+],
+[
+167.01,
+168.22,
+"La cuarta lección: la muda."
+],
+[
+169.03,
+169.78,
+"Una vez al año,"
+],
+[
+170.99,
+173.91,
+"muchas aves pierden sus plumas. Las viejas,"
+],
+[
+174.52,
+177.67,
+"las gastadas, las rotas por el viento."
+],
+[
+178.64,
+180.38,
+"Durante semanas se ven raras."
+],
+[
+181.1,
+181.86,
+"Vuelan peor."
+],
+[
+182.49,
+183.2,
+"Se esconden."
+],
+[
+183.96,
+185.16,
+"Parece que algo anda mal."
+],
+[
+186.12,
+187.41,
+"Pero no se están quebrando."
+],
+[
+187.87,
+188.89,
+"Se están renovando."
+],
+[
+189.62,
+192.66,
+"Sin soltar esas plumas, nunca crecerían las nuevas."
+],
+[
+193.63,
+196.19,
+"Hay temporadas en las que tú también te sientes así."
+],
+[
+196.9,
+197.63,
+"Sin brillo,"
+],
+[
+198.05,
+198.71,
+"más lento,"
+],
+[
+199.24,
+201.17,
+"como si estuvieras perdiendo partes de ti."
+],
+[
+202.27,
+203.71,
+"Tal vez no estás perdiendo nada."
+],
+[
+204.36,
+207.13,
+"Tal vez estás soltando lo que ya no te sirve para volar."
+],
+[
+207.93,
+211.36,
+"Lo que se cae hoy le hace espacio a lo que mañana te va a levantar."
+],
+[
+213.36,
+214.77,
+"La quinta lección:"
+],
+[
+215.43,
+216.49,
+"la migración."
+],
+[
+217.76,
+219.99,
+"Hay aves que cruzan océanos enteros."
+],
+[
+220.53,
+221.85,
+"Miles de kilómetros,"
+],
+[
+222.16,
+223.88,
+"días sin tocar tierra,"
+],
+[
+224.33,
+225.75,
+"tormentas en el camino."
+],
+[
+226.38,
+227.7,
+"No ven el lugar al que van."
+],
+[
+228.3,
+229.82,
+"No hay letreros en el cielo."
+],
+[
+230.46,
+232.44,
+"Solo saben que tienen que ir."
+],
+[
+233.26,
+234.45,
+"Y aun cansadas,"
+],
+[
+234.9,
+236.49,
+"aun con el viento en contra,"
+],
+[
+237.06,
+238.15,
+"siguen aleteando."
+],
+[
+238.9,
+241.85,
+"Porque detenerse a mitad del mar no es opción."
+],
+[
+242.85,
+244.37,
+"Hay caminos así en la vida."
+],
+[
+245.14,
+246.83,
+"Largos, solitarios,"
+],
+[
+247.18,
+248.58,
+"sin la meta a la vista."
+],
+[
+249.36,
+250.77,
+"Cuando estés en medio de uno,"
+],
+[
+251.27,
+254.59,
+"recuerda a esas aves que no vieron la orilla hasta que llegaron."
+],
+[
+255.42,
+259.16,
+"Que no veas la tierra todavía no significa que no exista."
+],
+[
+261.16,
+263.93,
+"Y un día, después de un viaje muy largo,"
+],
+[
+264.41,
+266.23,
+"la bandada ve aparecer la costa."
+],
+[
+267.4,
+269.07,
+"El sol sale sobre el agua."
+],
+[
+270.17,
+273.32,
+"Y las aves bajan, cansadas, pero completas."
+],
+[
+274.58,
+277.07,
+"Y entiendes que nunca fueron más fuertes que tú."
+],
+[
+277.8,
+279.37,
+"Solo recordaron lo que eran."
+],
+[
+280.49,
+282.28,
+"Que las alas se aprenden en el salto."
+],
+[
+283.31,
+285.3,
+"Que nadie llega lejos volando solo."
+],
+[
+286.38,
+287.72,
+"Que a veces hay que planear."
+],
+[
+288.78,
+290.96,
+"Que soltar plumas es renovarse."
+],
+[
+291.99,
+294.34,
+"Y que la tierra existe aunque no la veas."
+],
+[
+295.72,
+297.03,
+"Tú también tienes alas."
+],
+[
+298.01,
+299.32,
+"Tal vez solo se te olvidó."
+],
+[
+300.57,
+302.52,
+"Así que si hoy te sientes atrapado…"
+],
+[
+303.22,
+304.28,
+"levanta la vista."
+],
+[
+305.45,
+307.45,
+"No naciste para quedarte en el nido."
+],
+[
+308.39,
+309.59,
+"Naciste para volar."
+]
+],
+"total": 314.625
+}

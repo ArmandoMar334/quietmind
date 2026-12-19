@@ -1,0 +1,73 @@
+=== CAP 0: INTRO ===
+[calm] Hay temporadas en las que tu vida se siente como un bosque de noche.
+[softly] Todo oscuro. Ramas que no te dejan ver. Ningún camino claro.
+[pause] Y tú, en medio, sin saber hacia dónde ir.
+[thoughtful] Tal vez llevas tiempo así. Caminando entre sombras, preguntándote si algún día vas a salir.
+[serious] Y empiezas a creer que estás perdido.
+[pause] Pero los que conocen el bosque saben algo que en la ciudad nadie te cuenta.
+[softly] El bosque no te está escondiendo nada.
+[confident] El bosque enseña. Y tiene cinco lecciones para ti.
+
+=== CAP 1: EL INCENDIO ===
+[calm] La primera lección: el incendio.
+[thoughtful] Hay veranos en los que el fuego lo arrasa todo. Donde había árboles, solo quedan troncos negros y ceniza.
+[softly] Si llegas en ese momento, pensarías que ese bosque murió para siempre.
+[serious] Pero hay pinos cuyas semillas están encerradas, selladas, y solo se abren con el calor del fuego.
+[pause] El incendio que parecía el final es lo que las libera.
+[calm] Y unas semanas después, entre la ceniza, aparece lo primero verde.
+[thoughtful] Tú también has tenido incendios. Cosas que se quemaron y no volvieron.
+[softly] Pero algo en ti solo podía despertar así.
+[confident] Lo que el fuego te quitó, también lo hizo brotar.
+
+=== CAP 2: LAS RAÍCES ===
+[calm] La segunda lección: las raíces.
+[thoughtful] Desde arriba, cada árbol parece estar solo. Cada uno con su tronco, aguantando su propia tormenta.
+[softly] Pero debajo de la tierra… sus raíces se tocan. Se enredan. Se pasan agua y alimento.
+[serious] Cuando un árbol se enferma, los otros le mandan lo que necesita para seguir de pie.
+[pause] Ningún árbol fuerte es fuerte solo.
+[calm] Tú no estás hecho para cargar todo sin ayuda. Nadie lo está.
+[thoughtful] Busca a los tuyos. Deja que te sostengan cuando no puedas. Y sostén tú cuando te toque.
+[confident] Lo que se ve es el tronco. Lo que te mantiene vivo está debajo, conectado.
+
+=== CAP 3: EL VIENTO ===
+[calm] La tercera lección: el viento.
+[thoughtful] Cuando llega una tormenta fuerte, el bosque entero se sacude.
+[softly] Y hay árboles que se quedan rígidos. Duros. Sin moverse ni un centímetro.
+[serious] Esos son los que se quiebran.
+[pause] Los que sobreviven son los que se doblan. Se inclinan con el viento, casi hasta el suelo… y cuando pasa, vuelven a levantarse.
+[calm] Ser fuerte no es no moverte nunca.
+[thoughtful] Hay días en los que vas a tener que ceder, cambiar de plan, aflojar.
+[softly] Eso no es debilidad. Es lo que te permite seguir aquí mañana.
+[confident] El que no se dobla, se rompe. El que se dobla, vuelve a levantarse.
+
+=== CAP 4: LOS ANILLOS ===
+[calm] La cuarta lección: los anillos.
+[thoughtful] Si cortas un tronco, vas a ver círculos. Uno por cada año de su vida.
+[softly] Algunos anillos son anchos: años de lluvia, de sol, de crecer sin esfuerzo.
+[serious] Y otros son delgadísimos. Años de sequía, de frío, en los que el árbol apenas sobrevivió.
+[pause] Pero esos anillos delgados son la madera más dura del tronco.
+[calm] Tus años difíciles no se borran. Se quedan dentro de ti.
+[thoughtful] Y aunque nadie los vea desde afuera, son los que te sostienen cuando el viento sopla.
+[confident] Los años que casi te rompen son los que hoy te hacen firme.
+
+=== CAP 5: EL ÁRBOL CAÍDO ===
+[calm] La quinta lección: el árbol caído.
+[thoughtful] Un día, un árbol enorme se cae. Después de cien años de pie, queda tirado en el suelo del bosque.
+[softly] Y cualquiera pensaría que ahí terminó su historia.
+[serious] Pero sobre ese tronco caído empiezan a crecer musgo, hongos, helechos… y árboles nuevos.
+[pause] Su caída se convierte en el suelo de lo que viene.
+[calm] Tú también te has caído. Y tal vez sentiste que ahí se acababa todo.
+[thoughtful] Pero lo que aprendiste en el suelo es exactamente de lo que va a crecer tu siguiente etapa.
+[softly] No te avergüences de tus caídas.
+[confident] Ninguna caída es el final si algo nuevo crece de ella.
+
+=== CAP 6: CIERRE ===
+[calm] Y un día, después de tanto caminar entre sombras, la luz empieza a entrar entre las ramas.
+[softly] La neblina se levanta. Y el bosque, que parecía tan oscuro, se llena de oro.
+[thoughtful] Y te das cuenta de que nunca estuviste perdido.
+[calm] El bosque te estaba enseñando. Que del fuego brota vida. Que nadie es fuerte solo. Que doblarte no es romperte. Que tus años duros te hacen firme. Y que de cada caída crece algo nuevo.
+[pause] Ya no eres el mismo que entró al bosque.
+[serious] Ahora sabes cómo crece un árbol.
+[long pause] Así que si hoy todo se ve oscuro… no tengas miedo.
+[softly] No te estás perdiendo.
+[confident] Estás creciendo.
