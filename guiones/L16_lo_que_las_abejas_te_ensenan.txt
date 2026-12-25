@@ -1,0 +1,65 @@
+=== CAP 0: INTRO ===
+[calm] Una abeja sola parece poca cosa. Cabe en la punta de tu dedo, y su vida pasa casi sin que nadie la note.
+[softly] Pero junta a miles, y construyen ciudades de cera, guardan el sol del verano en celdas doradas y sobreviven inviernos que matarían a cualquiera.
+[thoughtful] Nadie les grita órdenes. Nadie les explica el plan.
+[pause] Y aun así saben hacer algo que a nosotros nos cuesta toda la vida: trabajar juntas sin perderse.
+[serious] Si alguna vez sentiste que tu esfuerzo era demasiado pequeño para importar… esto es para ti.
+[confident] Estas son cinco lecciones que te enseñan las abejas.
+
+=== CAP 1: LA DANZA ===
+[calm] La primera lección: la danza.
+[thoughtful] Cuando una abeja encuentra un campo lleno de flores, no se queda con él. Vuelve a la colmena, se para entre sus hermanas y empieza a bailar.
+[softly] Un científico, Karl von Frisch, pasó años mirándolas hasta entenderlo: ese baile dice hacia dónde volar y qué tan lejos están las flores. Es un mapa hecho con el cuerpo.
+[serious] La abeja que encontró el camino no se lo guarda. Lo enseña.
+[pause] Tú también has encontrado cosas.
+[calm] Algo que te sacó de un mal momento. Un libro, una costumbre, una persona, una forma de ver la vida.
+[thoughtful] Alguien cerca de ti todavía está buscando eso mismo.
+[confident] Cuando encuentres el camino, vuelve y enséñalo.
+
+=== CAP 2: LA GOTA ===
+[calm] La segunda lección: la gota.
+[thoughtful] En toda su vida, una abeja obrera produce más o menos la doceava parte de una cucharadita de miel. Una gota. Eso es todo.
+[softly] Vuela de flor en flor, día tras día, y al final deja apenas eso.
+[serious] Pero cada frasco de miel que has visto está hecho de miles de esas gotas. De miles de vidas que nunca vieron el frasco lleno.
+[pause] A veces sientes que lo que haces no alcanza.
+[calm] Que tu trabajo, tu ayuda, tu esfuerzo de todos los días es demasiado poco para cambiar algo.
+[thoughtful] Pero nada grande se hizo de otra manera.
+[confident] Tu gota no es poca cosa. Es la forma en que se llena el frasco.
+
+=== CAP 3: EL INVIERNO ===
+[calm] La tercera lección: el invierno.
+[thoughtful] Cuando llega el frío, las abejas no se van a ningún lado. Se juntan. Miles de ellas forman una bola apretada dentro de la colmena.
+[softly] Y para calentarse, tensan los músculos de las alas sin mover las alas. Así, mientras afuera todo se congela, en el centro de la bola el calor se mantiene.
+[serious] Ninguna abeja sobrevive el invierno sola. Pero juntas, sí.
+[pause] Tú también vas a tener inviernos.
+[calm] Temporadas frías, en las que lo único que quieres es encerrarte y no hablar con nadie.
+[thoughtful] Justo ahí es cuando más necesitas a los tuyos. Y cuando ellos más te necesitan a ti.
+[confident] Cuando hace frío, no te alejes. Acércate.
+
+=== CAP 4: EL ENJAMBRE ===
+[calm] La cuarta lección: el enjambre.
+[thoughtful] Cuando una colmena crece demasiado, miles de abejas se van con la reina a buscar una casa nueva. Pero la reina no decide a dónde.
+[softly] Deciden cientos de exploradoras. Cada una sale a buscar un hueco, regresa y baila por su lugar. Mientras mejor es el sitio, con más ganas baila.
+[serious] Las demás van a verlo. Y si les gusta, se suman a ese baile. Poco a poco gana la mejor opción. No la de la abeja más importante. La mejor.
+[pause] En tu vida, muchas veces gana la voz que grita más fuerte.
+[calm] Antes de decidir algo grande, mira las opciones, escucha, y ve a verlo tú.
+[confident] Una buena decisión no necesita al que grita más fuerte.
+
+=== CAP 5: LAS ALAS ===
+[calm] La quinta lección: las alas.
+[thoughtful] En 1934, un libro francés sobre el vuelo de los insectos dejó una idea que se repitió durante décadas: según los cálculos, el abejorro no debería poder volar.
+[softly] Cuerpo demasiado pesado. Alas demasiado pequeñas.
+[serious] Pero el abejorro volaba igual. El error no estaba en él, estaba en la cuenta: lo habían medido como a un avión, con alas rígidas. Y sus alas no son así. Se doblan, giran y baten rapidísimo, en golpes cortos.
+[pause] A ti también te han hecho cuentas.
+[calm] Que no te da, que no es para ti, que alguien como tú no llega.
+[thoughtful] Tal vez no estás mal hecho. Tal vez te midieron con la regla equivocada.
+[confident] Si te dicen que es imposible, revisa con qué regla te están midiendo.
+
+=== CAP 6: CIERRE ===
+[calm] Al final del verano, la colmena huele a miel. Cada celda llena es el trabajo de alguien que ya no está para verla.
+[softly] Y aun así, la colmena sigue.
+[thoughtful] Que lo que encuentras es para compartirlo. Que tu gota llena el frasco. Que en invierno nadie se salva solo. Que gana la mejor idea, no el grito más fuerte. Y que nadie sabe hasta dónde llegan tus alas.
+[pause] Tal vez hoy sientes que eres solo una abeja.
+[serious] Pequeña. Una entre miles.
+[long pause] Pero así es como se hace todo lo dulce de este mundo.
+[confident] No eres poca cosa. Eres parte de algo que vuela.

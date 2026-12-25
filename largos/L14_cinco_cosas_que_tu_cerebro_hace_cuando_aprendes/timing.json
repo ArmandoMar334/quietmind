@@ -1,0 +1,552 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 32.835918
+},
+{
+"i": 1,
+"start": 35.436,
+"dur": 46.759184
+},
+{
+"i": 2,
+"start": 84.195,
+"dur": 48.770612
+},
+{
+"i": 3,
+"start": 134.966,
+"dur": 48.770612
+},
+{
+"i": 4,
+"start": 185.736,
+"dur": 50.912653
+},
+{
+"i": 5,
+"start": 238.649,
+"dur": 51.800816
+},
+{
+"i": 6,
+"start": 292.45,
+"dur": 37.32898
+}
+],
+"cues": [
+[
+0.6,
+2.02,
+"Lees algo tres veces."
+],
+[
+2.53,
+3.38,
+"Lo subrayas."
+],
+[
+4.14,
+5.62,
+"Sientes que ya te lo sabes."
+],
+[
+6.64,
+9.77,
+"Y una semana después… casi no queda nada."
+],
+[
+10.84,
+12.19,
+"No es que tengas mala memoria."
+],
+[
+12.78,
+15.41,
+"Es que nadie te explicó cómo aprende tu cerebro."
+],
+[
+16.51,
+20.74,
+"Desde hace más de cien años, los investigadores lo estudian con experimentos."
+],
+[
+21.38,
+25.28,
+"Y lo que encontraron va en contra de casi todo lo que hacemos para estudiar."
+],
+[
+26.41,
+29.65,
+"Estas son cinco cosas que tu cerebro hace cuando aprendes."
+],
+[
+30.44,
+32.54,
+"Y cómo usarlas para que lo que aprendes,"
+],
+[
+32.88,
+33.44,
+"se quede."
+],
+[
+35.44,
+36.59,
+"Aprendes algo hoy."
+],
+[
+37.3,
+39.34,
+"Y mañana ya se te fue buena parte."
+],
+[
+40.17,
+40.64,
+"Te suena?"
+],
+[
+41.74,
+47.78,
+"En 1885, el alemán Hermann Ebbinghaus se usó a sí mismo como sujeto de prueba."
+],
+[
+48.85,
+54.81,
+"Memorizó listas de sílabas sin sentido y midió cuánto olvidaba con el paso de las horas y de los días."
+],
+[
+56.07,
+57.23,
+"Encontró una curva:"
+],
+[
+57.76,
+60.35,
+"casi todo lo que se olvida, se olvida al principio."
+],
+[
+61.16,
+63.48,
+"Después, el olvido se vuelve más lento."
+],
+[
+64.78,
+69.05,
+"En 2015, dos investigadores de Ámsterdam repitieron su experimento."
+],
+[
+69.8,
+71.28,
+"Y la curva volvió a aparecer."
+],
+[
+72.37,
+74.94,
+"Olvidar no significa que no sirvas para aprender."
+],
+[
+75.9,
+77.65,
+"Así funciona la memoria de todos."
+],
+[
+78.43,
+79.58,
+"Olvidar no es fallar."
+],
+[
+80.35,
+82.2,
+"Es la señal de que toca repasar."
+],
+[
+84.2,
+86.87,
+"Una noche entera estudiando antes del examen."
+],
+[
+87.63,
+91.3,
+"Pasas… y a las pocas semanas ya no recuerdas casi nada."
+],
+[
+91.91,
+92.88,
+"En 2006,"
+],
+[
+93.19,
+100.32,
+"un equipo encabezado por Nicholas Cepeda revisó trescientos diecisiete experimentos sobre cómo repartir el estudio."
+],
+[
+100.99,
+103.58,
+"El resultado se repitió una y otra vez:"
+],
+[
+104.14,
+108.68,
+"repasar en sesiones separadas deja más memoria que repasar todo de golpe."
+],
+[
+109.38,
+113.61,
+"Y entre más tiempo quieres recordarlo, más conviene separar los repasos."
+],
+[
+114.55,
+116.22,
+"Se llama el efecto de espaciado."
+],
+[
+116.88,
+120.59,
+"Y sirve igual para un idioma, un instrumento o tu trabajo."
+],
+[
+121.7,
+126.54,
+"Tres repasos cortos en días distintos suelen dejar más que una sola sesión larga."
+],
+[
+127.34,
+128.59,
+"Lo que aprendes de golpe,"
+],
+[
+128.92,
+129.84,
+"se va de golpe."
+],
+[
+130.49,
+132.01,
+"Lo que aprendes poco a poco,"
+],
+[
+132.35,
+132.97,
+"se queda."
+],
+[
+134.97,
+136.64,
+"Volver a leer se siente bien."
+],
+[
+137.26,
+138.69,
+"Todo te parece conocido."
+],
+[
+139.37,
+140.82,
+"Pero esa sensación engaña."
+],
+[
+141.68,
+142.64,
+"En 2006,"
+],
+[
+143.01,
+145.2,
+"Henry Roediger y Jeffrey Karpicke pidieron"
+],
+[
+145.56,
+148.01,
+"a unos estudiantes que leyeran un texto."
+],
+[
+148.82,
+150.16,
+"Unos lo volvieron a leer."
+],
+[
+151.0,
+154.53,
+"Otros cerraron el texto y escribieron todo lo que recordaban."
+],
+[
+155.33,
+156.83,
+"Cinco minutos después,"
+],
+[
+157.13,
+158.79,
+"los que releyeron iban ganando."
+],
+[
+159.6,
+160.89,
+"Pero una semana después,"
+],
+[
+161.26,
+164.59,
+"los que se pusieron a prueba recordaban el sesenta y uno por ciento."
+],
+[
+165.48,
+167.82,
+"Los que releyeron, solo el cuarenta."
+],
+[
+168.97,
+173.21,
+"Sacar la información de tu cabeza la fortalece más que volver a meterla."
+],
+[
+174.4,
+175.24,
+"Cierra el libro."
+],
+[
+175.89,
+177.26,
+"Pregúntate qué recuerdas."
+],
+[
+177.9,
+178.89,
+"Y luego revisa."
+],
+[
+179.92,
+181.31,
+"No aprendes cuando relees."
+],
+[
+181.82,
+183.74,
+"Aprendes cuando intentas recordar."
+],
+[
+185.74,
+189.27,
+"Alguien te da la respuesta y se te olvida."
+],
+[
+189.74,
+190.47,
+"La encuentras tú…"
+],
+[
+191.66,
+193.58,
+"y se te queda. En 1978,"
+],
+[
+193.96,
+198.29,
+"Norman Slamecka y Peter Graf hicieron un experimento sencillo."
+],
+[
+199.05,
+203.54,
+"A unas personas les mostraban pares de palabras, como \"rápido, veloz\"."
+],
+[
+204.46,
+208.82,
+"A otras les daban solo \"rápido\", la pista \"sinónimo\" y la primera letra."
+],
+[
+209.75,
+211.63,
+"Ellas tenían que encontrar la palabra."
+],
+[
+212.72,
+218.6,
+"Después, las palabras que habían generado ellas mismas se recordaban mejor que las que solo habían leído."
+],
+[
+219.34,
+221.26,
+"Se llama el efecto de generación:"
+],
+[
+221.72,
+226.07,
+"lo que produces con tu propia cabeza, aunque cueste un poco, deja más huella."
+],
+[
+227.07,
+229.67,
+"Antes de ver la respuesta, intenta adivinarla."
+],
+[
+230.37,
+231.85,
+"Explícalo con tus palabras."
+],
+[
+232.7,
+234.25,
+"Lo que te dan, se olvida."
+],
+[
+234.65,
+236.65,
+"Lo que construyes tú, se queda."
+],
+[
+238.65,
+241.66,
+"Cuando algo cuesta, sientes que no estás aprendiendo."
+],
+[
+242.1,
+243.85,
+"Muchas veces es al revés. En 2008,"
+],
+[
+244.98,
+248.07,
+"Nate Kornell y Robert Bjork mostraron"
+],
+[
+248.42,
+250.58,
+"pinturas de doce artistas."
+],
+[
+251.33,
+253.77,
+"A veces, todas las de un pintor seguidas."
+],
+[
+254.13,
+256.54,
+"Otras veces, mezcladas con las de otros."
+],
+[
+257.68,
+260.53,
+"Después había que adivinar el autor de pinturas nuevas."
+],
+[
+261.38,
+263.36,
+"Mezclarlas funcionó mucho mejor."
+],
+[
+264.19,
+269.57,
+"Pero el setenta y ocho por ciento de los participantes creyó que verlas seguidas era igual o mejor."
+],
+[
+270.81,
+273.56,
+"Los investigadores lo llaman dificultades deseables:"
+],
+[
+274.0,
+278.27,
+"lo que se siente lento y difícil al practicar suele ser lo que más deja."
+],
+[
+279.42,
+282.56,
+"Si te equivocas más al practicar así, no te preocupes."
+],
+[
+282.91,
+284.33,
+"Tu cerebro está trabajando."
+],
+[
+285.44,
+288.17,
+"Que se sienta fácil no significa que estés aprendiendo."
+],
+[
+288.59,
+290.45,
+"Si cuesta, está funcionando."
+],
+[
+292.45,
+294.19,
+"Olvidar es parte del plan."
+],
+[
+294.81,
+297.24,
+"Poco y seguido gana a mucho de golpe."
+],
+[
+298.3,
+300.26,
+"Recordar enseña más que releer."
+],
+[
+301.3,
+302.48,
+"Lo que construyes tú,"
+],
+[
+302.91,
+303.44,
+"se queda."
+],
+[
+304.16,
+305.01,
+"Y lo que cuesta,"
+],
+[
+305.55,
+306.95,
+"suele ser lo que funciona."
+],
+[
+308.05,
+310.89,
+"Nada de esto depende de qué tan inteligente seas."
+],
+[
+311.58,
+313.19,
+"Depende de cómo practicas."
+],
+[
+314.55,
+317.21,
+"Tu cerebro no está hecho para guardar todo a la primera."
+],
+[
+317.92,
+320.26,
+"Está hecho para guardar lo que vuelves a buscar."
+],
+[
+321.64,
+323.79,
+"Así que la próxima vez que algo se te olvide,"
+],
+[
+324.25,
+325.05,
+"no te rindas."
+],
+[
+325.93,
+327.08,
+"No naciste sabiendo."
+],
+[
+327.63,
+329.78,
+"Pero tu cerebro nació sabiendo aprender."
+]
+],
+"total": 334.7916666666667
+}

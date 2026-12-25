@@ -1,0 +1,637 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 40.986122
+},
+{
+"i": 1,
+"start": 43.586,
+"dur": 50.442449
+},
+{
+"i": 2,
+"start": 96.029,
+"dur": 50.677551
+},
+{
+"i": 3,
+"start": 148.706,
+"dur": 47.490612
+},
+{
+"i": 4,
+"start": 198.197,
+"dur": 50.912653
+},
+{
+"i": 5,
+"start": 251.109,
+"dur": 52.427755
+},
+{
+"i": 6,
+"start": 305.537,
+"dur": 42.44898
+}
+],
+"cues": [
+[
+0.6,
+2.73,
+"Una abeja sola parece poca cosa."
+],
+[
+3.78,
+5.18,
+"Cabe en la punta de tu dedo,"
+],
+[
+5.74,
+8.21,
+"y su vida pasa casi sin que nadie la note."
+],
+[
+9.28,
+12.41,
+"Pero junta a miles, y construyen ciudades de cera,"
+],
+[
+13.16,
+15.49,
+"guardan el sol del verano en celdas"
+],
+[
+15.95,
+18.41,
+"doradas y sobreviven inviernos que matarían a cualquiera."
+],
+[
+19.61,
+20.95,
+"Nadie les grita órdenes."
+],
+[
+21.74,
+23.14,
+"Nadie les explica el plan."
+],
+[
+24.36,
+28.01,
+"Y aun así saben hacer algo que a nosotros nos cuesta toda la vida:"
+],
+[
+29.09,
+31.0,
+"trabajar juntas sin perderse."
+],
+[
+32.19,
+35.88,
+"Si alguna vez sentiste que tu esfuerzo era demasiado pequeño para importar…"
+],
+[
+37.02,
+37.92,
+"esto es para ti."
+],
+[
+38.77,
+41.59,
+"Estas son cinco lecciones que te enseñan las abejas."
+],
+[
+43.59,
+44.86,
+"La primera lección:"
+],
+[
+45.58,
+46.26,
+"la danza."
+],
+[
+47.35,
+51.4,
+"Cuando una abeja encuentra un campo lleno de flores, no se queda con él."
+],
+[
+52.11,
+55.02,
+"Vuelve a la colmena, se para entre sus hermanas y empieza a bailar."
+],
+[
+55.42,
+56.62,
+"Un científico,"
+],
+[
+57.8,
+58.76,
+"Karl von Frisch,"
+],
+[
+59.11,
+62.55,
+"pasó años mirándolas hasta entenderlo:"
+],
+[
+63.15,
+67.61,
+"ese baile dice hacia dónde volar y qué tan lejos están las flores."
+],
+[
+68.3,
+69.99,
+"Es un mapa hecho con el cuerpo."
+],
+[
+71.05,
+73.65,
+"La abeja que encontró el camino no se lo guarda."
+],
+[
+74.34,
+75.01,
+"Lo enseña."
+],
+[
+76.06,
+77.72,
+"Tú también has encontrado cosas."
+],
+[
+78.55,
+80.3,
+"Algo que te sacó de un mal momento."
+],
+[
+80.91,
+82.59,
+"Un libro, una costumbre,"
+],
+[
+83.01,
+83.71,
+"una persona,"
+],
+[
+84.24,
+85.51,
+"una forma de ver la vida."
+],
+[
+86.43,
+89.54,
+"Alguien cerca de ti todavía está buscando eso mismo."
+],
+[
+90.57,
+92.06,
+"Cuando encuentres el camino,"
+],
+[
+92.68,
+94.03,
+"vuelve y enséñalo."
+],
+[
+96.03,
+97.51,
+"La segunda lección:"
+],
+[
+98.39,
+99.2,
+"la gota."
+],
+[
+100.37,
+107.21,
+"En toda su vida, una abeja obrera produce más o menos la doceava parte de una cucharadita de miel."
+],
+[
+108.05,
+108.8,
+"Una gota."
+],
+[
+109.37,
+110.03,
+"Eso es todo."
+],
+[
+110.88,
+112.36,
+"Vuela de flor en flor,"
+],
+[
+112.69,
+113.76,
+"día tras día,"
+],
+[
+114.18,
+116.79,
+"y al final deja apenas eso."
+],
+[
+117.63,
+122.19,
+"Pero cada frasco de miel que has visto está hecho de miles de esas gotas."
+],
+[
+122.88,
+126.81,
+"De miles de vidas que nunca vieron el frasco lleno."
+],
+[
+127.54,
+130.45,
+"A veces sientes que lo que haces no alcanza. Que tu trabajo, tu ayuda,"
+],
+[
+131.24,
+135.15,
+"tu esfuerzo de todos los días es demasiado"
+],
+[
+135.51,
+137.53,
+"poco para cambiar algo."
+],
+[
+138.57,
+140.87,
+"Pero nada grande se hizo de otra manera."
+],
+[
+141.73,
+143.61,
+"Tu gota no es poca cosa."
+],
+[
+144.25,
+146.71,
+"Es la forma en que se llena el frasco."
+],
+[
+148.71,
+150.1,
+"La tercera lección:"
+],
+[
+150.82,
+151.62,
+"el invierno."
+],
+[
+152.86,
+155.94,
+"Cuando llega el frío, las abejas no se van a ningún lado."
+],
+[
+156.56,
+157.18,
+"Se juntan."
+],
+[
+157.83,
+161.29,
+"Miles de ellas forman una bola apretada dentro de la colmena."
+],
+[
+161.71,
+166.16,
+"Y para calentarse, tensan los músculos de las alas sin mover las alas."
+],
+[
+166.84,
+169.25,
+"Así, mientras afuera todo se congela,"
+],
+[
+169.64,
+172.43,
+"en el centro de la bola el calor se mantiene."
+],
+[
+173.32,
+175.63,
+"Ninguna abeja sobrevive el invierno sola."
+],
+[
+176.29,
+177.77,
+"Pero juntas, sí."
+],
+[
+178.68,
+180.46,
+"Tú también vas a tener inviernos."
+],
+[
+180.92,
+185.79,
+"Temporadas frías, en las que lo único que quieres es encerrarte y no hablar con nadie."
+],
+[
+186.53,
+189.53,
+"Justo ahí es cuando más necesitas a los tuyos."
+],
+[
+190.12,
+192.26,
+"Y cuando ellos más te necesitan a ti."
+],
+[
+193.04,
+194.99,
+"Cuando hace frío, no te alejes."
+],
+[
+195.51,
+196.2,
+"Acércate."
+],
+[
+198.2,
+199.68,
+"La cuarta lección:"
+],
+[
+200.27,
+201.09,
+"el enjambre."
+],
+[
+202.2,
+207.52,
+"Cuando una colmena crece demasiado, miles de abejas se van con la reina a buscar una casa nueva."
+],
+[
+208.33,
+210.27,
+"Pero la reina no decide a dónde."
+],
+[
+211.21,
+213.54,
+"Deciden cientos de exploradoras."
+],
+[
+214.06,
+215.69,
+"Cada una sale a buscar un hueco,"
+],
+[
+216.09,
+218.22,
+"regresa y baila por su lugar."
+],
+[
+218.99,
+220.69,
+"Mientras mejor es el sitio,"
+],
+[
+221.15,
+222.35,
+"con más ganas baila."
+],
+[
+223.17,
+224.27,
+"Las demás van a verlo."
+],
+[
+224.93,
+225.88,
+"Y si les gusta,"
+],
+[
+226.25,
+227.55,
+"se suman a ese baile."
+],
+[
+228.37,
+230.19,
+"Poco a poco gana la mejor opción."
+],
+[
+231.05,
+232.82,
+"No la de la abeja más importante."
+],
+[
+233.58,
+234.26,
+"La mejor."
+],
+[
+235.28,
+235.91,
+"En tu vida,"
+],
+[
+236.3,
+238.86,
+"muchas veces gana la voz que grita más fuerte."
+],
+[
+239.85,
+242.85,
+"Antes de decidir algo grande, mira las opciones,"
+],
+[
+243.15,
+243.78,
+"escucha,"
+],
+[
+244.19,
+245.15,
+"y ve a verlo tú."
+],
+[
+246.01,
+249.11,
+"Una buena decisión no necesita al que grita más fuerte."
+],
+[
+251.11,
+252.29,
+"La quinta lección:"
+],
+[
+253.13,
+253.99,
+"las alas. En 1934,"
+],
+[
+255.08,
+262.2,
+"un libro francés sobre el vuelo de los insectos dejó una idea que se repitió durante décadas:"
+],
+[
+262.81,
+266.25,
+"según los cálculos, el abejorro no debería poder volar."
+],
+[
+267.11,
+268.5,
+"Cuerpo demasiado pesado."
+],
+[
+268.9,
+270.37,
+"Alas demasiado pequeñas."
+],
+[
+271.29,
+272.96,
+"Pero el abejorro volaba igual."
+],
+[
+273.66,
+275.09,
+"El error no estaba en él,"
+],
+[
+275.42,
+276.43,
+"estaba en la cuenta:"
+],
+[
+276.97,
+280.34,
+"lo habían medido como a un avión, con alas rígidas."
+],
+[
+281.22,
+282.65,
+"Y sus alas no son así."
+],
+[
+283.36,
+287.52,
+"Se doblan, giran y baten rapidísimo, en golpes cortos."
+],
+[
+288.44,
+290.01,
+"A ti también te han hecho cuentas."
+],
+[
+290.61,
+292.26,
+"Que no te da, que no es para ti,"
+],
+[
+292.67,
+294.11,
+"que alguien como tú no llega."
+],
+[
+295.01,
+296.27,
+"Tal vez no estás mal hecho."
+],
+[
+296.84,
+298.94,
+"Tal vez te midieron con la regla equivocada."
+],
+[
+299.76,
+303.54,
+"Si te dicen que es imposible, revisa con qué regla te están midiendo."
+],
+[
+305.54,
+308.56,
+"Al final del verano, la colmena huele a miel."
+],
+[
+309.27,
+313.13,
+"Cada celda llena es el trabajo de alguien que ya no está para verla."
+],
+[
+314.02,
+314.83,
+"Y aun así,"
+],
+[
+315.32,
+316.37,
+"la colmena sigue."
+],
+[
+317.75,
+319.86,
+"Que lo que encuentras es para compartirlo."
+],
+[
+320.74,
+322.29,
+"Que tu gota llena el frasco."
+],
+[
+323.11,
+325.22,
+"Que en invierno nadie se salva solo."
+],
+[
+326.22,
+327.43,
+"Que gana la mejor idea,"
+],
+[
+327.8,
+329.0,
+"no el grito más fuerte."
+],
+[
+329.98,
+332.49,
+"Y que nadie sabe hasta dónde llegan tus alas."
+],
+[
+333.77,
+336.12,
+"Tal vez hoy sientes que eres solo una abeja."
+],
+[
+336.95,
+337.45,
+"Pequeña."
+],
+[
+338.23,
+339.23,
+"Una entre miles."
+],
+[
+340.41,
+343.42,
+"Pero así es como se hace todo lo dulce de este mundo."
+],
+[
+344.57,
+345.65,
+"No eres poca cosa."
+],
+[
+346.4,
+347.99,
+"Eres parte de algo que vuela."
+]
+],
+"total": 353.0
+}

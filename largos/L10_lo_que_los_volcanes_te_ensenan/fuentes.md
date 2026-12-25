@@ -1,0 +1,11 @@
+# L10 · Lo que los volcanes te enseñan — fuentes
+
+- [USGS · FIRE and MUD: The Volcano's Hazards (Newhall et al.)](https://pubs.usgs.gov/pinatubo/newhall/) — Pinatubo: "the 500-year repose that preceded that eruption"; antes de 1991 era "an inconspicuous volcano" que la población de las tierras bajas "barely knew".
+- [NASA · Mount Pinatubo erupted 26 years ago](https://science.nasa.gov/earth/mount-pinatubo-philippines-erupted-26-years-ago) — Pinatubo "had likely been dormant for hundreds of years" y despertó en 1991.
+- [San Diego State University · How Volcanoes Work: Paricutin](https://volcanoes.sdsu.edu/Paricutin.html) — 20 de febrero de 1943, Dionisio Pulido y su esposa Paula quemaban ramas en su milpa; la tierra se abrió en una grieta; cono de 50 m en 24 horas y 100 m en una semana.
+- [USGS · Paricutín volcano, 1945 (foto)](https://www.usgs.gov/media/images/celedonia-tipacua-par-cutin-volcano-background-1945) — surgió en un campo de maíz en 1943 y estuvo en erupción nueve años.
+- [British Geological Survey · Living with volcanoes](https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/living-with-volcanoes/) — la roca y la ceniza volcánica al meteorizarse producen "extremely fertile soils"; por eso la tierra cerca de un volcán suele ser buena para la agricultura.
+- [UC Santa Barbara · Soils from Volcanoes](https://volcanology.geol.ucsb.edu/soil.htm) — los depósitos volcánicos pueden volverse "some of the richest agricultural lands on earth".
+- [Washington State Magazine · Mount St. Helens, the perfect laboratory](https://magazine.wsu.edu/2004/02/01/mount-st-helens-the-perfect-laboratory/) — un lupino solitario "barely a year after the eruption"; fija nitrógeno con bacterias de sus raíces; al crecer y morir aportó materia orgánica para reconstruir el suelo.
+- [USGS · Ecology of Mount St. Helens National Monument](https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-mount-st-helens-national-monument) — la llanura de pómez se reverdeció "beginning with the prairie lupine".
+- [USGS · How big are Hawaiian volcanoes?](https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes) — Mauna Kea: 4,205 m sobre el nivel del mar, unos 6,000 m bajo el mar, altura total cerca de 10,211 m (el Everest mide 8,849 m sobre el nivel del mar).

@@ -1,0 +1,67 @@
+=== CAP 0: INTRO ===
+[calm] Hay montañas que duermen. Durante siglos parecen tranquilas: árboles en las laderas, pueblos al pie, nubes en la cima.
+[softly] Pero por dentro, muy abajo, algo se sigue moviendo.
+[thoughtful] Un volcán es la tierra recordándonos que nada está terminado. Que lo que parece quieto, sigue vivo.
+[pause] Y que hasta el fuego, con el tiempo, se convierte en suelo para crecer.
+[serious] Si alguna vez sentiste que algo ardía dentro de ti… esto es para ti.
+[confident] Estas son cinco lecciones que te enseñan los volcanes.
+
+=== CAP 1: LA PRESIÓN ===
+[calm] La primera lección: la presión.
+[thoughtful] En Filipinas hay un volcán llamado Pinatubo. Durante unos quinientos años estuvo en silencio. Mucha gente que vivía cerca ni siquiera sabía que era un volcán.
+[softly] Pero abajo, el magma y los gases se seguían juntando. Sin ruido. Sin que nadie lo viera.
+[serious] Y en 1991, la montaña despertó.
+[pause] Tú también guardas cosas así.
+[calm] Lo que no dices. Lo que te tragas para no molestar. Lo que te repites que no es nada.
+[thoughtful] No desaparece por callarlo. Se acumula.
+[softly] Así que suéltalo de a poco: háblalo, escríbelo, compártelo con alguien de confianza.
+[confident] Lo que no dejas salir poco a poco, un día sale de golpe.
+
+=== CAP 2: LA GRIETA ===
+[calm] La segunda lección: la grieta.
+[thoughtful] El 20 de febrero de 1943, en Michoacán, un campesino llamado Dionisio Pulido estaba con su esposa quemando ramas en su milpa.
+[softly] De pronto, la tierra frente a ellos se abrió. Una grieta que echaba humo.
+[serious] En un día ya había un cerro de cincuenta metros. En una semana, de cien. Así nació el Paricutín: un volcán nuevo, en medio de un campo de maíz.
+[pause] Todo lo grande empieza así.
+[calm] Con una grieta que casi nadie toma en serio. Una idea, un primer intento, una decisión chiquita.
+[thoughtful] Nadie ve el volcán el primer día. Solo ven humo.
+[confident] No desprecies tus comienzos pequeños. Así empiezan las montañas.
+
+=== CAP 3: LA CENIZA ===
+[calm] La tercera lección: la ceniza.
+[thoughtful] Cuando un volcán hace erupción, cubre todo de ceniza. Campos, caminos, techos. Parece que ya nada va a crecer ahí.
+[softly] Pero con el tiempo, esa ceniza se deshace y se vuelve tierra. Y no cualquier tierra: algunas de las más fértiles del planeta.
+[serious] Por eso hay tantos cultivos al pie de los volcanes. Lo que un día lo quemó todo, después lo alimenta todo.
+[pause] Hay cosas que te quemaron.
+[calm] Un fracaso, un adiós, una etapa que te dejó en cenizas.
+[thoughtful] Hoy solo ves lo gris. Pero el tiempo está trabajando debajo.
+[confident] Tus cenizas también pueden volverse tierra fértil.
+
+=== CAP 4: LA PRIMERA FLOR ===
+[calm] La cuarta lección: la primera flor.
+[thoughtful] En 1980 hizo erupción el monte Santa Helena, en Estados Unidos. A su alrededor quedó una llanura de piedra pómez, gris y estéril. Sin nada que pudiera alimentar a una planta.
+[softly] Apenas un año después, los científicos encontraron ahí un lupino solitario. Una flor pequeña.
+[serious] Ese lupino tomaba nitrógeno del aire con ayuda de las bacterias de sus raíces. Y al crecer y morir, fue dejando el primer suelo para las plantas que llegaron después.
+[pause] Alguien tiene que ser el primero.
+[calm] En tu familia, en tu trabajo, en tu barrio. El primero en intentarlo donde parecía que nada podía crecer.
+[confident] No necesitas un jardín para florecer. A veces tú eres el que empieza el jardín.
+
+=== CAP 5: LO QUE NO SE VE ===
+[calm] La quinta lección: lo que no se ve.
+[thoughtful] En Hawái hay un volcán dormido, el Mauna Kea. Sobre el mar mide poco más de cuatro mil metros.
+[softly] Pero si lo mides desde su base, en el fondo del océano, pasa de los diez mil. Más alto que el Everest.
+[serious] Más de la mitad de esa montaña está bajo el agua. Se fue construyendo capa por capa de lava, en la oscuridad, donde nadie la veía.
+[pause] La gente solo ve tu cima.
+[calm] Ve lo que lograste. No las noches, los intentos, los años que nadie aplaudió.
+[thoughtful] Pero tú sabes cuánto hay debajo.
+[confident] Lo más alto de ti se construyó donde nadie estaba mirando.
+
+=== CAP 6: CIERRE ===
+[calm] Al final, el volcán se calma. La lava se enfría y se vuelve roca. La roca se vuelve tierra. Y en la tierra, algo empieza a crecer.
+[softly] El fuego no fue el final. Fue el comienzo de un paisaje nuevo.
+[thoughtful] Que lo que callas se acumula. Que las montañas empiezan con una grieta. Que las cenizas se vuelven tierra fértil. Que alguien tiene que ser la primera flor. Y que lo más alto de ti se construyó donde nadie miraba.
+[pause] Tal vez hoy estás en plena erupción.
+[serious] O tal vez estás en las cenizas.
+[long pause] Las dos cosas pasan.
+[softly] Y después de las dos, la tierra vuelve a florecer.
+[confident] No eres lo que se quemó. Eres lo que vuelve a crecer.

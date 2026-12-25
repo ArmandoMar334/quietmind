@@ -1,0 +1,7 @@
+# Fuentes · L08 "Lo que nadie te dijo de Ícaro" (P3 · la fábula, otra vez)
+
+Texto original: Ovidio, *Metamorfosis*, libro VIII, versos 183–235 (dominio público). El guion parafrasea; no cita traducciones con derechos.
+
+- [Ovidio, Metamorfosis VIII, 152–260, trad. inglesa de Brookes More (1922), Perseus/Perseids](https://fgh.perseids.org/read/latinLit/phi0959/phi006/perseus-eng3/8.152-8.260) — Dédalo en el exilio de Creta; Minos le cierra tierra y mar, "el cielo queda abierto"; plumas ordenadas de pequeñas a grandes como una flauta de pastor, hilo en medio y cera en la base, curva ligera; Ícaro juega con las plumas y ablanda la cera con el pulgar; advertencia de volar por en medio (abajo el agua, arriba el sol); manos temblorosas, lágrimas y último beso; el pescador con su caña, el pastor en su cayado y el campesino en su arado creen ver dioses; Ícaro "abandonó a su guía", el sol ablanda la cera, agita los brazos desnudos, cae al mar.
+- [Ovid, Metamorphoses 8.183–235 (latín con traducción literal), Wikisource](https://kiwix.lema.org/wikisource_en_all_nopic_2023-08/A/Daedalus_and_Icarus) — texto latino: "terras licet et undas obstruat, at caelum certe patet"; "ā minimā coeptās"; "inter utrumque volā"; "deseruitque ducem caelique cupidine tractus".
+- [Ovid, Metamorphoses VIII (Brookes More), UMKC](https://daedalus.umkc.edu/sandbox/perseus/ovid.met_eng/page.69.a.php) — misma traducción, respaldo.
