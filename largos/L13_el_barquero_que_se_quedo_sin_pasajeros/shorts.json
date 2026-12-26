@@ -1,0 +1,50 @@
+{
+ "1": {
+  "hook": [
+   76.27,
+   81.11
+  ],
+  "hook_text": "Cuando tu vida cabe\nen una sola orilla,\ncualquier cambio\nparece un naufragio.",
+  "cx": [
+   [
+    0,
+    860
+   ]
+  ]
+ },
+ "2": {
+  "hook": [
+   122.18,
+   127.86
+  ],
+  "hook_text": "Lo que no puedes detener\nno es tu enemigo.\nEs la señal de que algo\ntuyo tiene que cambiar."
+ },
+ "3": {
+  "hook": [
+   166.57,
+   171.65
+  ],
+  "hook_text": "No le dolía\nperder el trabajo.\nLe dolía no saber\nquién era sin él."
+ },
+ "4": {
+  "hook": [
+   212.14,
+   215.68
+  ],
+  "hook_text": "Nunca fuiste el barco.\nFuiste la persona\nque remaba."
+ },
+ "5": {
+  "hook": [
+   254.56,
+   258.67
+  ],
+  "hook_text": "El río nunca se acabó.\nSolo cambió\nhacia dónde iba."
+ },
+ "6": {
+  "hook": [
+   300.91,
+   307.19
+  ],
+  "hook_text": "Cuando el puente llega,\nel barquero no desaparece.\nAprende a remar\nhacia otro lado."
+ }
+}

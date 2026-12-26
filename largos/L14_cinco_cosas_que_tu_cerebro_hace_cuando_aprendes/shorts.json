@@ -1,0 +1,50 @@
+{
+ "1": {
+  "hook": [
+   78.28,
+   82.55
+  ],
+  "hook_text": "Olvidar no es fallar.\nEs la señal de que\ntoca repasar."
+ },
+ "2": {
+  "hook": [
+   127.19,
+   133.32
+  ],
+  "hook_text": "Lo que aprendes de golpe,\nse va de golpe.\nLo que aprendes poco a poco,\nse queda."
+ },
+ "3": {
+  "hook": [
+   179.77,
+   184.09
+  ],
+  "hook_text": "No aprendes cuando relees.\nAprendes cuando\nintentas recordar."
+ },
+ "4": {
+  "hook": [
+   232.55,
+   237.0
+  ],
+  "hook_text": "Lo que te dan, se olvida.\nLo que construyes tú,\nse queda.",
+  "cx": [
+   [
+    0,
+    900
+   ]
+  ]
+ },
+ "5": {
+  "hook": [
+   288.44,
+   290.8
+  ],
+  "hook_text": "Si cuesta,\nestá funcionando."
+ },
+ "6": {
+  "hook": [
+   325.78,
+   330.13
+  ],
+  "hook_text": "No naciste sabiendo.\nPero tu cerebro nació\nsabiendo aprender."
+ }
+}

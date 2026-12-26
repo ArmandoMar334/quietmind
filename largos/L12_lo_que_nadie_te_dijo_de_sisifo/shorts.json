@@ -1,0 +1,68 @@
+{
+ "1": {
+  "hook": [
+   85.39,
+   88.29
+  ],
+  "hook_text": "Volver a empezar\nno es empezar de cero."
+ },
+ "2": {
+  "hook": [
+   128.73,
+   132.4
+  ],
+  "hook_text": "Descansar no es rendirte.\nTambién es parte\ndel camino."
+ },
+ "3": {
+  "hook": [
+   176.61,
+   181.89
+  ],
+  "hook_text": "La piedra no se hizo\nmás ligera.\nTú te hiciste más fuerte.",
+  "cx": [
+   [
+    0,
+    880
+   ]
+  ]
+ },
+ "4": {
+  "hook": [
+   220.49,
+   224.8
+  ],
+  "hook_text": "Lo que hoy te cansa,\nun día lo pediste\ncon todas tus fuerzas.",
+  "cx": [
+   [
+    0,
+    880
+   ]
+  ]
+ },
+ "5": {
+  "hook": [
+   266.84,
+   270.45
+  ],
+  "hook_text": "No eliges la colina.\nEliges cómo la subes.",
+  "cx": [
+   [
+    0,
+    880
+   ]
+  ]
+ },
+ "6": {
+  "hook": [
+   307.7,
+   312.5
+  ],
+  "hook_text": "Tu piedra no es\ntu castigo. Es la prueba\nde que sigues aquí.",
+  "cx": [
+   [
+    0,
+    880
+   ]
+  ]
+ }
+}
