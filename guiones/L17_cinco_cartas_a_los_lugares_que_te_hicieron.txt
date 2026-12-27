@@ -1,0 +1,64 @@
+=== CAP 0: INTRO ===
+[calm] Hay lugares que no salen en ninguna foto, y aun así te hicieron.
+[softly] Una casa. Un camino. Un cuarto vacío. Una banca.
+[thoughtful] Pasaste por ellos sin saber que te estaban cambiando. Y un día te fuiste, sin despedirte.
+[softly] Nadie le da las gracias a un lugar.
+[pause] Los lugares no leen cartas. Pero escribirles te obliga a mirar lo que viviste ahí.
+[serious] Hoy son cinco cartas, para cinco lugares.
+[confident] Tal vez uno de ellos también es tuyo.
+
+=== CAP 1: LA CASA DONDE CRECISTE ===
+[calm] Una carta para la casa donde creciste.
+[softly] Querida casa:
+[thoughtful] Hoy te vi desde la calle. Tienes otra pintura, otra puerta, y en mi ventana cuelgan cortinas que no conozco.
+[calm] Me dio un poco de tristeza. Luego entendí algo.
+[pause] Aquí aprendí a caminar, a pedir perdón, a esperar a que alguien llegara del trabajo. Aprendí cómo suena una casa cuando todos duermen, y cómo huele cuando alguien está cocinando para ti.
+[thoughtful] Tú te quedaste en esta calle. Pero lo que aprendí entre tus paredes se vino conmigo, a cada lugar donde he vivido.
+[confident] No te dejé atrás. Te llevo puesta.
+
+=== CAP 2: EL CAMINO DE TODOS LOS DÍAS ===
+[calm] Una carta para el camino que recorrías todos los días.
+[softly] Querido camino:
+[thoughtful] Te caminé miles de veces. Medio dormido, con frío, con prisa, con los audífonos puestos. Nunca te miré de verdad.
+[calm] Me sé tus grietas de memoria. El perro que ladraba en la tercera casa. El árbol que florecía cada marzo. La esquina donde siempre me alcanzaba la lluvia.
+[pause] En ese tiempo pensaba que no estaba pasando nada. Que solo iba y venía.
+[thoughtful] Pero mientras iba y venía, me estaba volviendo alguien constante. Alguien que se levanta aunque no tenga ganas.
+[confident] Los días que parecen iguales son los que más te construyen.
+
+=== CAP 3: EL PRIMER CUARTO ===
+[calm] Una carta para el primer cuarto que fue solo tuyo.
+[softly] Querido cuarto:
+[thoughtful] Eras chiquito. Un colchón en el piso, una lámpara, una caja que servía de mesa. En invierno, el frío entraba por la ventana.
+[calm] Recuerdo la primera noche. Apagué la luz y me dio miedo el silencio. Nadie me iba a despertar. Nadie me iba a decir qué hacer.
+[pause] Me sentí perdido. Y al mismo tiempo, libre.
+[softly] Ahí aprendí a cocinar mal, a pagar a tiempo, a hacerme compañía.
+[thoughtful] Hoy tengo más cosas. Pero nunca he vuelto a sentir tan claro que mi vida estaba empezando.
+[confident] Empezar con poco no es empezar mal. Es empezar.
+
+=== CAP 4: LA BANCA DEL PARQUE ===
+[calm] Una carta para la banca donde decidiste no rendirte.
+[softly] Querida banca:
+[thoughtful] Tú no lo sabes, pero una tarde me senté en ti sin saber qué hacer con mi vida. Había perdido algo que creía seguro.
+[calm] Me quedé hasta que se prendieron las lámparas. Pasaron niños, perros, una señora con su bolsa del mandado. Nadie se dio cuenta de nada.
+[pause] Y ahí, sin ruido, decidí volver a intentarlo. No hubo música ni señales. Solo una banca fría y una decisión.
+[thoughtful] Los cambios grandes casi nunca pasan en lugares grandes. Pasan en una banca, en un cuarto, en el camión de regreso a casa.
+[confident] Lo que decides en silencio también cambia tu vida.
+
+=== CAP 5: EL LUGAR DONDE ESTÁS HOY ===
+[calm] Una carta para el lugar donde estás hoy.
+[softly] Querido lugar de ahora:
+[thoughtful] Casi nunca te veo. Me quejo de tus ruidos, de lo que falta, de lo que quisiera cambiar. Siempre estoy pensando en el siguiente lugar.
+[calm] Pero ya me pasó con todos los demás. Solo los extrañé cuando ya me había ido.
+[pause] Así que esta vez quiero hacer algo distinto.
+[thoughtful] Quiero mirar la luz que entra por tu ventana en la mañana. Quiero acordarme de que aquí también está pasando mi vida. La taza de siempre, el pasillo a la cocina, la voz de quien vive conmigo.
+[confident] Algún día vas a extrañar este lugar. Míralo hoy.
+
+=== CAP 6: CIERRE ===
+[calm] Cinco cartas. Ninguna va a llegar.
+[softly] Las casas no leen, los caminos no contestan, y las bancas no se acuerdan de nadie.
+[thoughtful] Pero escribirles sirve de algo: te recuerda que no llegaste aquí de golpe. Te fuiste haciendo, lugar por lugar.
+[thoughtful] La casa te dio raíces. El camino, constancia. El cuarto, valor. La banca, otra oportunidad.
+[pause] Cada sitio donde aprendiste algo sigue contigo, aunque ya no exista.
+[serious] Y el lugar donde estás ahora también te está haciendo.
+[long pause] Escríbele a uno, aunque sea en tu cabeza.
+[confident] No eres de un solo lugar. Eres de todos los lugares que te hicieron.

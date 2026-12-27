@@ -1,0 +1,60 @@
+=== CAP 0: INTRO ===
+[calm] En un pueblo pequeño, todos los relojes daban la hora exacta. Los de las casas, los de la plaza, el de la torre de la iglesia.
+[softly] Todos pasaban, tarde o temprano, por las manos de un solo hombre.
+[thoughtful] Se llamaba Tomás. Y era el mejor relojero que ese pueblo había tenido.
+[pause] Pero Tomás tenía un problema que nadie entendía.
+[serious] El hombre que le daba la hora a todo el pueblo… siempre llegaba tarde.
+[softly] Esta es su historia. Y tal vez, también un poco la tuya.
+
+=== CAP 1: EL SUEÑO ===
+[calm] Tomás era relojero, y tenía un sueño.
+[thoughtful] Quería construir el reloj perfecto. Uno que nunca se adelantara, que nunca se atrasara. Ni un segundo, en cien años.
+[softly] Todas las noches, cuando cerraba el taller, encendía la lámpara y seguía trabajando. Engrane por engrane. Resorte por resorte.
+[serious] Afuera, el pueblo dormía. Adentro, solo se oía el tic tac de cientos de relojes… y su respiración.
+[pause] Tomás no quería medir el tiempo.
+[thoughtful] Quería dominarlo. Tenerlo en la palma de la mano, quieto, obediente.
+[confident] Todavía no sabía que el tiempo no se domina. Solo se vive… o se pierde.
+
+=== CAP 2: UN MINUTO MÁS ===
+[calm] Tomás arreglaba todos los relojes del pueblo. Ninguno llegaba tarde. Él, siempre.
+[thoughtful] Llegaba tarde a la cena. A la plaza los domingos. Al cumpleaños de su hija, Lucía, que lo esperaba en la ventana con el pastel ya frío.
+[softly] Y siempre por la misma razón: un minuto más. Un ajuste más. Un engrane que todavía no quedaba bien.
+[serious] Con los años, sus amigos dejaron de invitarlo. Lucía dejó de esperarlo en la ventana.
+[pause] Nadie se enojó. Simplemente, aprendieron a vivir sin él.
+[confident] Tomás arreglaba el tiempo de todos. Y estaba perdiendo el suyo.
+
+=== CAP 3: EL RELOJ PERFECTO ===
+[calm] Una madrugada de invierno, después de muchos años, Tomás lo logró.
+[thoughtful] El reloj perfecto. Cada segundo exacto. Ni uno de más, ni uno de menos.
+[softly] Salió corriendo del taller para enseñárselo a alguien… y se detuvo en la puerta.
+[serious] Lucía ya no vivía en esa casa. Se había ido a estudiar a otra ciudad. Sus amigos ya tenían otras costumbres. La plaza estaba vacía.
+[pause] Tomás volvió a entrar y puso el reloj sobre la mesa.
+[calm] Tic. Tac. Perfecto. En un cuarto donde ya no había nadie.
+[confident] Había construido un reloj que no perdía ni un segundo. Y él había perdido años.
+
+=== CAP 4: PARA QUÉ SIRVE UN RELOJ ===
+[calm] Unos días después, un niño entró al taller de Tomás, el relojero. Traía un reloj barato, rayado, que se atrasaba diez minutos.
+[thoughtful] Tomás se ofreció a dejarlo perfecto. El niño negó con la cabeza.
+[softly] "No, así está bien. Era de mi abuelo. Él decía que un reloj no sirve para saber qué hora es."
+[pause] Tomás levantó la vista. "¿Entonces para qué sirve?"
+[serious] El niño se encogió de hombros, como si fuera obvio. "Para saber cuándo tienes que irte a ver a alguien."
+[thoughtful] Esa noche, Tomás no prendió la lámpara. Se quedó mirando sus cientos de relojes.
+[confident] Un reloj no sirve para guardar el tiempo. Sirve para saber cuándo ir.
+
+=== CAP 5: LLEGAR A TIEMPO ===
+[calm] A la mañana siguiente, por primera vez en treinta años, Tomás cerró el taller temprano.
+[thoughtful] Compró un boleto de tren. Le temblaban las manos. Le había escrito a Lucía una sola línea: "Llego el sábado a mediodía."
+[softly] El tren paró en la estación. Y ella estaba ahí, en el andén, sin saber si creerle.
+[pause] Tomás bajó. Era mediodía en punto.
+[calm] Caminaron toda la tarde. Hablaron de todo lo que se habían perdido. Él no miró el reloj ni una sola vez.
+[confident] Por primera vez en su vida, Tomás llegó a tiempo. Y no fue gracias a ningún reloj.
+
+=== CAP 6: CIERRE ===
+[calm] El reloj perfecto sigue en el taller de Tomás. Nadie le da cuerda. Y a él ya no le importa.
+[softly] Ahora cierra temprano los domingos. Y cuando suena el tren del sábado, ya sabe a dónde va.
+[thoughtful] Tal vez tú también estás afinando algo. Un proyecto, un plan, una versión de ti que todavía no está lista.
+[serious] Y mientras tanto, alguien te está esperando en una ventana.
+[pause] Todo lo que construyes importa. Pero no más que la gente para la que lo construyes.
+[long pause] Así que hoy, cuando mires la hora, pregúntate algo distinto.
+[softly] No qué hora es.
+[confident] Sino a quién le debes llegar a tiempo.
