@@ -186,6 +186,8 @@
     const s = h / 180, t = o.t || 0, walking = o.walk != null, p = walking ? o.walk : 0, hun = o.hunch || 0, look = o.look || 0, pk = o.pockets || 0;
     const sd = o.seed || 0, wind = o.wind ?? 1, bw = o.build || 1, flip = o.flip ? -1 : 1;
     const breath = Math.sin(t * 1.55 + sd) * (walking ? 0.25 : 1);
+    // v4: quieto nunca es estatua: el peso se mueve un poco, la cabeza y los brazos respiran (o.still = sin esto)
+    const idle = walking || o.still ? 0 : 1, iw = idle * V.n1(t * 0.32 + sd * 3.1, 61), ih = idle * V.n1(t * 0.45 + sd * 1.7, 67);
     const L1 = 45, L2 = 44;
     // piernas
     const legs = [0, 1].map((i) => { const pi = p + i * Math.PI;
@@ -195,7 +197,7 @@
     const hipY = -Math.max(legs[0].ext, legs[1].ext) + (walking ? 0 : hun * 1.5);
     const Hx = 0, Hy = hipY;
     // tronco
-    const rU = (o.lean || 0) + hun * 0.1 + (walking ? 0.07 : 0) - look * 0.05;
+    const rU = (o.lean || 0) + hun * 0.1 + (walking ? 0.07 : 0) - look * 0.05 + 0.025 * iw;
     const U = (lx, ly) => [Hx + lx * Math.cos(rU) + ly * Math.sin(rU), Hy - ly * Math.cos(rU) + lx * Math.sin(rU)];
     const fl = wind * (Math.sin(t * 2.7 + sd) * 0.6 + Math.sin(t * 4.9 + sd * 2) * 0.4) + (walking ? Math.sin(p * 2) * 0.6 : 0);
     const longC = o.coat === "long", hem = longC ? -36 : -11, sb = breath * 0.7;
@@ -215,7 +217,7 @@
       const q1 = U(-8 + hf, 57 - hun * 3), q2 = U(-3 + hf * 1.3, 64 - hun * 4), q3 = U(2 + hf, 56 - hun * 3); c.beginPath(); c.moveTo(q1[0], q1[1]); c.lineTo(q2[0], q2[1]); c.lineTo(q3[0], q3[1]); c.closePath(); c.fill(); }); // cuello de la chamarra
     if (o.bag) ops.push((c) => { const [bx, by] = U(-15.5, 34); c.save(); c.translate(bx, by); c.rotate(rU); c.beginPath(); c.roundRect(-6, -14, 12, 30, 5); c.fill(); c.restore(); });
     // brazos
-    [0, 1].forEach((i) => { const sw = walking ? -0.42 * Math.sin(legs[i].pi) : (i ? -0.06 : 0.16) + 0.02 * breath * (i ? 1 : -1);
+    [0, 1].forEach((i) => { const sw = walking ? -0.42 * Math.sin(legs[i].pi) : (i ? -0.06 : 0.16) + 0.02 * breath * (i ? 1 : -1) + 0.05 * idle * V.n1(t * 0.5 + i * 4.3 + sd, 71);
       let a = sw, b = walking ? 0.22 + 0.35 * Math.max(0, sw) : (i ? 0.12 : 0.3);
       a = C.lerp(a, -0.16, pk); b = C.lerp(b, 0.95, pk);
       const rc = o.reach || 0; if (rc > 0.001) { a = C.lerp(a, (o.reachA ?? 1.68) - rU + (i ? -0.1 : 0.05), rc); b = C.lerp(b, i ? 0.32 : 0.2, rc); } // brazos al frente (empujar), desde L12
@@ -229,7 +231,7 @@
       ops.push((c) => { c.beginPath(); c.arc(sx, sy + 1, 7.8, 0, 6.283); c.fill(); capF(c, sx, sy + 2, 6.2, ex, ey, 4.4); capF(c, ex, ey, 4.3, wx, wy, 3.3);
         if (pk < 0.6) { c.save(); c.globalAlpha = c.globalAlpha * (1 - pk / 0.6); c.beginPath(); c.ellipse(wx + 1.5 * Math.sin(fa), wy + 3.2 * Math.cos(fa), 3.2, 5, -fa, 0, 6.283); c.fill(); c.restore(); } }); });
     // cuello + cabeza
-    const [nx, ny] = U(1.2 + hf * 1.6, 60 + sb - hun * 4), hA = rU * 0.5 + hun * 0.5 - look * 0.62;
+    const [nx, ny] = U(1.2 + hf * 1.6, 60 + sb - hun * 4), hA = rU * 0.5 + hun * 0.5 - look * 0.62 + 0.07 * ih;
     ops.push((c) => { const [n0x, n0y] = U(0.5 + hf * 0.7, 52 + sb - hun * 2); capF(c, n0x, n0y, 5.2, nx, ny, 4.4);
       c.save(); c.translate(nx, ny); c.rotate(hA);
       c.beginPath(); c.ellipse(1.5, -11.5, 9.8, 11.6, 0.12, 0, 6.283); c.fill();  // cráneo
@@ -242,7 +244,7 @@
       if (hs === "bun") { c.beginPath(); c.arc(-10, -21, 5.2, 0, 6.283); c.fill(); }
       c.restore(); });
     // ---- composición: rim (lado del sol) + relleno
-    const k = Math.max(0.5, Math.min(3, Math.abs(ctx.getTransform().a))), sc = s * k, bwPx = Math.ceil((o.reach ? 120 : 80) * sc), top = Math.ceil(205 * sc);
+    const k = Math.max(0.5, Math.min(3, Math.abs((ctx.realTransform ? ctx.realTransform() : ctx.getTransform()).a))), sc = s * k, bwPx = Math.ceil((o.reach ? 120 : 80) * sc), top = Math.ceil(205 * sc);
     const bx0 = Math.max(6, OX - bwPx), by0 = Math.max(6, OY - top), bww = Math.min(fc.width - bx0, bwPx * 2), bhh = Math.min(fc.height - by0, top + Math.ceil(12 * sc));
     fx.setTransform(1, 0, 0, 1, 0, 0); fx.globalCompositeOperation = "source-over"; fx.globalAlpha = 1; fx.clearRect(bx0 - 6, by0 - 6, bww + 12, bhh + 12); // margen: drawImage muestrea píxeles vecinos
     const light = (o.light ?? 1) * flip, rimW = o.rimW ?? 1.7;

@@ -51,13 +51,48 @@ for i, (a, b, t) in enumerate(CUES):
     n = len(t.split())
     caps.append(dict(s=round(s, 2), e=round(e, 3), a=round(a, 2), stag=round(max(0.05, (b - a) / n), 3), init=0.35, words=t.split()))
 
+# ---- v4 (2026-12-28): subtítulos en bloques cortos (máx. ~5 palabras / 2 líneas) con la palabra activa resaltada,
+# y tiempos por palabra pesados por su largo (las palabras largas tardan más en decirse).
+V4 = bool(CFG.get('v4', os.environ.get('QM_V3') != '1'))
+PUNCT = re.compile(r'[,.;:?!…»”"]$')
+def word_times(a, b, words):
+    w = [len(x) + 2.5 for x in words]; tot = sum(w) or 1; out = []; acc = 0.0
+    for x in w: out.append(round(a + (b - a) * acc / tot, 3)); acc += x
+    return out
+chunks = []
+for i, (a, b, t) in enumerate(CUES):
+    words = t.split(); wt = word_times(a, b, words)
+    nxt = CUES[i + 1][0] - 0.05 if i + 1 < len(CUES) else TOTAL
+    groups, cur = [], []
+    for k, wd in enumerate(words):
+        cand = cur + [k]; txt = ' '.join(words[j] for j in cand)
+        if cur and (len(txt) > 22 or len(cand) > 5): groups.append(cur); cand = [k]
+        cur = cand
+        if PUNCT.search(wd) and len(cur) >= 2 and k < len(words) - 1: groups.append(cur); cur = []
+    if cur:
+        if groups and len(cur) == 1 and len(' '.join(words[j] for j in groups[-1] + cur)) <= 26: groups[-1] += cur
+        else: groups.append(cur)
+    for gi, g in enumerate(groups):
+        s = wt[g[0]] - 0.1
+        e = (wt[groups[gi + 1][0]] - 0.1) if gi + 1 < len(groups) else min(b + 0.35, nxt)
+        chunks.append(dict(s=round(max(0.0, s), 3), e=round(max(e, s + 0.25), 3), w=[words[j] for j in g], wt=[wt[j] for j in g],
+                           last=(gi == len(groups) - 1 and i + 1 < len(CUES) and CUES[i + 1][0] - b > 0.6)))
+
 segs = []; acc = 0.0
 for t0, t1, kind in CFG['segs']:
     segs.append(dict(l0=round(acc, 3), t0=t0, t1=t1, kind=kind)); acc += t1 - t0
 SHORT_T = round(acc, 3)
+# tiempos (absolutos) de cada palabra del gancho, para iluminarlas al ritmo de la voz
+hook_wt = []
+for t0, t1, kind in CFG['segs']:
+    if kind != 'hook': continue
+    for c in chunks:
+        for wd, tt in zip(c['w'], c['wt']):
+            if t0 - 0.05 <= tt <= t1: hook_wt.append(tt)
 cfg = dict(segs=segs, total=SHORT_T, hook=CFG.get('hook', ''), cx=CFG.get('cx', [[0, 960]]), ty=CFG.get('ty', -140), end=CFG.get('end', ''),
-           brand=CFG.get('brand', 'Q U I E T   M I N D'))
+           brand=CFG.get('brand', 'Q U I E T   M I N D'), v4=V4, hookWt=hook_wt)
 
+V4JS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vert_v4.js')).read()
 html = f"""<!doctype html><html lang="es"><head><meta charset="UTF-8" />
 <script src="assets/cine.js"></script><script src="assets/cine_v2.js"></script>
 <style>html,body{{margin:0;background:#000}} canvas{{display:block}}</style></head><body>
@@ -69,24 +104,26 @@ const SC = [
 {(','+chr(10)).join(scenes_js)}
 ];
 const CAPS = {json.dumps(caps, ensure_ascii=False)};
+const CHUNKS = {json.dumps(chunks, ensure_ascii=False)};
 const out = document.getElementById("out"), octx = out.getContext("2d");
 const clamp = (x) => Math.max(0, Math.min(1, x));
 const p3out = (x) => 1 - Math.pow(1 - x, 4), p1out = (x) => 1 - Math.pow(1 - x, 2);
 // ---- lienzo de escena "vertical": el código de la escena sigue pensando en 1920x1080, pero cada transformación se
 // multiplica por SCL y se corre a la ventana 9:16 elegida (VIEW.tx, VIEW.ty). Se dibuja a resolución completa.
-const VIEW = {{ tx: 0, ty: CFG.ty }};
+const VIEW = {{ tx: 0, ty: CFG.ty, s: SCL }};
 const PROTO = CanvasRenderingContext2D.prototype, FD = Object.getOwnPropertyDescriptor(PROTO, "filter");
 function mkScene() {{
   const c = document.createElement("canvas"); c.width = W; c.height = H; const x = c.getContext("2d");
   x.setTransform = function (a, b, cc, d, e, f) {{ if (typeof a === "object") {{ const m = a; a = m.a; b = m.b; cc = m.c; d = m.d; e = m.e; f = m.f; }}
-    PROTO.setTransform.call(this, SCL * a, SCL * b, SCL * cc, SCL * d, SCL * e + VIEW.tx, SCL * f + VIEW.ty); }};
+    const k = VIEW.s; PROTO.setTransform.call(this, k * a, k * b, k * cc, k * d, k * e + VIEW.tx, k * f + VIEW.ty); }};
   x.resetTransform = function () {{ this.setTransform(1, 0, 0, 1, 0, 0); }};
+  x.realTransform = function () {{ return PROTO.getTransform.call(this); }};
   // textos de la escena (fechas, rótulos): si en vertical quedan más anchos que la pantalla, se encogen para caber
   x.fillText = function (txt, tx, ty, mw) {{ const m = PROTO.getTransform.call(this), sc = Math.hypot(m.a, m.b), w = this.measureText(txt).width * sc;
     if (w <= 1000) return mw === undefined ? PROTO.fillText.call(this, txt, tx, ty) : PROTO.fillText.call(this, txt, tx, ty, mw);
     const k = 1000 / w; PROTO.save.call(this); PROTO.translate.call(this, tx, ty); PROTO.scale.call(this, k, k); PROTO.fillText.call(this, txt, 0, 0); PROTO.restore.call(this); }};
-  x.getTransform = function () {{ const m = PROTO.getTransform.call(this); return new DOMMatrix([m.a / SCL, m.b / SCL, m.c / SCL, m.d / SCL, (m.e - VIEW.tx) / SCL, (m.f - VIEW.ty) / SCL]); }};
-  Object.defineProperty(x, "filter", {{ get() {{ return FD.get.call(this); }}, set(v) {{ FD.set.call(this, String(v).replace(/blur\\(([\\d.]+)px\\)/g, (_, n) => `blur(${{(+n * SCL).toFixed(2)}}px)`)); }} }});
+  x.getTransform = function () {{ const m = PROTO.getTransform.call(this), k = VIEW.s; return new DOMMatrix([m.a / k, m.b / k, m.c / k, m.d / k, (m.e - VIEW.tx) / k, (m.f - VIEW.ty) / k]); }};
+  Object.defineProperty(x, "filter", {{ get() {{ return FD.get.call(this); }}, set(v) {{ FD.set.call(this, String(v).replace(/blur\\(([\\d.]+)px\\)/g, (_, n) => `blur(${{(+n * VIEW.s).toFixed(2)}}px)`)); }} }});
   return c;
 }}
 const bufs = [mkScene(), mkScene()];
@@ -143,37 +180,7 @@ function caption(t) {{
       octx.shadowColor = "rgba(0,0,0,0.85)"; octx.shadowBlur = 5; octx.shadowOffsetY = 0; octx.fillText(w, x, by); x += ww + sp; }} }});
   octx.restore();
 }}
-// ---- escena en un tiempo absoluto del largo
-function drawWorld(t, noTitles) {{
-  VIEW.tx = -(cxAt(t) - 540 / SCL) * SCL;
-  let bi = 0;
-  for (const s of SC) {{ if (t < s.start || t >= s.start + s.dur) continue; const lt = t - s.start, b = bufs[bi++ % 2], bctx = b.getContext("2d");
-    s.draw(bctx, lt); PROTO.setTransform.call(bctx, 1, 0, 0, 1, 0, 0);
-    if (!noTitles) for (const it of s.titles) {{ const st = titleState(it, lt); if (st) drawTitle(bctx, it, st); }}
-    let a = s.fin > 0.01 ? clamp(lt / s.fin) : 1; if (s.wout && lt >= s.wout[0]) a *= 1 - clamp((lt - s.wout[0]) / s.wout[1]);
-    octx.globalAlpha = a; octx.drawImage(b, 0, 0); octx.globalAlpha = 1; }}
-}}
-// ---- un cuadro del Short (tiempo local L)
-window.renderFrame = function (L) {{
-  octx.setTransform(1, 0, 0, 1, 0, 0); octx.globalAlpha = 1; octx.fillStyle = "#000"; octx.fillRect(0, 0, W, H);
-  let sg = CFG.segs[0]; for (const s of CFG.segs) if (L >= s.l0) sg = s;
-  const t = sg.t0 + (L - sg.l0), ls = L - sg.l0, dur = sg.t1 - sg.t0;
-  drawWorld(t, sg.kind === "hook"); vignette();
-  if (sg.kind === "hook") {{
-    octx.save(); octx.fillStyle = `rgba(0,0,0,${{0.28}})`; octx.fillRect(0, 0, W, H); octx.restore();
-    const k = p3out(clamp(ls / 0.45)), out = 1 - clamp((ls - (dur - 0.35)) / 0.35);
-    serif(octx, CFG.hook.split("\\n"), 104, 640, k * out, 24 * (1 - k), 10 * (1 - k));
-  }} else {{
-    caption(t);
-  }}
-  // marca arriba y cierre
-  kick(octx, CFG.brand, 175, 0.62, 24);
-  if (CFG.end) {{ const e0 = CFG.total - 3.6, k = clamp((L - e0) / 0.6); if (k > 0) kick(octx, CFG.end.toUpperCase(), 800, 0.92 * k, 30); }}
-  // cortes: destello breve entre gancho y cuerpo, entrada y salida
-  for (const s of CFG.segs) {{ if (s.l0 > 0) {{ const d = Math.abs(L - s.l0); if (d < 0.18) {{ octx.fillStyle = `rgba(0,0,0,${{(1 - d / 0.18) * 0.85}})`; octx.fillRect(0, 0, W, H); }} }} }}
-  const fo = clamp((L - (CFG.total - 0.8)) / 0.8); if (fo > 0) {{ octx.fillStyle = `rgba(0,0,0,${{fo}})`; octx.fillRect(0, 0, W, H); }}
-  grain(L);
-}};
+{V4JS}
 // ---- codificación (igual que gen_flat)
 let enc = null, pending = [], nFrames = 0;
 window.startEncoder = async function (bitrate, gop) {{
