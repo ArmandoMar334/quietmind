@@ -1,0 +1,53 @@
+=== CAP 0: INTRO ===
+[calm] La naturaleza no habla. Pero si pudiera, ya te habría escrito.
+[softly] Un árbol, una luciérnaga, un girasol, un cangrejo, una tortuga que acaba de nacer.
+[thoughtful] Cada uno hace, sin palabras, algo que a ti te cuesta años aprender.
+[pause] Hoy son cinco cartas. Cinco remitentes que no saben escribir.
+[confident] Y todas llevan tu nombre.
+
+=== CAP 1: EL ÁRBOL EN OTOÑO ===
+[serious] Hay cosas que tienes que soltar para sobrevivir a tu invierno.
+[softly] Te escribe un árbol, en otoño.
+[thoughtful] Cada año, cuando los días se acortan, suelto todas mis hojas. Las que me dieron sombra, las que me alimentaron todo el verano.
+[calm] No lo hago por tristeza. Antes de soltarlas, guardo lo que todavía me sirve. Y donde estaba cada hoja, cierro la herida. Así ahorro agua y energía para pasar el frío.
+[pause] Tú también cargas cosas que ya te dieron todo lo que tenían.
+[confident] Soltar a tiempo no es rendirte. Es prepararte para florecer otra vez.
+
+=== CAP 2: LA LUCIÉRNAGA ===
+[serious] Tu luz no tiene que alumbrar a todos. Solo tiene que encontrar a los tuyos.
+[softly] Te escribe una luciérnaga.
+[thoughtful] Mi luz es diminuta. Cabe en la punta de tu dedo. No alumbra un camino, ni espanta la noche.
+[calm] Pero cada especie de luciérnaga tiene su propia forma de brillar. Su propio ritmo. Y en medio de la oscuridad, alguien que habla ese mismo idioma la ve, y le responde.
+[pause] Tú pasas el tiempo comparando tu brillo con el de otros. Pensando que es muy poco.
+[confident] No brilles más fuerte. Brilla a tu manera, y quien tiene que encontrarte, te va a encontrar.
+
+=== CAP 3: EL GIRASOL ===
+[serious] No tienes que perseguir la luz toda la vida. Un día aprendes de dónde sale.
+[softly] Te escribe un girasol.
+[thoughtful] Cuando era joven, giraba todo el día detrás del sol. De este a oeste. Y en la noche, regresaba al este para empezar otra vez.
+[calm] Luego crecí, y dejé de moverme. Me quedé mirando al este, al lugar donde la luz siempre vuelve. Desde ahí me caliento primero en la mañana, y las abejas me buscan más.
+[pause] Tú corres detrás de todo lo que brilla. Cansado, sin parar.
+[confident] Madurar no es dejar de buscar la luz. Es saber dónde esperarla.
+
+=== CAP 4: EL CANGREJO ERMITAÑO ===
+[serious] Si tu vida te queda apretada, no estás fallando. Estás creciendo.
+[softly] Te escribe un cangrejo ermitaño.
+[thoughtful] Mi casa es una concha que no hice yo. Y cada vez que crezco, me empieza a apretar.
+[calm] Entonces tengo que buscar otra. A veces llega una concha grande, y los cangrejos nos formamos del más grande al más chico. Cuando uno se cambia, el siguiente toma la que dejó.
+[pause] Por un momento quedo al descubierto. Blando, sin nada que me proteja. Da miedo. Pero quedarme me dolería más.
+[confident] Lo que hoy te aprieta no es un castigo. Es la señal de que ya te toca algo más grande.
+
+=== CAP 5: LA TORTUGA QUE ACABA DE NACER ===
+[serious] No necesitas ver todo el camino. Solo hacia dónde hay más luz.
+[softly] Te escribe una tortuga que acaba de nacer.
+[thoughtful] Salí de la arena sin saber nada. Ni dónde estaba el mar, ni qué tan lejos.
+[calm] Pero vi que de un lado todo era sombra: las dunas, las plantas. Y del otro, un horizonte más claro. Bajito, brillante. Caminé hacia allá, con mis patas torpes, hasta que el agua me tocó.
+[pause] Tú esperas tenerlo todo claro para dar el primer paso. Un plan completo, cero miedo.
+[confident] No esperes a ver el mar. Camina hacia donde hay más luz.
+
+=== CAP 6: CIERRE ===
+[calm] Cinco cartas, y ninguna tiene letras.
+[softly] El árbol te dijo que soltar a tiempo te salva. La luciérnaga, que tu luz basta. El girasol, que madurar es saber dónde esperar. El cangrejo, que lo que aprieta es señal de crecer. Y la tortuga, que basta con caminar hacia la luz.
+[thoughtful] Lo hacen todos los días, sin que nadie los mire.
+[pause] Y tú no estás fuera de esa naturaleza. Estás hecho de lo mismo.
+[confident] No eres el que lee estas cartas. Eres una de ellas.

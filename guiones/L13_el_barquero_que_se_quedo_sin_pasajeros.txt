@@ -1,0 +1,60 @@
+=== CAP 0: INTRO ===
+[calm] Había un pueblo partido en dos por un río ancho, verde, lento.
+[softly] De un lado estaban las casas. Del otro, el mercado, la escuela y el hospital.
+[thoughtful] Y en medio, todos los días, desde antes de que saliera el sol, una lancha de madera iba y venía.
+[pause] La remaba un hombre llamado Elías. Treinta años cruzando a todo el pueblo.
+[serious] Hasta que una mañana, el pueblo dejó de necesitarlo.
+[softly] Esta es la historia del barquero que se quedó sin pasajeros. Y tal vez, también un poco la tuya.
+
+=== CAP 1: LA OTRA ORILLA ===
+[calm] Elías era barquero. Su lancha se llamaba La Garza, y la había construido su padre con sus propias manos.
+[thoughtful] Elías conocía a cada pasajero. Sabía quién iba al mercado los martes, qué niño tenía miedo al agua, qué señora necesitaba ayuda para bajar.
+[softly] Cruzaba a los enfermos de madrugada. A los novios el día de su boda. A los niños rumbo a la escuela.
+[pause] No tenía mucho dinero. Pero cada mañana, cuando empujaba la lancha al agua, sabía exactamente quién era.
+[serious] Y no quería ser otra cosa.
+[confident] Cuando tu vida cabe en una sola orilla, cualquier cambio parece un naufragio.
+
+=== CAP 2: EL PUENTE ===
+[calm] Un día llegaron unos ingenieros al pueblo de Elías, el barquero. Midieron el río, clavaron estacas y empezaron a construir.
+[thoughtful] Un puente. De concreto, ancho, con barandal.
+[softly] Elías se reía con sus pasajeros. "Nadie va a caminar tanto. La gente quiere a La Garza."
+[pause] Tardaron dos años. Y el día que lo abrieron, todo el pueblo cruzó caminando, con música.
+[serious] Lo que a Elías le tomaba veinte minutos de remo, ahora tomaba cinco a pie.
+[thoughtful] Al día siguiente tuvo tres pasajeros. A la semana, ninguno.
+[confident] Lo que no puedes detener no es tu enemigo. Es la señal de que algo tuyo tiene que cambiar.
+
+=== CAP 3: LA LANCHA VACÍA ===
+[calm] Elías, el barquero, siguió bajando al muelle todas las mañanas. Antes de que saliera el sol, como siempre.
+[thoughtful] Limpiaba La Garza. Revisaba los remos. Se sentaba a esperar.
+[softly] Desde ahí veía el puente lleno de gente que ya no lo necesitaba. Algunos lo saludaban de lejos. Él no respondía.
+[pause] A veces remaba solo hasta la mitad del río, y se quedaba ahí, quieto, sin ir a ninguna orilla.
+[serious] Su esposa le preguntaba por qué seguía yendo. Él no sabía qué contestar.
+[thoughtful] No le dolía perder el trabajo.
+[confident] Le dolía no saber quién era sin él.
+
+=== CAP 4: LA PREGUNTA ===
+[calm] Una tarde, una niña se acercó al muelle donde Elías, el barquero, esperaba sin pasajeros.
+[thoughtful] Se llamaba Paloma. Era nieta de una señora que él había cruzado durante veinte años.
+[softly] "Mi abuela dice que usted nunca cruzó gente. Dice que usted la acompañaba."
+[pause] Elías no entendió. Ella siguió. "Dice que en la lancha le contaba sus cosas. Que usted siempre preguntaba cómo estaba."
+[serious] "El puente es más rápido", dijo la niña. "Pero nadie te pregunta nada en el puente."
+[thoughtful] Esa noche, Elías se quedó mirando La Garza con otros ojos.
+[confident] Nunca fuiste el barco. Fuiste la persona que remaba.
+
+=== CAP 5: RÍO ABAJO ===
+[calm] A la mañana siguiente, Elías, el barquero, no fue al muelle de siempre. Empujó La Garza río abajo.
+[thoughtful] Donde el puente no llegaba. Hacia las islas, los nidos de garzas, los pueblos chiquitos que nadie visitaba.
+[softly] Empezó a llevar a los niños de la escuela a conocer el río. A los viejos que querían volver a ver su orilla. A Paloma, que quería aprender a remar.
+[pause] Ganaba menos que antes. Pero volvió a saludar a la gente del puente.
+[calm] Y a veces, desde arriba, alguien lo veía pasar y le gritaba su nombre.
+[confident] El río nunca se acabó. Solo cambió hacia dónde iba.
+
+=== CAP 6: CIERRE ===
+[calm] El puente sigue ahí. Todo el pueblo lo usa. Y Elías también, los domingos, para ir al mercado.
+[softly] Ya no le tiene coraje. Hasta le gusta verlo desde abajo.
+[thoughtful] Tal vez tú también tuviste un río. Un trabajo, un lugar, un papel que hacías tan bien que se volvió tu nombre.
+[serious] Y un día llegó un puente. Y ya no te necesitaron como antes.
+[pause] Lo que hacías puede terminar. Pero la razón por la que lo hacías sigue contigo.
+[long pause] Así que si hoy estás en medio del río, sin saber a qué orilla ir…
+[softly] No te quedes quieto.
+[confident] Cuando el puente llega, el barquero no desaparece. Aprende a remar hacia otro lado.

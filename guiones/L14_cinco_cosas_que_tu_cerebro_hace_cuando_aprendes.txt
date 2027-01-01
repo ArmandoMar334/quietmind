@@ -1,0 +1,54 @@
+=== CAP 0: INTRO ===
+[calm] Lees algo tres veces. Lo subrayas. Sientes que ya te lo sabes.
+[thoughtful] Y una semana después… casi no queda nada.
+[softly] No es que tengas mala memoria. Es que nadie te explicó cómo aprende tu cerebro.
+[serious] Desde hace más de cien años, los investigadores lo estudian con experimentos. Y lo que encontraron va en contra de casi todo lo que hacemos para estudiar.
+[pause] Estas son cinco cosas que tu cerebro hace cuando aprendes.
+[confident] Y cómo usarlas para que lo que aprendes, se quede.
+
+=== CAP 1: OLVIDAR ES PARTE DEL PLAN ===
+[calm] Aprendes algo hoy. Y mañana ya se te fue buena parte. ¿Te suena?
+[thoughtful] En 1885, el alemán Hermann Ebbinghaus se usó a sí mismo como sujeto de prueba. Memorizó listas de sílabas sin sentido y midió cuánto olvidaba con el paso de las horas y de los días.
+[softly] Encontró una curva: casi todo lo que se olvida, se olvida al principio. Después, el olvido se vuelve más lento.
+[serious] En 2015, dos investigadores de Ámsterdam repitieron su experimento. Y la curva volvió a aparecer.
+[pause] Olvidar no significa que no sirvas para aprender. Así funciona la memoria de todos.
+[confident] Olvidar no es fallar. Es la señal de que toca repasar.
+
+=== CAP 2: POCO Y SEGUIDO ===
+[calm] Una noche entera estudiando antes del examen. Pasas… y a las pocas semanas ya no recuerdas casi nada.
+[thoughtful] En 2006, un equipo encabezado por Nicholas Cepeda revisó trescientos diecisiete experimentos sobre cómo repartir el estudio.
+[softly] El resultado se repitió una y otra vez: repasar en sesiones separadas deja más memoria que repasar todo de golpe. Y entre más tiempo quieres recordarlo, más conviene separar los repasos.
+[serious] Se llama el efecto de espaciado. Y sirve igual para un idioma, un instrumento o tu trabajo.
+[pause] Tres repasos cortos en días distintos suelen dejar más que una sola sesión larga.
+[confident] Lo que aprendes de golpe, se va de golpe. Lo que aprendes poco a poco, se queda.
+
+=== CAP 3: CIERRA EL LIBRO ===
+[calm] Volver a leer se siente bien. Todo te parece conocido. Pero esa sensación engaña.
+[thoughtful] En 2006, Henry Roediger y Jeffrey Karpicke pidieron a unos estudiantes que leyeran un texto. Unos lo volvieron a leer. Otros cerraron el texto y escribieron todo lo que recordaban.
+[softly] Cinco minutos después, los que releyeron iban ganando. Pero una semana después, los que se pusieron a prueba recordaban el sesenta y uno por ciento. Los que releyeron, solo el cuarenta.
+[serious] Sacar la información de tu cabeza la fortalece más que volver a meterla.
+[pause] Cierra el libro. Pregúntate qué recuerdas. Y luego revisa.
+[confident] No aprendes cuando relees. Aprendes cuando intentas recordar.
+
+=== CAP 4: LO QUE CONSTRUYES TÚ ===
+[calm] Alguien te da la respuesta y se te olvida. La encuentras tú… y se te queda.
+[thoughtful] En 1978, Norman Slamecka y Peter Graf hicieron un experimento sencillo. A unas personas les mostraban pares de palabras, como "rápido, veloz". A otras les daban solo "rápido", la pista "sinónimo" y la primera letra. Ellas tenían que encontrar la palabra.
+[softly] Después, las palabras que habían generado ellas mismas se recordaban mejor que las que solo habían leído.
+[serious] Se llama el efecto de generación: lo que produces con tu propia cabeza, aunque cueste un poco, deja más huella.
+[pause] Antes de ver la respuesta, intenta adivinarla. Explícalo con tus palabras.
+[confident] Lo que te dan, se olvida. Lo que construyes tú, se queda.
+
+=== CAP 5: SI CUESTA, ESTÁ FUNCIONANDO ===
+[calm] Cuando algo cuesta, sientes que no estás aprendiendo. Muchas veces es al revés.
+[thoughtful] En 2008, Nate Kornell y Robert Bjork mostraron pinturas de doce artistas. A veces, todas las de un pintor seguidas. Otras veces, mezcladas con las de otros.
+[softly] Después había que adivinar el autor de pinturas nuevas. Mezclarlas funcionó mucho mejor. Pero el setenta y ocho por ciento de los participantes creyó que verlas seguidas era igual o mejor.
+[serious] Los investigadores lo llaman dificultades deseables: lo que se siente lento y difícil al practicar suele ser lo que más deja.
+[pause] Si te equivocas más al practicar así, no te preocupes. Tu cerebro está trabajando.
+[confident] Que se sienta fácil no significa que estés aprendiendo. Si cuesta, está funcionando.
+
+=== CAP 6: CIERRE ===
+[calm] Olvidar es parte del plan. Poco y seguido gana a mucho de golpe. Recordar enseña más que releer. Lo que construyes tú, se queda. Y lo que cuesta, suele ser lo que funciona.
+[thoughtful] Nada de esto depende de qué tan inteligente seas. Depende de cómo practicas.
+[softly] Tu cerebro no está hecho para guardar todo a la primera. Está hecho para guardar lo que vuelves a buscar.
+[pause] Así que la próxima vez que algo se te olvide, no te rindas.
+[confident] No naciste sabiendo. Pero tu cerebro nació sabiendo aprender.

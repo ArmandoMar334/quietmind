@@ -1,0 +1,11 @@
+# L20 · Lo que las semillas te enseñan · fuentes (verificadas el 2027-01-01, antes de generar la voz)
+
+- [Resurrection of a biblical tree — Science News (2008)](https://www.sciencenews.org/article/resurrection-biblical-tree) — semillas de palmera datilera halladas en Masada; décadas guardadas en la oficina de Mordechai Kislev; en 2005 remojaron y plantaron tres; brotó una, apodada "Matusalén"; radiocarbono ≈ 2,000 años (Sallon et al., Science, 2008).
+- [2,000-Year-Old Seed Sprouts, Sapling Is Thriving — National Geographic (2005)](https://www.nationalgeographic.com/science/article/051122-old-plant-seed-food) — Elaine Solowey (botánica, Kibbutz Ketura) las remojó y plantó el 25 de enero de 2005; brote visto semanas después (18 de marzo); edad ≈ 2,000 años.
+- [Dark-grown sunflower seedlings — Plants in Motion, Indiana University](https://plantsinmotion.bio.indiana.edu/plantmotion/earlygrowth/photomorph/sunflowermorph.html) — a oscuras la plántula vive de sus reservas, alarga el tallo, no se vuelve verde y sube con la punta doblada en gancho; con luz, el gancho se abre, los cotiledones se separan y se vuelven verdes.
+- [Dandelion seeds are optimized for wind-based travel — Physics Today (2019)](https://physicstoday.aip.org/news/dandelion-seeds-are-optimized-for-wind-based-travel) — Cummins et al., Nature 562, 414 (2018), Universidad de Edimburgo: el penacho tiene porosidad ≈ 92 % y sobre él se forma un anillo de vórtice separado que lo frena.
+- [The uplifting science of how dandelion seeds stay aloft — NOVA PBS (2019)](https://www.pbs.org/wgbh/nova/article/dandelion-seed-flight/) — los filamentos ocupan solo ~10 % del espacio (≈ 90 % es aire).
+- [Cocos nucifera — Oxford Plants 400](https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/cd/Cocos) — el coco flota, tolera la sal y sigue viable unos 110 días en el mar; al llegar a una orilla germina y echa raíz.
+- [Giant sequoia — USDA Forest Service, Silvics of North America](https://research.fs.usda.gov/silvics/giant-sequoia) — semillas muy ligeras: ~200,000 por kg (91,000 por libra) → ~100,000 en medio kilo; altura máxima conocida 94.5 m.
+
+No se usó (no confirmado o discutido): la cifra de ~5,000 km recorridos por un coco (Edmondson 1941, discutida).
