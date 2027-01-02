@@ -1,0 +1,677 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 32.365714
+},
+{
+"i": 1,
+"start": 34.966,
+"dur": 45.635918
+},
+{
+"i": 2,
+"start": 82.602,
+"dur": 43.154286
+},
+{
+"i": 3,
+"start": 127.756,
+"dur": 47.229388
+},
+{
+"i": 4,
+"start": 176.985,
+"dur": 46.915918
+},
+{
+"i": 5,
+"start": 225.901,
+"dur": 47.072653
+},
+{
+"i": 6,
+"start": 274.974,
+"dur": 43.467755
+}
+],
+"cues": [
+[
+0.6,
+2.91,
+"Hay lugares que no salen en ninguna foto,"
+],
+[
+3.39,
+4.59,
+"y aun así te hicieron."
+],
+[
+5.4,
+6.09,
+"Una casa."
+],
+[
+6.73,
+7.42,
+"Un camino."
+],
+[
+8.13,
+9.17,
+"Un cuarto vacío."
+],
+[
+9.92,
+10.55,
+"Una banca."
+],
+[
+11.63,
+14.35,
+"Pasaste por ellos sin saber que te estaban cambiando."
+],
+[
+15.19,
+16.31,
+"Y un día te fuiste,"
+],
+[
+16.62,
+17.53,
+"sin despedirte."
+],
+[
+18.58,
+20.31,
+"Nadie le da las gracias a un lugar."
+],
+[
+21.3,
+22.94,
+"Los lugares no leen cartas."
+],
+[
+23.58,
+26.41,
+"Pero escribirles te obliga a mirar lo que viviste ahí."
+],
+[
+27.52,
+30.32,
+"Hoy son cinco cartas, para cinco lugares."
+],
+[
+31.06,
+32.97,
+"Tal vez uno de ellos también es tuyo."
+],
+[
+34.97,
+37.29,
+"Una carta para la casa donde creciste."
+],
+[
+38.64,
+39.51,
+"Querida casa:"
+],
+[
+40.37,
+41.6,
+"Hoy te vi desde la calle."
+],
+[
+42.48,
+43.63,
+"Tienes otra pintura,"
+],
+[
+44.37,
+45.13,
+"otra puerta,"
+],
+[
+46.09,
+48.57,
+"y en mi ventana cuelgan cortinas que no conozco."
+],
+[
+49.71,
+51.05,
+"Me dio un poco de tristeza."
+],
+[
+52.07,
+53.14,
+"Luego entendí algo."
+],
+[
+54.3,
+55.68,
+"Aquí aprendí a caminar,"
+],
+[
+56.45,
+57.31,
+"a pedir perdón,"
+],
+[
+58.11,
+60.22,
+"a esperar a que alguien llegara del trabajo."
+],
+[
+61.37,
+64.44,
+"Aprendí cómo suena una casa cuando todos duermen,"
+],
+[
+65.25,
+67.95,
+"y cómo huele cuando alguien está cocinando para ti."
+],
+[
+69.15,
+70.57,
+"Tú te quedaste en esta calle."
+],
+[
+71.59,
+74.41,
+"Pero lo que aprendí entre tus paredes se vino conmigo,"
+],
+[
+75.22,
+76.76,
+"a cada lugar donde he vivido."
+],
+[
+77.81,
+78.93,
+"No te dejé atrás."
+],
+[
+79.71,
+80.6,
+"Te llevo puesta."
+],
+[
+82.6,
+85.83,
+"Una carta para el camino que recorrías todos los días."
+],
+[
+86.97,
+87.78,
+"Querido camino:"
+],
+[
+88.62,
+90.18,
+"Te caminé miles de veces."
+],
+[
+90.91,
+91.85,
+"Medio dormido,"
+],
+[
+92.23,
+92.86,
+"con frío,"
+],
+[
+93.33,
+93.98,
+"con prisa,"
+],
+[
+94.46,
+95.71,
+"con los audífonos puestos."
+],
+[
+96.82,
+98.13,
+"Nunca te miré de verdad."
+],
+[
+99.31,
+100.79,
+"Me sé tus grietas de memoria."
+],
+[
+101.33,
+103.18,
+"El perro que ladraba en la tercera casa."
+],
+[
+103.76,
+105.66,
+"El árbol que florecía cada marzo."
+],
+[
+106.58,
+108.72,
+"La esquina donde siempre me alcanzaba la lluvia."
+],
+[
+109.88,
+112.29,
+"En ese tiempo pensaba que no estaba pasando nada."
+],
+[
+112.82,
+114.04,
+"Que solo iba y venía."
+],
+[
+115.04,
+116.39,
+"Pero mientras iba y venía,"
+],
+[
+116.79,
+118.74,
+"me estaba volviendo alguien constante."
+],
+[
+119.56,
+121.73,
+"Alguien que se levanta aunque no tenga ganas."
+],
+[
+122.68,
+125.76,
+"Los días que parecen iguales son los que más te construyen."
+],
+[
+127.76,
+130.81,
+"Una carta para el primer cuarto que fue solo tuyo."
+],
+[
+132.23,
+133.05,
+"Querido cuarto:"
+],
+[
+133.73,
+134.55,
+"Eras chiquito."
+],
+[
+135.58,
+136.89,
+"Un colchón en el piso,"
+],
+[
+137.25,
+138.0,
+"una lámpara,"
+],
+[
+138.46,
+139.9,
+"una caja que servía de mesa."
+],
+[
+141.07,
+143.1,
+"En invierno, el frío entraba por la ventana."
+],
+[
+144.16,
+145.47,
+"Recuerdo la primera noche."
+],
+[
+146.34,
+148.62,
+"Apagué la luz y me dio miedo el silencio."
+],
+[
+149.57,
+150.9,
+"Nadie me iba a despertar."
+],
+[
+151.86,
+153.43,
+"Nadie me iba a decir qué hacer."
+],
+[
+154.6,
+155.53,
+"Me sentí perdido."
+],
+[
+156.07,
+157.84,
+"Y al mismo tiempo, libre."
+],
+[
+159.01,
+160.66,
+"Ahí aprendí a cocinar mal,"
+],
+[
+161.2,
+162.08,
+"a pagar a tiempo,"
+],
+[
+162.74,
+163.75,
+"a hacerme compañía."
+],
+[
+165.03,
+166.18,
+"Hoy tengo más cosas."
+],
+[
+166.7,
+170.14,
+"Pero nunca he vuelto a sentir tan claro que mi vida estaba empezando."
+],
+[
+171.26,
+173.27,
+"Empezar con poco no es empezar mal."
+],
+[
+174.2,
+174.99,
+"Es empezar."
+],
+[
+176.99,
+180.49,
+"Una carta para la banca donde decidiste no rendirte."
+],
+[
+181.78,
+182.49,
+"Querida banca:"
+],
+[
+183.44,
+184.29,
+"Tú no lo sabes,"
+],
+[
+184.88,
+188.14,
+"pero una tarde me senté en ti sin saber qué hacer con mi vida."
+],
+[
+188.99,
+191.06,
+"Había perdido algo que creía seguro."
+],
+[
+191.87,
+194.1,
+"Me quedé hasta que se prendieron las lámparas."
+],
+[
+194.83,
+195.86,
+"Pasaron niños,"
+],
+[
+196.22,
+196.73,
+"perros,"
+],
+[
+197.21,
+198.92,
+"una señora con su bolsa del mandado."
+],
+[
+199.74,
+201.26,
+"Nadie se dio cuenta de nada."
+],
+[
+202.35,
+202.73,
+"Y ahí,"
+],
+[
+203.21,
+203.84,
+"sin ruido,"
+],
+[
+204.45,
+205.89,
+"decidí volver a intentarlo."
+],
+[
+206.86,
+208.47,
+"No hubo música ni señales."
+],
+[
+209.17,
+211.4,
+"Solo una banca fría y una decisión."
+],
+[
+212.4,
+215.32,
+"Los cambios grandes casi nunca pasan en lugares grandes."
+],
+[
+216.07,
+217.1,
+"Pasan en una banca,"
+],
+[
+217.58,
+218.26,
+"en un cuarto,"
+],
+[
+218.85,
+220.34,
+"en el camión de regreso a casa."
+],
+[
+221.31,
+223.9,
+"Lo que decides en silencio también cambia tu vida."
+],
+[
+225.9,
+228.4,
+"Una carta para el lugar donde estás hoy."
+],
+[
+229.75,
+230.93,
+"Querido lugar de ahora:"
+],
+[
+232.14,
+233.22,
+"Casi nunca te veo."
+],
+[
+234.28,
+236.71,
+"Me quejo de tus ruidos, de lo que falta,"
+],
+[
+237.17,
+238.44,
+"de lo que quisiera cambiar."
+],
+[
+239.73,
+242.1,
+"Siempre estoy pensando en el siguiente lugar."
+],
+[
+243.25,
+245.3,
+"Pero ya me pasó con todos los demás."
+],
+[
+246.31,
+248.71,
+"Solo los extrañé cuando ya me había ido."
+],
+[
+250.38,
+252.82,
+"Así que esta vez quiero hacer algo distinto."
+],
+[
+254.12,
+256.99,
+"Quiero mirar la luz que entra por tu ventana en la mañana."
+],
+[
+258.15,
+261.27,
+"Quiero acordarme de que aquí también está pasando mi vida."
+],
+[
+262.43,
+263.49,
+"La taza de siempre,"
+],
+[
+264.01,
+265.25,
+"el pasillo a la cocina,"
+],
+[
+265.96,
+267.63,
+"la voz de quien vive conmigo."
+],
+[
+269.12,
+271.14,
+"Algún día vas a extrañar este lugar."
+],
+[
+272.19,
+272.97,
+"Míralo hoy."
+],
+[
+274.97,
+276.17,
+"Cinco cartas."
+],
+[
+276.63,
+277.69,
+"Ninguna va a llegar."
+],
+[
+278.51,
+279.6,
+"Las casas no leen,"
+],
+[
+280.02,
+281.43,
+"los caminos no contestan,"
+],
+[
+281.83,
+283.82,
+"y las bancas no se acuerdan de nadie."
+],
+[
+284.71,
+286.36,
+"Pero escribirles sirve de algo:"
+],
+[
+286.9,
+289.03,
+"te recuerda que no llegaste aquí de golpe."
+],
+[
+289.73,
+290.64,
+"Te fuiste haciendo,"
+],
+[
+290.95,
+292.0,
+"lugar por lugar."
+],
+[
+292.85,
+294.37,
+"La casa te dio raíces."
+],
+[
+294.72,
+295.38,
+"El camino,"
+],
+[
+295.71,
+296.43,
+"constancia."
+],
+[
+297.01,
+297.7,
+"El cuarto,"
+],
+[
+298.04,
+298.61,
+"valor."
+],
+[
+299.22,
+299.81,
+"La banca,"
+],
+[
+300.41,
+301.38,
+"otra oportunidad."
+],
+[
+302.33,
+306.43,
+"Cada sitio donde aprendiste algo sigue contigo, aunque ya no exista."
+],
+[
+307.2,
+310.06,
+"Y el lugar donde estás ahora también te está haciendo."
+],
+[
+311.19,
+313.53,
+"Escríbele a uno, aunque sea en tu cabeza."
+],
+[
+314.24,
+315.56,
+"No eres de un solo lugar."
+],
+[
+316.22,
+318.44,
+"Eres de todos los lugares que te hicieron."
+]
+],
+"total": 323.4583333333333
+}

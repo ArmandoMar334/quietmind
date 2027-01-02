@@ -1,0 +1,63 @@
+=== CAP 0: INTRO ===
+[calm] Todos guardamos cartas que nunca enviamos.
+[softly] Las escribimos en la cabeza, de noche, en el camión, mirando por la ventana. Y ahí se quedan.
+[thoughtful] Palabras que pesaban demasiado para decirlas. Que llegaron tarde. O que nunca encontraron su momento.
+[pause] Hoy vamos a sacarlas del cajón.
+[serious] Cinco cartas, para cinco personas distintas.
+[confident] Tal vez una de ellas es la tuya.
+
+=== CAP 1: PARA QUIEN TE CRIÓ ===
+[calm] Primera carta. Para quien te crió.
+[softly] Querida mamá… o quien haya sido para ti esa persona:
+[thoughtful] Nunca te pregunté cuánto te costó. Las desveladas, las cuentas, las veces que dijiste "yo ya comí" para que a mí me alcanzara.
+[calm] Antes pensaba que eras fuerte porque nada te dolía. Hoy sé que sí te dolía, y te levantabas igual.
+[pause] No siempre estuvimos de acuerdo. A veces te equivocaste. Yo también.
+[thoughtful] Pero todo lo que sé de no rendirme, lo aprendí mirándote.
+[softly] Gracias no alcanza. Pero es lo que debí decirte hace años.
+[confident] Y si tú todavía puedes, díselo hoy.
+
+=== CAP 2: PARA EL AMIGO QUE DEJASTE DE VER ===
+[calm] Segunda carta. Para el amigo con el que dejaste de hablar.
+[softly] Querido amigo:
+[thoughtful] No hubo pelea. Por eso es tan raro. Un mensaje sin contestar, luego otro, y de pronto pasaron años.
+[calm] A veces veo algo que te daría risa y casi te lo mando. Casi.
+[pause] Me detiene pensar que ya es tarde. Que te va a parecer raro. Que tú tampoco escribiste.
+[thoughtful] Pero me di cuenta de algo: el orgullo y la pena hacen que la distancia parezca más larga de lo que es.
+[confident] Un "me acordé de ti" no necesita permiso. Hoy te lo mando.
+
+=== CAP 3: PARA QUIEN CREYÓ EN TI ===
+[calm] Tercera carta. Para la persona que creyó en ti antes que tú.
+[softly] Querida maestra:
+[thoughtful] Seguro no te acuerdas de mí. Fui uno de cientos. Pero un día, al devolverme un trabajo, me dijiste: "tú puedes más que esto".
+[calm] Cinco palabras. Para ti fue un comentario más. Para mí fue la primera vez que alguien vio algo que yo no veía.
+[pause] Me agarré de esa frase en los años en que nada salía bien.
+[thoughtful] No sabías que estabas sembrando algo. Nadie lo sabe. Nunca sabes qué frase tuya se va a quedar a vivir en alguien.
+[confident] Cuida tus palabras. Alguien puede estar construyéndose con ellas.
+
+=== CAP 4: PARA QUIEN TE LASTIMÓ ===
+[calm] Cuarta carta. Para alguien que te lastimó.
+[softly] A ti, que me fallaste:
+[serious] No te escribo para que vuelvas. Tampoco para que me pidas perdón. Ya entendí que eso tal vez nunca llegue.
+[thoughtful] Te escribo porque me cansé de cargar esto. Llevo años repasando lo que pasó, lo que debí decir, lo que tú debiste hacer.
+[pause] Y mientras yo daba vueltas, tú seguiste con tu vida.
+[calm] Soltarte no significa que lo que hiciste estuvo bien. Significa que ya no te dejo vivir en mi cabeza sin pagar renta.
+[confident] Te suelto. No por ti. Por mí.
+
+=== CAP 5: PARA UN DESCONOCIDO ===
+[calm] Quinta carta. Para un desconocido.
+[softly] Querido desconocido:
+[thoughtful] No sé tu nombre. Era un día de lluvia, en una parada de camión, en uno de los peores días de mi vida. Yo estaba llorando, y tú no preguntaste nada.
+[calm] Solo me pasaste tu paraguas y te fuiste caminando bajo el agua.
+[softly] No sé si llegaste seco a tu casa. Ojalá que sí.
+[pause] Tal vez lo olvidaste esa misma noche. Yo no.
+[thoughtful] Desde entonces pienso en algo: hoy, para alguien, tú también eres un desconocido.
+[confident] Nunca vas a saber cuántas vidas tocas. Pero sí puedes decidir cómo las tocas.
+
+=== CAP 6: CIERRE ===
+[calm] Cinco cartas. Ninguna se envió.
+[softly] Y casi todas dicen lo mismo con otras palabras: gracias, te extraño, me importas, ya te solté.
+[thoughtful] Las palabras que no se dicen no desaparecen. Se quedan esperando en un cajón.
+[pause] No necesitas papel ni estampilla. Basta un mensaje. Una llamada. Un "me acordé de ti".
+[serious] Hay cartas que solo se escriben para soltar. Y hay otras que todavía pueden llegar.
+[long pause] Piensa en una.
+[confident] No esperes las palabras perfectas. Lo que no se dice, no llega.

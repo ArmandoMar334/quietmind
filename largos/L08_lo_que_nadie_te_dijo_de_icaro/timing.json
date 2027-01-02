@@ -1,0 +1,602 @@
+{
+"chapters": [
+{
+"i": 0,
+"start": 0.6,
+"dur": 45.635918
+},
+{
+"i": 1,
+"start": 48.236,
+"dur": 42.762449
+},
+{
+"i": 2,
+"start": 92.998,
+"dur": 42.605714
+},
+{
+"i": 3,
+"start": 137.604,
+"dur": 43.075918
+},
+{
+"i": 4,
+"start": 182.68,
+"dur": 40.202449
+},
+{
+"i": 5,
+"start": 224.882,
+"dur": 40.202449
+},
+{
+"i": 6,
+"start": 267.085,
+"dur": 38.687347
+}
+],
+"cues": [
+[
+0.6,
+2.76,
+"Seguro conoces la historia de Ícaro."
+],
+[
+3.66,
+5.13,
+"Su padre, Dédalo,"
+],
+[
+5.48,
+7.45,
+"el inventor más hábil de su tiempo,"
+],
+[
+7.87,
+10.66,
+"estaba atrapado en la isla de Creta por el rey Minos."
+],
+[
+11.5,
+15.68,
+"Así que fabricó dos pares de alas, con plumas, hilo y cera."
+],
+[
+16.77,
+19.05,
+"Antes de despegar, le advirtió a su hijo:"
+],
+[
+19.85,
+20.9,
+"no vueles muy alto,"
+],
+[
+21.25,
+22.71,
+"porque el sol derrite la cera."
+],
+[
+23.88,
+27.43,
+"Pero Ícaro, feliz de volar, subió y subió."
+],
+[
+28.34,
+29.41,
+"La cera se ablandó,"
+],
+[
+29.89,
+31.13,
+"las plumas se soltaron…"
+],
+[
+31.9,
+32.79,
+"y cayó al mar."
+],
+[
+34.11,
+35.62,
+"La moraleja que te enseñaron:"
+],
+[
+36.09,
+37.48,
+"no vueles demasiado alto."
+],
+[
+38.64,
+41.0,
+"Pero el poeta Ovidio, hace dos mil años,"
+],
+[
+41.34,
+43.41,
+"contó cosas que casi nadie te dijo."
+],
+[
+44.22,
+45.13,
+"Aquí van cinco."
+],
+[
+48.24,
+49.47,
+"Antes de las alas,"
+],
+[
+49.9,
+51.8,
+"Dédalo estaba atrapado en Creta."
+],
+[
+52.93,
+55.38,
+"El rey Minos le cerraba la tierra y el mar."
+],
+[
+55.94,
+56.89,
+"No había barco."
+],
+[
+57.42,
+58.46,
+"No había camino."
+],
+[
+59.59,
+60.91,
+"Cualquiera se habría rendido."
+],
+[
+61.75,
+64.24,
+"Pero Ovidio cuenta que Dédalo pensó algo así:"
+],
+[
+65.17,
+66.89,
+"que me cierre la tierra y el mar…"
+],
+[
+67.9,
+70.42,
+"el cielo, por lo menos, está abierto."
+],
+[
+71.57,
+73.56,
+"No buscó otra puerta en la misma pared."
+],
+[
+74.28,
+76.3,
+"Miró hacia donde nadie estaba mirando."
+],
+[
+77.36,
+80.19,
+"Cuando todos los caminos que conoces están cerrados,"
+],
+[
+80.63,
+81.78,
+"no siempre es el final."
+],
+[
+82.76,
+86.88,
+"A veces es la señal de que tienes que buscar uno que todavía no existe."
+],
+[
+87.98,
+89.33,
+"Cuando todo está cerrado,"
+],
+[
+90.01,
+91.0,
+"mira hacia arriba."
+],
+[
+93.0,
+95.42,
+"Todos recuerdan que Dédalo hizo unas alas."
+],
+[
+96.3,
+97.64,
+"Casi nadie recuerda cómo."
+],
+[
+98.74,
+100.14,
+"Ovidio lo cuenta con detalle:"
+],
+[
+101.1,
+104.36,
+"acomodó las plumas en orden, empezando por las más pequeñas,"
+],
+[
+104.79,
+107.12,
+"para que fueran creciendo como una flauta de pastor."
+],
+[
+108.21,
+110.85,
+"Las amarró con hilo por en medio y con cera en la base."
+],
+[
+111.64,
+112.94,
+"Y les dio una curva ligera,"
+],
+[
+113.26,
+114.8,
+"como las alas de un ave de verdad."
+],
+[
+116.0,
+118.28,
+"Mientras tanto, Ícaro jugaba a su lado."
+],
+[
+119.09,
+122.99,
+"Atrapaba las plumas que se llevaba el viento y apretaba la cera con el pulgar."
+],
+[
+124.1,
+125.03,
+"Uno veía un juego."
+],
+[
+125.74,
+128.41,
+"El otro sabía que esas alas iban a cargar a alguien."
+],
+[
+129.58,
+131.48,
+"Nadie vuela con alas hechas a la carrera."
+],
+[
+132.01,
+133.71,
+"Se construyen pluma por pluma,"
+],
+[
+134.03,
+135.6,
+"empezando por la más pequeña."
+],
+[
+137.6,
+140.7,
+"La advertencia de Dédalo que todos recuerdan es:"
+],
+[
+141.25,
+142.47,
+"no vueles muy alto."
+],
+[
+143.56,
+144.8,
+"Pero esa es solo la mitad."
+],
+[
+145.72,
+146.89,
+"En el poema de Ovidio,"
+],
+[
+147.25,
+149.64,
+"Dédalo le pide a Ícaro que vuele por en medio."
+],
+[
+150.48,
+151.67,
+"Si bajas demasiado,"
+],
+[
+152.01,
+154.49,
+"la humedad del mar va a hacer pesadas tus alas."
+],
+[
+155.36,
+156.54,
+"Si subes demasiado,"
+],
+[
+156.96,
+158.2,
+"el sol las va a quemar."
+],
+[
+159.38,
+161.6,
+"Nos contaron la historia del que voló muy alto."
+],
+[
+162.61,
+164.77,
+"Nadie nos habló del que voló tan bajito,"
+],
+[
+165.16,
+165.71,
+"por miedo,"
+],
+[
+166.19,
+167.19,
+"que el mar se lo tragó."
+],
+[
+168.32,
+170.77,
+"Quedarte pegado al suelo para no arriesgar nada"
+],
+[
+171.13,
+172.33,
+"también tiene un precio."
+],
+[
+173.34,
+174.76,
+"Solo que se paga despacio,"
+],
+[
+175.36,
+176.09,
+"y en silencio."
+],
+[
+177.16,
+178.69,
+"El miedo también te hunde."
+],
+[
+179.75,
+180.68,
+"Vuela por en medio."
+],
+[
+182.68,
+185.03,
+"Cuando Dédalo e Ícaro cruzaron el cielo,"
+],
+[
+185.6,
+187.04,
+"alguien los estaba mirando."
+],
+[
+187.97,
+190.33,
+"Ovidio cuenta que un pescador con su caña,"
+],
+[
+190.81,
+192.61,
+"un pastor apoyado en su bastón"
+],
+[
+192.97,
+194.45,
+"y un campesino en su"
+],
+[
+194.97,
+196.12,
+"arado levantaron la vista…"
+],
+[
+196.89,
+198.52,
+"y se quedaron asombrados."
+],
+[
+199.31,
+200.61,
+"Creyeron que eran dioses."
+],
+[
+201.56,
+203.25,
+"Pero allá arriba no había dioses."
+],
+[
+204.03,
+206.31,
+"Había un padre al que le temblaban las manos,"
+],
+[
+206.87,
+209.8,
+"que antes de despegar había llorado y besado a su hijo."
+],
+[
+210.82,
+213.26,
+"Y un muchacho que apenas estaba aprendiendo."
+],
+[
+214.39,
+217.32,
+"Lo que ves desde abajo nunca es lo que se siente allá arriba."
+],
+[
+218.16,
+220.29,
+"Esa persona que admiras también tiene miedo."
+],
+[
+221.2,
+222.88,
+"Solo que vuela de todos modos."
+],
+[
+224.88,
+226.92,
+"Ícaro no cayó en cuanto despegó."
+],
+[
+227.78,
+230.3,
+"Al principio volaba bien, detrás de su padre."
+],
+[
+231.64,
+233.73,
+"Ovidio dice algo que casi nadie cita:"
+],
+[
+234.56,
+237.56,
+"Ícaro, feliz con el vuelo, abandonó a su guía."
+],
+[
+238.4,
+241.74,
+"Y arrastrado por las ganas de cielo, subió cada vez más."
+],
+[
+242.98,
+244.16,
+"El sol no fue a buscarlo."
+],
+[
+245.0,
+246.04,
+"Él fue hacia el sol,"
+],
+[
+246.41,
+247.14,
+"todo de golpe,"
+],
+[
+247.45,
+248.43,
+"sin mirar atrás."
+],
+[
+249.57,
+250.54,
+"La cera se ablandó,"
+],
+[
+250.95,
+252.53,
+"y agitó los brazos desnudos…"
+],
+[
+253.13,
+253.9,
+"ya sin plumas."
+],
+[
+255.05,
+257.17,
+"El problema nunca fue querer llegar alto."
+],
+[
+258.11,
+259.4,
+"Fue querer llegar de golpe,"
+],
+[
+259.79,
+261.69,
+"y soltar lo que lo sostenía en el aire."
+],
+[
+262.82,
+263.59,
+"No era el sol."
+],
+[
+264.46,
+265.08,
+"Era la prisa."
+],
+[
+267.08,
+268.61,
+"Cuando todo está cerrado,"
+],
+[
+268.94,
+269.9,
+"mira hacia arriba."
+],
+[
+270.66,
+273.07,
+"Construye tus alas pluma por pluma."
+],
+[
+273.77,
+276.26,
+"No vueles ni muy alto ni muy bajo."
+],
+[
+276.98,
+279.52,
+"Quien parece un dios también tiene miedo."
+],
+[
+280.43,
+282.55,
+"Y no sueltes tu camino por la prisa."
+],
+[
+283.45,
+286.87,
+"Durante siglos nos contaron a Ícaro como una advertencia:"
+],
+[
+287.57,
+288.92,
+"no sueñes tan alto."
+],
+[
+289.96,
+292.71,
+"Pero tal vez la historia nunca fue en contra de volar."
+],
+[
+293.77,
+295.42,
+"Dédalo sí llegó a tierra."
+],
+[
+296.14,
+299.82,
+"Voló por en medio, con paciencia, sin soltar el camino."
+],
+[
+300.91,
+303.57,
+"La historia de Ícaro no te pide que dejes de volar."
+],
+[
+304.21,
+305.77,
+"Te pide que aprendas a hacerlo."
+]
+],
+"total": 310.7916666666667
+}
